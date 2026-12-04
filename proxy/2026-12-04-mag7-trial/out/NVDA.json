@@ -1,0 +1,77 @@
+{
+ "ticker": "NVDA",
+ "cik": 1045810,
+ "company": "NVIDIA CORP",
+ "recent_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-05-12",
+   "accession_number": "0001045810-26-000037"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2026-05-12",
+   "accession_number": "0001045810-26-000036"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-05-13",
+   "accession_number": "0001045810-25-000097"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2025-05-13",
+   "accession_number": "0001045810-25-000095"
+  },
+  {
+   "form": "PRE 14A",
+   "filing_date": "2025-05-01",
+   "accession_number": "0001045810-25-000086"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2024-05-14",
+   "accession_number": "0001045810-24-000105"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2024-05-14",
+   "accession_number": "0001045810-24-000104"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2023-05-08",
+   "accession_number": "0001045810-23-000081"
+  }
+ ],
+ "form": "DEF 14A",
+ "filing_date": "2026-05-12",
+ "accession": "0001045810-26-000036",
+ "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.html",
+ "has_xbrl": true,
+ "fiscal_year_end": null,
+ "peo_name": "Jen-Hsun Huang",
+ "peo_total_comp": "36343830.0",
+ "peo_actually_paid_comp": "162180936.0",
+ "neo_avg_total_comp": "14422317.0",
+ "neo_avg_actually_paid_comp": "57721552.0",
+ "total_shareholder_return": "1445.67",
+ "peer_group_tsr": "198.1",
+ "net_income": "120067000000.0",
+ "company_selected_measure": "Non-GAAP Operating Income",
+ "company_selected_measure_value": "137300000000.0",
+ "performance_measures": [
+  "Revenue",
+  "Non-GAAP Operating Income",
+  "3-Year TSR relative to the S&P 500"
+ ],
+ "insider_trading_policy_adopted": true,
+ "ceo_pay_ratio": {
+  "ceo_compensation": 282050,
+  "median_employee_compensation": null,
+  "ratio": 129
+ },
+ "sct_rows": 15,
+ "director_rows": 12
+}

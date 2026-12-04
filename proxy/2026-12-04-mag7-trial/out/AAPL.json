@@ -1,0 +1,77 @@
+{
+ "ticker": "AAPL",
+ "cik": 320193,
+ "company": "Apple Inc.",
+ "recent_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-01-08",
+   "accession_number": "0001308179-26-000009"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2026-01-08",
+   "accession_number": "0001308179-26-000008"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-01-10",
+   "accession_number": "0001308179-25-000009"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2025-01-10",
+   "accession_number": "0001308179-25-000008"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2024-01-11",
+   "accession_number": "0001308179-24-000011"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2024-01-11",
+   "accession_number": "0001308179-24-000010"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2023-02-03",
+   "accession_number": "0001140361-23-004439"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2023-01-12",
+   "accession_number": "0001308179-23-000020"
+  }
+ ],
+ "form": "DEF 14A",
+ "filing_date": "2026-01-08",
+ "accession": "0001308179-26-000008",
+ "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/0001308179-26-000008-index.html",
+ "has_xbrl": true,
+ "fiscal_year_end": null,
+ "peo_name": "Mr. Cook",
+ "peo_total_comp": "74294811.0",
+ "peo_actually_paid_comp": "108423733.0",
+ "neo_avg_total_comp": "23812358.0",
+ "neo_avg_actually_paid_comp": "34125743.0",
+ "total_shareholder_return": "233.88",
+ "peer_group_tsr": "279.51",
+ "net_income": "112010000000.0",
+ "company_selected_measure": "Net Sales",
+ "company_selected_measure_value": "416161000000.0",
+ "performance_measures": [
+  "Net     Sales",
+  "Operating Income",
+  "Relative TSR"
+ ],
+ "insider_trading_policy_adopted": true,
+ "ceo_pay_ratio": {
+  "ceo_compensation": 74294811,
+  "median_employee_compensation": 139483,
+  "ratio": 533
+ },
+ "sct_rows": 14,
+ "director_rows": 7
+}

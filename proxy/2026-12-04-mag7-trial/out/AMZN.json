@@ -1,0 +1,73 @@
+{
+ "ticker": "AMZN",
+ "cik": 1018724,
+ "company": "AMAZON COM INC",
+ "recent_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-05-04",
+   "accession_number": "0001104659-26-054974"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-04-09",
+   "accession_number": "0001104659-26-041030"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2026-04-09",
+   "accession_number": "0001104659-26-041026"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-05-02",
+   "accession_number": "0001104659-25-044138"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-04-10",
+   "accession_number": "0001104659-25-033447"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2025-04-10",
+   "accession_number": "0001104659-25-033442"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2024-05-03",
+   "accession_number": "0001104659-24-057037"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2024-04-11",
+   "accession_number": "0001104659-24-045913"
+  }
+ ],
+ "form": "DEF 14A",
+ "filing_date": "2026-04-09",
+ "accession": "0001104659-26-041026",
+ "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/0001104659-26-041026-index.html",
+ "has_xbrl": true,
+ "fiscal_year_end": null,
+ "peo_name": "Jeffrey P. Bezos",
+ "peo_total_comp": "2069861.0",
+ "peo_actually_paid_comp": "13205807.0",
+ "neo_avg_total_comp": "693697.0",
+ "neo_avg_actually_paid_comp": "2848438.0",
+ "total_shareholder_return": "142.0",
+ "peer_group_tsr": null,
+ "net_income": "77670000000.0",
+ "company_selected_measure": null,
+ "company_selected_measure_value": null,
+ "performance_measures": [],
+ "insider_trading_policy_adopted": true,
+ "ceo_pay_ratio": {
+  "ceo_compensation": 2069861,
+  "median_employee_compensation": 40206,
+  "ratio": 51
+ },
+ "sct_rows": 17,
+ "director_rows": 4
+}

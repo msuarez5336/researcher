@@ -1,0 +1,77 @@
+{
+ "ticker": "TSLA",
+ "cik": 1318605,
+ "company": "Tesla, Inc.",
+ "recent_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-12-02",
+   "accession_number": "0001104659-26-133875"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-12-01",
+   "accession_number": "0001104659-26-133427"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-23",
+   "accession_number": "0001104659-26-131169"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-20",
+   "accession_number": "0001104659-26-130698"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-19",
+   "accession_number": "0001104659-26-130227"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-18",
+   "accession_number": "0001104659-26-129807"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-17",
+   "accession_number": "0001104659-26-129146"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-16",
+   "accession_number": "0001104659-26-128559"
+  }
+ ],
+ "form": "DEF 14A",
+ "filing_date": "2026-10-19",
+ "accession": "0001104659-26-116700",
+ "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.html",
+ "has_xbrl": true,
+ "fiscal_year_end": null,
+ "peo_name": "Mr.\u00a0Musk",
+ "peo_total_comp": "158359000000.0",
+ "peo_actually_paid_comp": "10370000000.0",
+ "neo_avg_total_comp": "400000.0",
+ "neo_avg_actually_paid_comp": "6800000.0",
+ "total_shareholder_return": "191.0",
+ "peer_group_tsr": "233.0",
+ "net_income": "3855000000.0",
+ "company_selected_measure": "revenue",
+ "company_selected_measure_value": "94827000000.0",
+ "performance_measures": [
+  "Revenue",
+  "Adjusted EBITDA",
+  "Market Capitalization"
+ ],
+ "insider_trading_policy_adopted": true,
+ "ceo_pay_ratio": {
+  "ceo_compensation": null,
+  "median_employee_compensation": null,
+  "ratio": null
+ },
+ "sct_rows": 9,
+ "director_rows": 0
+}

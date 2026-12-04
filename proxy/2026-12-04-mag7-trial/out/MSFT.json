@@ -1,0 +1,79 @@
+{
+ "ticker": "MSFT",
+ "cik": 789019,
+ "company": "MICROSOFT CORP",
+ "recent_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-09",
+   "accession_number": "0001193125-26-453698"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-10-21",
+   "accession_number": "0001193125-26-427867"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2026-10-21",
+   "accession_number": "0001193125-26-427849"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-11-05",
+   "accession_number": "0001193125-25-267270"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-10-31",
+   "accession_number": "0001193125-25-260521"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2025-10-21",
+   "accession_number": "0001193125-25-245169"
+  },
+  {
+   "form": "DEF 14A",
+   "filing_date": "2025-10-21",
+   "accession_number": "0001193125-25-245150"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2024-10-24",
+   "accession_number": "0001193125-24-242884"
+  }
+ ],
+ "form": "DEF 14A",
+ "filing_date": "2026-10-21",
+ "accession": "0001193125-26-427849",
+ "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.html",
+ "has_xbrl": true,
+ "fiscal_year_end": null,
+ "peo_name": null,
+ "peo_total_comp": "90628977.0",
+ "peo_actually_paid_comp": "30083543.0",
+ "neo_avg_total_comp": "28986966.0",
+ "neo_avg_actually_paid_comp": "12793419.0",
+ "total_shareholder_return": "143.0",
+ "peer_group_tsr": "260.0",
+ "net_income": "133749000000.0",
+ "company_selected_measure": "Microsoft Incentive Plan Revenue",
+ "company_selected_measure_value": "330560000000.0",
+ "performance_measures": [
+  "Microsoft Incentive Plan Revenue",
+  "Relative TSR as compared to the S&P 500",
+  "Azure and Other Cloud Services Revenue",
+  "Microsoft Cloud Revenue, excluding Azure and Other Cloud Services",
+  "Microsoft Incentive Plan Operating Income"
+ ],
+ "insider_trading_policy_adopted": true,
+ "ceo_pay_ratio": {
+  "ceo_compensation": 90628977,
+  "median_employee_compensation": null,
+  "ratio": 421
+ },
+ "sct_rows": 14,
+ "director_rows": 13
+}

@@ -1,0 +1,163 @@
+[
+ {
+  "ticker": "AAPL",
+  "filed": "2026-01-08",
+  "fye": null,
+  "sct_rows": 14,
+  "execs": 6,
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "sum_mismatch": [],
+  "cells": 70,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": 74294811,
+   "median_employee_compensation": 139483,
+   "ratio": 533
+  },
+  "peo": "Mr. Cook",
+  "peo_total": "74294811.0",
+  "director_rows": 7
+ },
+ {
+  "ticker": "AMZN",
+  "filed": "2026-04-09",
+  "fye": null,
+  "sct_rows": 17,
+  "execs": 6,
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "sum_mismatch": [],
+  "cells": 55,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": 2069861,
+   "median_employee_compensation": 40206,
+   "ratio": 51
+  },
+  "peo": "Jeffrey P. Bezos",
+  "peo_total": "2069861.0",
+  "director_rows": 4
+ },
+ {
+  "ticker": "GOOGL",
+  "filed": "2026-04-24",
+  "fye": null,
+  "sct_rows": 15,
+  "execs": 5,
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "sum_mismatch": [],
+  "cells": 62,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": 10906079,
+   "median_employee_compensation": 310826,
+   "ratio": 35
+  },
+  "peo": null,
+  "peo_total": "10906079.0",
+  "director_rows": 9
+ },
+ {
+  "ticker": "META",
+  "filed": "2026-04-16",
+  "fye": null,
+  "sct_rows": 15,
+  "execs": 5,
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "sum_mismatch": [],
+  "cells": 69,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": 25125904,
+   "median_employee_compensation": 388200,
+   "ratio": 65
+  },
+  "peo": "Mark Zuckerberg",
+  "peo_total": "25125904.0",
+  "director_rows": 14
+ },
+ {
+  "ticker": "MSFT",
+  "filed": "2026-10-21",
+  "fye": null,
+  "sct_rows": 14,
+  "execs": 5,
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "sum_mismatch": [],
+  "cells": 70,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": 90628977,
+   "median_employee_compensation": null,
+   "ratio": 421
+  },
+  "peo": null,
+  "peo_total": "90628977.0",
+  "director_rows": 13
+ },
+ {
+  "ticker": "NVDA",
+  "filed": "2026-05-12",
+  "fye": null,
+  "sct_rows": 15,
+  "execs": 5,
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "sum_mismatch": [],
+  "cells": 75,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": 282050,
+   "median_employee_compensation": null,
+   "ratio": 129
+  },
+  "peo": "Jen-Hsun Huang",
+  "peo_total": "36343830.0",
+  "director_rows": 12
+ },
+ {
+  "ticker": "TSLA",
+  "filed": "2026-10-19",
+  "fye": null,
+  "sct_rows": 9,
+  "execs": 3,
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "sum_mismatch": [],
+  "cells": 23,
+  "not_in_text": [],
+  "pay_ratio": {
+   "ceo_compensation": null,
+   "median_employee_compensation": null,
+   "ratio": null
+  },
+  "peo": "Mr.\u00a0Musk",
+  "peo_total": "158359000000.0",
+  "director_rows": 0
+ }
+]
