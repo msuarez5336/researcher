@@ -486,6 +486,10 @@ def cmd_table(run):
         for lf in sorted((run / "llm").glob("*.json")):
             if not lf.name.endswith((".template.json", ".base.json")):
                 rows += [(v, f"{lf.stem}:{i}") for i, v in enumerate(json.loads(lf.read_text()))]
+    verdicts = {}
+    for vf in sorted((run / "verify").glob("*_verdicts.json")) if (run / "verify").exists() else []:
+        for d in json.loads(vf.read_text()):
+            verdicts[d["vid"]] = d
     order = {"1 SCT": 0, "2 Annual incentive": 1, "3 LTI": 2, "7 Pay ratio": 3, "9 Director comp": 4}
     rows.sort(key=lambda r: (r[0]["ticker"], order.get(r[0]["module"], 9)))
     (run / "out").mkdir(exist_ok=True)
@@ -498,6 +502,10 @@ def cmd_table(run):
             notes = [n for n in [v.get("notes", ""), *c["flags"]] if n]
             if not c["ok"]:
                 notes.insert(0, "CHECK FAILED")
+            vd = verdicts.get(vid)
+            if vd:
+                notes.append("verified by fresh agent" if vd["verdict"] == "correct" else
+                             f"verifier: {vd['verdict']}{' (fix applied)' if vd.get('applied') else ''}: {vd.get('fix', '')}")
             if v.get("year") and v.get("fy") and v["year"] != v["fy"]:
                 notes.insert(0, f"prior-year value shown in the FY{v['fy']} proxy")
             value = v["value"] if v.get("value") != "" else (v.get("not_disclosed_label") or "Not disclosed")
@@ -538,6 +546,12 @@ def cmd_table(run):
             if c["ticker"] == t:
                 for f in c["flags"]:
                     vflags[f] = vflags.get(f, 0) + 1
+        for vid, vd in verdicts.items():
+            if vid.startswith(f"{t}_") and vd["verdict"] != "correct":
+                items.append(f"verifier {vd['verdict']}{' (fix applied)' if vd.get('applied') else ''} on {vid}: {vd.get('fix', '')}")
+        nv = [vd for vid, vd in verdicts.items() if vid.startswith(f"{t}_")]
+        if nv:
+            items.append(f"fresh-agent verification: {sum(v['verdict'] == 'correct' for v in nv)}/{len(nv)} sampled values correct")
         fl.append(f"## {t} ({m['company']}), FY{info.get('fy')}")
         fl += [f"- {x}" for x in items] + [f"- {f} ({n} value{'s' if n > 1 else ''})" for f, n in vflags.items()]
         if not items and not vflags:

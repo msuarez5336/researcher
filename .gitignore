@@ -8,3 +8,4 @@ __pycache__/
 proxy/*/filings/
 proxy/*/values/*_pages.json
 proxy/*/llm/*_cdna.md
+proxy/*/verify/*_batch.json
