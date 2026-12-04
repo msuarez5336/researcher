@@ -13,6 +13,9 @@ dated folder under `research/`. The procedures live in skills, and the reusable 
 - `.claude/skills/codify/`: `/codify <name> "<goal>"` turns a repeated task into a tested
   script, plus a Haiku skill only if a judgment step is left. `bin/claude-run` runs a skill
   unattended with limits and fails on permission denials.
+- `.claude/skills/proxy-comp/`: `/proxy-comp <tickers>` extracts SCT, CEO pay ratio and director
+  comp from DEF 14A with a checked page citation per value (edgartools==6.5.0; SEC contact in
+  `~/.config/proxy-comp/env`, never committed). Runs live in `proxy/<YYYY-MM-DD>-<slug>/`.
 - `.claude/agents/`: `researcher` (one sub-question, fixed budget), `claim-verifier` (fresh
   context, never sees the draft), `brief-reviewer` (read-only check of briefs before launch)
   and `haiku-runner` (cheap executor for mechanical steps).
@@ -48,7 +51,8 @@ dated folder under `research/`. The procedures live in skills, and the reusable 
 ## Conventions
 - Run folders are named `research/YYYY-MM-DD-<slug>/`; plans outside research go in
   `plans/YYYY-MM-DD-<slug>.md`.
-- The scripts use only the Python 3 standard library. Run them from the repo root.
+- The scripts use only the Python 3 standard library (exception: `proxy-comp` uses edgartools).
+  Run them from the repo root.
 - Keep this file under ~100 lines. Put procedures in skills, not here.
 
 <!-- token-rules:start (installed by kit/install.sh; edit the source in the researcher repo) -->

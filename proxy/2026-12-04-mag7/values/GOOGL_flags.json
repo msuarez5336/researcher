@@ -1,0 +1,9 @@
+{
+ "fy": 2025,
+ "fye": "2025-12-31",
+ "fye_source": "10-K filed 2026-02-05 period of report",
+ "flags": [
+  "SCT columns not present in the table: Option awards, Change in pension value and NQDC earnings",
+  "Proxy filings after this DEF 14A (check for corrections): DEFA14A 2026-06-05"
+ ]
+}

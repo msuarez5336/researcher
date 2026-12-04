@@ -1,0 +1,4628 @@
+[
+ {
+  "ticker": "AAPL",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v40",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v41",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v42",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v43",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v44",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v45",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v46",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v47",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v48",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v49",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v50",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v51",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v52",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v53",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v54",
+  "ok": true,
+  "flags": [
+   "title indicates interim/former/co-role: review"
+  ]
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v63",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v64",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v65",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v66",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v67",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v68",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v69",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v70",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v71",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v72",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v73",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v74",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v75",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v76",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v77",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v78",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v79",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v80",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v81",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v82",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v83",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v84",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v85",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v86",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v87",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v88",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v89",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v90",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v91",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v92",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v93",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v94",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v95",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v96",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "v97",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v40",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v41",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v42",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v43",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v44",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v45",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v46",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v47",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v48",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v49",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v50",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v51",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v52",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v53",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v54",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v63",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v64",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v65",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v66",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v67",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v68",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v69",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v70",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v71",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v72",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v73",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v74",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v75",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v76",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v77",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v78",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "v79",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AMZN",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v40",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v41",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v42",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v43",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v44",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v45",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v46",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v47",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v48",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v49",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v50",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v51",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v52",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v53",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v54",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v63",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v64",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v65",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v66",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v67",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v68",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v69",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v70",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v71",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v72",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v73",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v74",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v75",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v76",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v77",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v78",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v79",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v80",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v81",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v82",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v83",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v84",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v85",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v86",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v87",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v88",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v89",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v90",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v91",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v92",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v93",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v94",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v95",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v96",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v97",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v98",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v99",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v100",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v101",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v102",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v103",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v104",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v105",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v106",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v107",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v108",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v109",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v110",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v111",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v112",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v113",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v114",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v115",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v116",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v117",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v118",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v119",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v120",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v121",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v122",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v123",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v124",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "v125",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "GOOGL",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v40",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v41",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v42",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v43",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v44",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v45",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v46",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v47",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v48",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v49",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v50",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v51",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v52",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v53",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v54",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v63",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v64",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v65",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v66",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v67",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v68",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v69",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v70",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v71",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v72",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v73",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v74",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v75",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v76",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v77",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v78",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v79",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v80",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v81",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v82",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v83",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v84",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v85",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v86",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v87",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v88",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v89",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v90",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v91",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v92",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v93",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v94",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v95",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v96",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v97",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v98",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v99",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v100",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v101",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v102",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v103",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v104",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v105",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v106",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v107",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v108",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v109",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v110",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v111",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v112",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v113",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v114",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v115",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v116",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v117",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v118",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v119",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v120",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v121",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v122",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v123",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v124",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v125",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v126",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v127",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v128",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v129",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "v130",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "META",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v40",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v41",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v42",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v43",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v44",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v45",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v46",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v47",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v48",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v49",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v50",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v51",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v52",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v53",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v54",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v63",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v64",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v65",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v66",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v67",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v68",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v69",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v70",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v71",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v72",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v73",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v74",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v75",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v76",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v77",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v78",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v79",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v80",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v81",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v82",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v83",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v84",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v85",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v86",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v87",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v88",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v89",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v90",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v91",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v92",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v93",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v94",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v95",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v96",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v97",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v98",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v99",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v100",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v101",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v102",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v103",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v104",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v105",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v106",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v107",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v108",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v109",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v110",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v111",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v112",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v113",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v114",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v115",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v116",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v117",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v118",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v119",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v120",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v121",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v122",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v123",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v124",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v125",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v126",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v127",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v128",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v129",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v130",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v131",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v132",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v133",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v134",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "v135",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "MSFT",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v40",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v41",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v42",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v43",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v44",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v45",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v46",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v47",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v48",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v49",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v50",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v51",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v52",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v53",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v54",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v63",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v64",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v65",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v66",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v67",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v68",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v69",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v70",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v71",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v72",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v73",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v74",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v75",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v76",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v77",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v78",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v79",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v80",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v81",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v82",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v83",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v84",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v85",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v86",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v87",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v88",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v89",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v90",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v91",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v92",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v93",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v94",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v95",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v96",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v97",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v98",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v99",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v100",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v101",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v102",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v103",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v104",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v105",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v106",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v107",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v108",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v109",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "v110",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "NVDA",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v2",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v3",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v4",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v5",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v6",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v7",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v8",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v9",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v10",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v11",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v12",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v13",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v14",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v15",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v16",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v17",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v18",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v19",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v20",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v21",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v22",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v23",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v24",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v25",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v26",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v27",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v28",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v29",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v30",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v31",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v32",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v33",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v34",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v35",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v36",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v37",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v38",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v39",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v40",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v41",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v42",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v43",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v44",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v45",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v46",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v47",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v48",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v49",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v50",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v51",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v52",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v53",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v54",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v55",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v56",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v57",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v58",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "v62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "r0",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "r1",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "TSLA",
+  "vid": "r2",
+  "ok": true,
+  "flags": []
+ }
+]

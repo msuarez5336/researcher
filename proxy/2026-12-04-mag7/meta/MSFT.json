@@ -1,0 +1,70 @@
+{
+ "ticker": "MSFT",
+ "company": "MICROSOFT CORP",
+ "cik": "789019",
+ "form": "DEF 14A",
+ "filing_date": "2026-10-21",
+ "accession": "0001193125-26-427849",
+ "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.html",
+ "html": "proxy/2026-12-04-mag7/filings/MSFT_0001193125-26-427849.html",
+ "later_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-09",
+   "accession_number": "0001193125-26-453698"
+  }
+ ],
+ "tenk_periods": [
+  {
+   "form": "10-K",
+   "filing_date": "2026-07-29",
+   "reportDate": "2026-06-30",
+   "accession_number": "0001193125-26-323660"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2025-07-30",
+   "reportDate": "2025-06-30",
+   "accession_number": "0000950170-25-100235"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2024-07-30",
+   "reportDate": "2024-06-30",
+   "accession_number": "0000950170-24-087843"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2023-07-27",
+   "reportDate": "2023-06-30",
+   "accession_number": "0000950170-23-035122"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2022-07-28",
+   "reportDate": "2022-06-30",
+   "accession_number": "0001564590-22-026876"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2021-07-29",
+   "reportDate": "2021-06-30",
+   "accession_number": "0001564590-21-039151"
+  }
+ ],
+ "supplements_screen": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-09",
+   "accession": "0001193125-26-453698",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526453698/d136896ddefa14a.htm",
+   "chars": 4773,
+   "hits": {
+    "amend": 1,
+    "supplement to the proxy": 1
+   },
+   "needs_review": false
+  }
+ ]
+}

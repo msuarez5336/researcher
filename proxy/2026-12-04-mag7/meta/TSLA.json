@@ -1,0 +1,245 @@
+{
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "cik": "1318605",
+ "form": "DEF 14A",
+ "filing_date": "2026-10-19",
+ "accession": "0001104659-26-116700",
+ "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.html",
+ "html": "proxy/2026-12-04-mag7/filings/TSLA_0001104659-26-116700.html",
+ "later_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-12-02",
+   "accession_number": "0001104659-26-133875"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-12-01",
+   "accession_number": "0001104659-26-133427"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-23",
+   "accession_number": "0001104659-26-131169"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-20",
+   "accession_number": "0001104659-26-130698"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-19",
+   "accession_number": "0001104659-26-130227"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-18",
+   "accession_number": "0001104659-26-129807"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-17",
+   "accession_number": "0001104659-26-129146"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-16",
+   "accession_number": "0001104659-26-128559"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-09",
+   "accession_number": "0001104659-26-124575"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-06",
+   "accession_number": "0001104659-26-123945"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-02",
+   "accession_number": "0001104659-26-121458"
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-10-29",
+   "accession_number": "0001104659-26-120263"
+  }
+ ],
+ "tenk_periods": [
+  {
+   "form": "10-K/A",
+   "filing_date": "2026-04-30",
+   "reportDate": "2025-12-31",
+   "accession_number": "0001104659-26-053166"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2026-01-29",
+   "reportDate": "2025-12-31",
+   "accession_number": "0001628280-26-003952"
+  },
+  {
+   "form": "10-K/A",
+   "filing_date": "2025-04-30",
+   "reportDate": "2024-12-31",
+   "accession_number": "0001104659-25-042659"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2025-01-30",
+   "reportDate": "2024-12-31",
+   "accession_number": "0001628280-25-003063"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2024-01-29",
+   "reportDate": "2023-12-31",
+   "accession_number": "0001628280-24-002390"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2023-01-31",
+   "reportDate": "2022-12-31",
+   "accession_number": "0000950170-23-001409"
+  }
+ ],
+ "supplements_screen": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-12-02",
+   "accession": "0001104659-26-133875",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133875/tm267596d19_defa14a.htm",
+   "chars": 3152,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-12-01",
+   "accession": "0001104659-26-133427",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm",
+   "chars": 3152,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-23",
+   "accession": "0001104659-26-131169",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926131169/tm267596d17_defa14a.htm",
+   "chars": 10641,
+   "hits": {
+    "amend": 7
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-20",
+   "accession": "0001104659-26-130698",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926130698/tm267596d16_defa14a.htm",
+   "chars": 6341,
+   "hits": {
+    "amend": 5
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-19",
+   "accession": "0001104659-26-130227",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926130227/tm267596d15_defa14a.htm",
+   "chars": 3793,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-18",
+   "accession": "0001104659-26-129807",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129807/tm267596d14_defa14a.htm",
+   "chars": 3185,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-17",
+   "accession": "0001104659-26-129146",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129146/tm267596d13_defa14a.htm",
+   "chars": 6870,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-16",
+   "accession": "0001104659-26-128559",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926128559/tm267596d12_defa14a.htm",
+   "chars": 9832,
+   "hits": {
+    "amend": 5
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-09",
+   "accession": "0001104659-26-124575",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926124575/tm267596d11_defa14a.htm",
+   "chars": 3240,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-06",
+   "accession": "0001104659-26-123945",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926123945/tm267596d10_defa14a.htm",
+   "chars": 10815,
+   "hits": {
+    "amend": 5
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-11-02",
+   "accession": "0001104659-26-121458",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926121458/tm267596d9_defa14a.htm",
+   "chars": 5610,
+   "hits": {
+    "amend": 3
+   },
+   "needs_review": false
+  },
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-10-29",
+   "accession": "0001104659-26-120263",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/tm267596d8_defa14a.htm",
+   "chars": 12096,
+   "hits": {
+    "amend": 5
+   },
+   "needs_review": false
+  }
+ ]
+}

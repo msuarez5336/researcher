@@ -1,0 +1,10 @@
+{
+ "fy": 2025,
+ "fye": "2025-12-31",
+ "fye_source": "10-K filed 2026-01-29 period of report",
+ "flags": [
+  "SCT columns not present in the table: Change in pension value and NQDC earnings",
+  "Director compensation table not located (may be absent if no director was paid; check text)",
+  "Proxy filings after this DEF 14A (check for corrections): DEFA14A 2026-12-02; DEFA14A 2026-12-01; DEFA14A 2026-11-23; DEFA14A 2026-11-20; DEFA14A 2026-11-19; DEFA14A 2026-11-18; DEFA14A 2026-11-17; DEFA14A 2026-11-16; DEFA14A 2026-11-09; DEFA14A 2026-11-06; DEFA14A 2026-11-02; DEFA14A 2026-10-29"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "ticker": "AMZN",
+ "company": "AMAZON COM INC",
+ "cik": "1018724",
+ "form": "DEF 14A",
+ "filing_date": "2026-04-09",
+ "accession": "0001104659-26-041026",
+ "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+ "index_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/0001104659-26-041026-index.html",
+ "html": "proxy/2026-12-04-mag7/filings/AMZN_0001104659-26-041026.html",
+ "later_proxy_filings": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-05-04",
+   "accession_number": "0001104659-26-054974"
+  }
+ ],
+ "tenk_periods": [
+  {
+   "form": "10-K",
+   "filing_date": "2026-02-06",
+   "reportDate": "2025-12-31",
+   "accession_number": "0001018724-26-000004"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2025-02-07",
+   "reportDate": "2024-12-31",
+   "accession_number": "0001018724-25-000004"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2024-02-02",
+   "reportDate": "2023-12-31",
+   "accession_number": "0001018724-24-000008"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2023-02-03",
+   "reportDate": "2022-12-31",
+   "accession_number": "0001018724-23-000004"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2022-02-04",
+   "reportDate": "2021-12-31",
+   "accession_number": "0001018724-22-000005"
+  },
+  {
+   "form": "10-K",
+   "filing_date": "2021-02-03",
+   "reportDate": "2020-12-31",
+   "accession_number": "0001018724-21-000004"
+  }
+ ],
+ "supplements_screen": [
+  {
+   "form": "DEFA14A",
+   "filing_date": "2026-05-04",
+   "accession": "0001104659-26-054974",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926054974/tm261382d4_defa14a.htm",
+   "chars": 40565,
+   "hits": {
+    "summary compensation table": 2,
+    "amend": 1
+   },
+   "needs_review": true
+  }
+ ]
+}
