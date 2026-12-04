@@ -1,8 +1,7 @@
 # Plan (draft): a Claude Code proxy compensation agent
 
-Status: DRAFT, written while the repo research
-(`research/2026-12-04-proxy-comp-extraction-repos/`) is still running. Sections marked
-**[pending findings]** get decided from that report; nothing here assumes its results.
+Status: DRAFT v2, updated with the repo research findings
+(`research/2026-12-04-proxy-comp-extraction-repos/`). Recommendations from it are in sections 7–8.
 
 ## 1. Goal
 `/proxy-comp <tickers> [fiscal years] [modules] [scope]` returns the standard output table
@@ -63,21 +62,41 @@ page, url, snippet, char_start, flags[]`. Calculated values add `formula` and `i
 - Golden set: 5–10 company-years chosen for awkward cases (FY not calendar, departed NEO,
   co-CEOs, smaller reporting company, amended proxy, 10-K Item 11 instead of proxy).
   Expected rows hand-checked against the filing. `qc.py` + `check_values.py` + a diff
-  against gold run in CI. **[pending findings: any public labelled data to add]**
+  against gold run in CI. None exists publicly for most modules; pierjoe/execcomp-ai is noisy SCT silver data only.
 - `/codify` the fetch/segment/table steps once they repeat; `claude-run` for unattended batches.
 
-## 7. Decisions open
-| Decision | Options | Default if research is silent |
-|---|---|---|
-| EDGAR access | own stdlib scripts / edgartools / an existing MCP server | own stdlib scripts (repo rule: stdlib only); revisit if a library clearly wins **[pending findings]** |
-| Table parsing | stdlib `html.parser` / pandas.read_html / LLM-only | stdlib parser + LLM fallback **[pending findings]** |
-| Narrative extraction prompts/schemas | write our own / adapt a repo's | adapt the best one found, with license check **[pending findings]** |
-| PvP source | XBRL first, HTML cross-check | XBRL first (confirm tag coverage in findings) |
-| Scale | ad hoc few tickers / batch of hundreds | few tickers first; batch via `claude-run` later |
+## 7. What the research changed (report: `research/2026-12-04-proxy-comp-extraction-repos/report.md`)
+- **edgartools (MIT, actively maintained) already does steps 1–3, 5a and much of 5b**: PvP from
+  XBRL, plus per-NEO SCT, director comp, pay ratio and ownership from HTML, plus typed 8-K items.
+  No accuracy figures exist for its SCT extractor, and its rows carry no page/location.
+  → Use it as the first-pass extractor and measure it on the golden set; our value is in
+  citations, QC, the LLM fallback, and Modules 2–6, 8, 10 that nobody has built.
+- **Citation pattern to copy** (pennant-proxy-harness): model returns value + chunk id + verbatim
+  quote; code checks quote ∈ chunk and value ∈ quote, scaling for thousands/millions.
+  This is `check_values.py`.
+- **SCT LLM pattern to copy** (Execcomp-AI): classify tables into types first, then extract with a
+  fixed schema at temperature 0. With Claude, use tool-use schemas for the constrained output.
+- **Agent-skill pattern exists** (DEF-14A-Extraction): parallel workers over chunks of filings,
+  schema validation at merge, "a reconciling total is not proof". Matches our comp-extractor plan.
+- **Table finding**: every heading match is a candidate, skip TOC hits, score tables by header
+  keywords, strip footnote superscripts (edgartools, dayu-agent, OpenBB).
+- **Page numbers**: no tool provides them; `segment.py` must build them (page-break CSS, footer
+  page numbers, TOC page numbers).
+- **No labelled data** for Modules 2–6, 8–10; the golden set is hand-built.
+- Avoid sec-edgar-mcp as a dependency (AGPL-3.0, generic text only).
 
-## 8. Needed from the user
+## 8. Decisions open
+| Decision | Options | Recommendation after research |
+|---|---|---|
+| EDGAR access + first-pass tables | own stdlib scripts / edgartools | **edgartools**, pinned version, wrapped so its rows get our citations and QC. Needs the stdlib-only rule relaxed for this tool |
+| Table parsing fallback | stdlib parser / LLM | Claude with a tool-use schema on the located table HTML, when edgartools returns nothing or fails QC |
+| Narrative extraction (Modules 2, 3, 6, 8, 10) | write our own / adapt | write our own schemas (none exist); quote-checked |
+| PvP source | XBRL first, HTML cross-check | XBRL via edgartools |
+| Scale | ad hoc few tickers / batch | few tickers first; batch via `claude-run` later |
+
+## 9. Needed from the user
 - A contact string for the SEC user agent (e.g. "Name email"). SEC fair-access requires one;
   it will be read from an env var, never committed.
-- Whether the "stdlib only" script rule holds for this tool, or third-party packages
-  (e.g. edgartools, lxml) are allowed.
+- Whether the "stdlib only" script rule can be relaxed for this tool so it can depend on
+  edgartools (MIT; pulls in pandas, lxml and others). Research recommends it.
 - 5–10 tickers for the golden set, if you have ones you know well.

@@ -15,11 +15,16 @@ Claim ids (C1–C10) point to `verdicts/`. Evidence ids (SQ1-…, LEAD-…) poin
    datasets, models or Spaces (`notes/SQ1.md`, `notes/SQ2.md`, `notes/SQ3.md`). [E]
    No repo extracts CD&A incentive design, termination/CIC, director comp or 8-K 5.02 terms
    with an LLM.
-2. **edgartools is the one strong building block, and it covers only Pay Versus Performance.**
-   Its `ProxyStatement` reads the XBRL ECD (PvP) tags. Its docs say other comp data needs
-   separate HTML parsing, and smaller reporting/EGC filers may lack the XBRL data (C1, SQ2-1–4).
-   It is MIT, 2,907 stars, pushed 2026-12-03, and ships an agent skill, a local MCP server and
-   typed 8-K item objects (SQ2-5, SQ2-6). [E]
+2. **edgartools is the strongest building block by far, and covers more than its docs say.**
+   Its `ProxyStatement` reads PvP from the XBRL ECD tags, and its current code also extracts
+   the per-NEO Summary Compensation Table (all eight SCT columns plus total), director
+   compensation, CEO pay ratio, beneficial ownership and voting proposals from the HTML with
+   lxml/regex heuristics (✓ C1 as corrected, LEAD-5–7). Its `ProxyStatement.md` doc still says
+   HTML is only for filings without XBRL, so it understates this. Smaller reporting/EGC filers
+   may lack the XBRL data (SQ2-2). MIT, 2,907 stars, pushed 2026-12-03; ships an agent skill, a
+   local MCP server and typed 8-K item objects (SQ2-5, SQ2-6). [E] No accuracy figures for the
+   SCT extractor were found; its code cites a 20-company evaluation (90% on proposals only,
+   self-reported, LEAD-8).
 3. **Existing EDGAR MCP servers give an agent raw text, not compensation.** sec-edgar-mcp
    (AGPL-3.0, 393 stars) has no proxy/comp tool and pages DEF 14A by character offset, with no
    page numbers (C2, SQ2-7–9). [E]
@@ -33,10 +38,11 @@ Claim ids (C1–C10) point to `verdicts/`. Evidence ids (SQ1-…, LEAD-…) poin
    - *Agent skill with parallel workers* (DEF-14A-Extraction): a Codex/Claude skill fans out
      workers over chunks of filings and merges after schema validation; its SCT plan says a
      reconciling total is not proof of a correct row (C7, SQ1-15–17).
-5. **The best-maintained "comp" code avoids LLMs for numbers.** FinRobot (8,515 stars) fills
-   CEO total comp and pay ratio with regexes over edgartools payloads ("No LLM touches these
-   numbers"), and deliberately skips "target" pay in CD&A prose in favour of the SCT total
-   (C5, LEAD-1–2). [E] Rule-based SCT scrapers all use the same recipe: find the heading, skip
+5. **The best-maintained "comp" code avoids LLMs for numbers.** edgartools' extractors are
+   lxml/regex (LEAD-5). FinRobot (8,515 stars) fills CEO total comp and pay ratio with regexes
+   over edgartools payloads ("No LLM touches these numbers"): it takes the CEO total from the
+   pay-ratio disclosure first, then the SCT, and skips "target" pay mentioned in DEF 14A prose
+   (✓ C5 as corrected, LEAD-1–2). [E] Rule-based SCT scrapers all use the same recipe: find the heading, skip
    TOC hits, score tables by header keywords, flatten multi-row headers, strip "(n)" footnote
    markers (SQ2-11–17, SQ1-10). [E]
 6. **There is little labelled data to test against.** The only comp-specific assets on Hugging
@@ -49,13 +55,15 @@ Claim ids (C1–C10) point to `verdicts/`. Evidence ids (SQ1-…, LEAD-…) poin
 
 ### A. Structured data (XBRL ECD)
 - edgartools `ProxyStatement`: PEO SCT total and compensation actually paid, NEO averages, TSR,
-  peer TSR, net income, company-selected measure, per fiscal year (SQ2-1, SQ2-4). ✓ (C1)
+  peer TSR, net income, company-selected measure, most important measures, insider trading
+  policy flag, per fiscal year (SQ2-1, SQ2-4). ✓ (C1)
 - Nothing found that reads other ECD tags (clawback, insider trading policy, option-grant timing)
   into a comp dataset. Not searched in depth: this run was repos only.
 
 ### B. Rule-based table parsing (no LLM)
 | Repo | Table finding | Notes |
 |---|---|---|
+| **dgunning/edgartools** (2,907 stars) | every heading match is a candidate; best-scoring table after any of them wins; lxml DOM | SCT (8 columns + total, per NEO-year), director comp, ownership; pay ratio by regex skipping TOC hits; strips footnote superscripts glued to numbers (LEAD-5–9) |
 | OpenBB SEC provider | first table whose text contains salary, total, stock award, principal position, year; returns markdown | uses TOC page numbers/anchors only to find the section (SQ2-15, SQ2-16) |
 | samchatterley/investor-bot | text nodes matching "Summary Compensation Table", skip TOC hits, take next `<table>` | SQ2-14 |
 | rmallorybpc/external-hire-premium | `pandas.read_html` + keyword scoring; flattens MultiIndex headers; strips "(6)" markers; keeps accession | SQ2-11, SQ2-12 |
@@ -64,14 +72,15 @@ Claim ids (C1–C10) point to `verdicts/`. Evidence ids (SQ1-…, LEAD-…) poin
 | noho/dayu-agent (505 stars) | BeautifulSoup DEF 14A sectioniser: keyword markers incl. Item 402 headings (CD&A, SCT, Director Compensation), TOC detection | LEAD-3, LEAD-4 |
 | FinRobot | regex SCT total + pay-ratio sentence parsing | C5 |
 
-None handles units ("in thousands") explicitly except pennant-proxy-harness's citation check, and
-none returns page numbers usable for citations (`notes/SQ2.md`).
+Units ("in thousands") handling was not seen in these scrapers (pennant-proxy-harness's citation
+check handles it), and none returns page numbers usable for citations (`notes/SQ2.md`; edgartools'
+row entries carry no location field, LEAD-6).
 
 ### C. LLM and agent extraction
 | Repo | Model / framework | Scope | Validation | Citation |
 |---|---|---|---|---|
 | pierpierpy/Execcomp-AI | MinerU PDF tables → Qwen3-VL-32B classify + extract, vLLM guided JSON | SCT only (classifies 10 table types) | Pydantic validation; no row-sum check seen | page index + bbox per table |
-| ajwalsh08/def14a-parser | local Ollama (qwen2.5:7b), pipe-delimited rows + governance Q&A | CEO salary and total; board size, independence, auditor, say-on-pay % | only nulls total when salary > total | none |
+| ajwalsh08/def14a-parser | local Ollama (qwen2.5:7b); model answers in pipe-delimited rows, parsed to JSON in code; plus governance Q&A | CEO salary and total; board size, independence, auditor, say-on-pay % | only nulls total when salary > total | none |
 | dchen024/pennant-proxy-harness | Voyage embeddings + vector retrieval, LLM answers per fact | proxy-voting facts, not comp | quote-in-chunk and value-in-quote checks; errors attributed to parse, retrieval, extraction or citation | chunk id + verbatim quote + bbox |
 | sepehrbeygi/DEF-14A-Extraction | Codex/Claude skill, 20 parallel workers, gpt-5.4 | SCT, outstanding equity awards, beneficial ownership | schema validation at merge; footnote reading; "don't trust a reconciling total" | source filing URL + llm_confidence per row |
 | jfimbett/RA-Crew | CrewAI multi-agent (retriever, cleaner, extractor, calculator, validator, exporter) | metrics such as total CEO comp | LLM unit-aware validation (self-reported) | ~ README unreachable on re-fetch |
@@ -80,7 +89,7 @@ none returns page numbers usable for citations (`notes/SQ2.md`).
 Sources: C3, C4, C6, C7, SQ1-1–20, SQ2-18–19.
 
 ### D. Datasets and models outside GitHub
-- pierjoe/SEC-DEF14A-2005-2022: raw text, 109,087 filings, MIT, no labels (C9). Useful as a
+- pierjoe/SEC-DEF14A-2005-2022: raw text, 109,087 filings, 7.78 GB of parquet (~18.7 GB in memory), MIT, no labels (C9). Useful as a
   retrieval corpus or sampling frame for pre-2023 years.
 - pierjoe/execcomp-ai: SCT images, HTML and VLM-extracted rows, MIT, work in progress (C8).
   Card says ~12,000 records; viewer showed ~111k rows (SQ3-1). Silver data at best.
@@ -93,18 +102,20 @@ These are recommendations [O], derived from the findings above.
 
 | Module | Best available approach found | Reuse |
 |---|---|---|
-| 7 PvP | XBRL ECD via edgartools | **reuse** edgartools (MIT) or replicate its tag list in stdlib |
-| 7 pay ratio | regex over the pay-ratio sentence (FinRobot) or LLM with quote check (Wang & Wang) | copy idea |
-| 1 SCT | locate by heading + TOC skip + header scoring (rule-based), extract with schema-constrained LLM, verify with quote check | copy ideas from dayu-agent, OpenBB, Execcomp-AI, pennant |
-| 4, 5, 6, 9 other tables | nothing LLM-based exists; Execcomp-AI's 10-type table classifier is the closest | build; copy the classifier prompt idea |
+| 7 PvP | XBRL ECD via edgartools | **reuse** edgartools (MIT) |
+| 7 pay ratio | edgartools `extract_ceo_pay_ratio` (regex); LLM with quote check as fallback (Wang & Wang) | **reuse** + fallback |
+| 1 SCT | edgartools `summary_compensation_table` first; schema-constrained Claude extraction when it returns nothing or fails the sum check; verbatim-quote check either way | **reuse** edgartools; copy ideas from Execcomp-AI, pennant |
+| 9 director comp table | edgartools `director_compensation_table`; retainer/fee policy text needs an LLM | **reuse** + build |
+| 4, 5, 6 other tables | nothing found; Execcomp-AI's 10-type table classifier is the closest | build; copy the classifier idea |
 | 2, 3, 8 CD&A narrative | nothing found | build |
 | 10 8-K 5.02 | edgartools typed 8-K items; sec-edgar-mcp `analyze_8k` gives item codes | reuse for retrieval; build extraction |
 
 Design points the evidence supports:
 1. **Citation by verbatim quote, checked in code** (pennant). This matches this repo's
    `check_quotes.py` pattern and the spec's "every value carries a citation".
-2. **Deterministic numbers where a table or tag exists** (FinRobot, edgartools); LLM for
-   locating odd tables and reading narrative.
+2. **Deterministic numbers where a table or tag exists** (edgartools, FinRobot); LLM for
+   odd tables, failed parses and narrative. edgartools has no test-set accuracy for its SCT
+   extractor, so our golden set has to measure it before we rely on it.
 3. **Row-sum reconciliation is a check, not an approval** (DEF-14A-Extraction vs ziqixu22:
    see disagreements).
 4. **Build page numbers ourselves.** No tool returns them; proxy HTML page breaks and TOC page
@@ -119,6 +130,7 @@ Design points the evidence supports:
 | Output format for LLM extraction | Constrained JSON via guided decoding (Execcomp-AI, SQ1-6) | Pipe-delimited rows, because small local models resist JSON (def14a-parser, SQ1-11) | A when the serving stack supports constrained decoding or tool schemas (Claude tool use does); B for small local models without it |
 | Does a reconciling SCT total approve a row? | Yes, as the approval gate plus human review (ziqixu22, SQ1-12) | No: a reconciling total is not proof; read footnotes (DEF-14A-Extraction, SQ1-17) | Use reconciliation as a necessary check; it can pass with wrong column mapping |
 | Pick the first matching table vs return less when ambiguous | First predicate match (OpenBB, SQ2-15) | Return fewer rows when ambiguous (eBull, SQ2-20) | First match is fine for well-formed proxies; for a citation-first tool, ambiguity should become a flag |
+| What edgartools extracts from proxies | XBRL PvP; HTML only when a filing has no XBRL (`ProxyStatement.md`, SQ2-1–3) | Also per-NEO SCT, director comp, pay ratio, ownership from HTML (`core.py`, `html_extractor.py`, LEAD-5–7) | The code is current; the doc predates the HTML extractors (verifier C1) |
 | execcomp-ai size | ~12,000 records (card) | ~111k rows (viewer) | Unresolved; the viewer may count rows, not filings (SQ3-1) |
 
 ## Outdated or superseded material
@@ -128,13 +140,16 @@ Design points the evidence supports:
 - EDGAR-CORPUS last updated 2023-07-14 and covers 1993–2020.
 - Wang & Wang use GPT-4o-mini (2024); accuracy on current models is untested.
 - pierjoe/SEC-DEF14A-2005-2022 and Execcomp-AI stop at 2022, before PvP disclosures.
+- edgartools' `ProxyStatement.md` predates its HTML extractors and understates what the library
+  extracts (C1).
 - dayu-agent's comment that "DEF 14A contains no XBRL" refers to financial statements; PvP has
   been XBRL-tagged since FY2022 proxies (C1).
 
 ## Method and limitations
-- 3 researcher agents (≈40 tool calls) + ~8 lead calls for gaps (FinRobot, dayu-agent, arXiv
-  abstract, repo metadata) + 2 claim-verifier agents for 10 claims. 54 evidence quotes checked
-  against cached pages.
+- 3 researcher agents (≈43 tool calls) + ~15 lead calls for gaps (FinRobot, dayu-agent, arXiv
+  abstract, edgartools code, repo metadata) + 2 claim-verifier agents (≈46 calls) for 10 claims:
+  6 supported, 3 partial (fixed), 1 contradicted (C1, rewritten from the code). 58 evidence
+  quotes checked against cached pages.
 - **Blocked:** `gh api repos/...` per-repo endpoints returned HTTP 403 ("access not enabled") for
   repos outside this session's scope. Search endpoints and raw.githubusercontent.com worked, so
   file trees weren't browsable and some guessed paths 404'd (def14a-parser `extract.py`/`llm.py`/
@@ -150,6 +165,8 @@ Design points the evidence supports:
 
 ## Open questions
 - Does the Wang & Wang dataset download exist and include the retrieval prompts?
-- How does edgartools' own MCP server/skill expose proxies to an agent, and is PvP all of it?
+- How accurate is edgartools' HTML SCT extractor across filers (layout variety, smaller
+  reporting companies, multi-page tables)? No figures found; our golden set should measure it.
+- Does edgartools' MCP server/skill expose `summary_compensation_table` to an agent directly?
 - Would Execcomp-AI's 10-type table classifier prompt work with Claude on HTML tables (it was
   built for page images)?

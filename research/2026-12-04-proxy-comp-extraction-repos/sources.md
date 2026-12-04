@@ -8,13 +8,13 @@
 ## Primary sources (papers, official docs)
 | # | Source | Date | Status | Verdict |
 |---|---|---|---|---|
-| 1 | edgartools `ProxyStatement` docs, `edgar/proxy/docs/ProxyStatement.md` (github.com/dgunning/edgartools) | 2026 | ✓ | Authoritative on what edgartools extracts from proxies: XBRL PvP only |
+| 1 | edgartools proxy code, `edgar/proxy/core.py` and `html_extractor.py` (github.com/dgunning/edgartools) | 2026-12 | ✓ | Authoritative on what edgartools extracts; its `ProxyStatement.md` doc is outdated |
 | 2 | Wang & Wang, "Leveraging Large Language Models to Democratize Access to Costly Datasets for Academic Research", arXiv 2412.02065 (https://arxiv.org/abs/2412.02065) | 2024-12 | ✓ abstract; PDF not cached | Only accuracy claim found for LLM comp extraction (pay ratio); GPT-4o-mini |
 
 ## Repositories
 | # | Repo | Stars | Last push | License | Status | Verdict |
 |---|---|---|---|---|---|---|
-| 1 | https://github.com/dgunning/edgartools | 2,907 | 2026-12-03 | MIT | ✓ | **Reuse**: PvP XBRL, 8-K items, agent skill + MCP server |
+| 1 | https://github.com/dgunning/edgartools | 2,907 | 2026-12-03 | MIT | ✓ (code; docs outdated) | **Reuse**: PvP XBRL, HTML SCT/director comp/pay ratio, 8-K items, agent skill + MCP server |
 | 2 | https://github.com/pierpierpy/Execcomp-AI | 11 | 2026-02-04 | Apache-2.0 | ✓ | Copy idea: table-type classifier, schema-constrained SCT extraction, page+bbox |
 | 3 | https://github.com/dchen024/pennant-proxy-harness | 1 | 2026-09-26 | none shown | ✓ | Copy idea: quote-in-chunk and value-in-quote citation checks |
 | 4 | https://github.com/sepehrbeygi/DEF-14A-Extraction | 1 | 2026-06-21 | none shown | ✓ | Copy idea: agent skill with parallel workers; "don't trust reconciling totals" |
