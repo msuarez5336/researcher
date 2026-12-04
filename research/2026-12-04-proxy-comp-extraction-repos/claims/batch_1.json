@@ -1,0 +1,122 @@
+[
+ {
+  "cid": "C1",
+  "claim": "edgartools' ProxyStatement reads DEF 14A compensation only from the XBRL Executive Compensation Disclosure (Pay Versus Performance) tags; for other compensation data (such as the Summary Compensation Table) its docs say the HTML must be parsed separately, and smaller reporting/emerging growth filers may lack the XBRL data.",
+  "evidence": [
+   {
+    "id": "SQ2-1",
+    "quote": "It extracts executive compensation, pay vs performance metrics, and governance information from XBRL data using the SEC's Executive Compensation Disclosure (ECD) taxonomy.",
+    "url": "https://raw.githubusercontent.com/dgunning/edgartools/main/edgar/proxy/docs/ProxyStatement.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-5da8d52c30.txt"
+   },
+   {
+    "id": "SQ2-2",
+    "quote": "No XBRL data - company may be exempt from Pay vs Performance rules",
+    "url": "https://raw.githubusercontent.com/dgunning/edgartools/main/edgar/proxy/docs/ProxyStatement.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-5da8d52c30.txt"
+   },
+   {
+    "id": "SQ2-3",
+    "quote": "Must parse HTML for compensation data",
+    "url": "https://raw.githubusercontent.com/dgunning/edgartools/main/edgar/proxy/docs/ProxyStatement.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-5da8d52c30.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "stefanoamorelli/sec-edgar-mcp offers no proxy- or compensation-specific tool: for DEF 14A it points to generic get_filing_content (paged by character offset, no page metadata), and get_filing_sections is documented for 10-K/10-Q only.",
+  "evidence": [
+   {
+    "id": "SQ2-7",
+    "quote": "\"tools\": [\"get_filing_content\", \"get_filing_sections\"],",
+    "url": "https://raw.githubusercontent.com/stefanoamorelli/sec-edgar-mcp/main/sec_edgar_mcp/server.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-851c814a71.txt"
+   },
+   {
+    "id": "SQ2-8",
+    "quote": "Extract specific sections from 10-K or 10-Q filings.",
+    "url": "https://raw.githubusercontent.com/stefanoamorelli/sec-edgar-mcp/main/sec_edgar_mcp/server.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-851c814a71.txt"
+   },
+   {
+    "id": "SQ2-9",
+    "quote": "def get_filing_content(identifier: str, accession_number: str, offset: int = 0, max_chars: int = 50000):",
+    "url": "https://raw.githubusercontent.com/stefanoamorelli/sec-edgar-mcp/main/sec_edgar_mcp/server.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-851c814a71.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "Execcomp-AI extracts Summary Compensation Table rows with a vision-language model (Qwen3-VL-32B) called at temperature 0 with guided_json constrained to a Pydantic schema, and records page index and bounding box per table; no total-versus-components check appears in its extraction code.",
+  "evidence": [
+   {
+    "id": "SQ1-1",
+    "quote": "Extracts **Summary Compensation Tables** from 100K+ SEC filings (2005-2022) using:",
+    "url": "https://raw.githubusercontent.com/pierpierpy/Execcomp-AI/main/README.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-3066edd51a.txt"
+   },
+   {
+    "id": "SQ1-5",
+    "quote": "Total compensation. Only populate if explicitly shown in table, otherwise leave null",
+    "url": "https://raw.githubusercontent.com/pierpierpy/Execcomp-AI/main/src/vlm/schemas.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-bdab69f39c.txt"
+   },
+   {
+    "id": "SQ1-6",
+    "quote": "extra_body={\"guided_json\": SummaryCompensationTable.model_json_schema()}",
+    "url": "https://raw.githubusercontent.com/pierpierpy/Execcomp-AI/main/src/vlm/extraction.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-9971f553a2.txt"
+   },
+   {
+    "id": "SQ1-7",
+    "quote": "TABLE_BODY_TRUNCATE = 2000  # Max chars to send for classification",
+    "url": "https://raw.githubusercontent.com/pierpierpy/Execcomp-AI/main/src/vlm/classification.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-fc14a8d4e1.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "pennant-proxy-harness requires the model to return a value, chunk id, verbatim quote and fiscal year for each fact, and checks in code that the quote is in the cited chunk and the value is in the quote, allowing for tables stated in thousands or millions.",
+  "evidence": [
+   {
+    "id": "SQ1-18",
+    "quote": "→ { value, chunk_id, verbatim quote, fiscal_year }",
+    "url": "https://raw.githubusercontent.com/dchen024/pennant-proxy-harness/main/README.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-a4dcfcf01d.txt"
+   },
+   {
+    "id": "SQ1-19",
+    "quote": "Code verifies that the quote is actually in that chunk and that the value is actually in the quote",
+    "url": "https://raw.githubusercontent.com/dchen024/pennant-proxy-harness/main/README.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-a4dcfcf01d.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "FinRobot fills its ProxyCompensation data (CEO total compensation, pay ratio) with deterministic regex code over edgartools payloads, not an LLM, and deliberately skips 'target' CEO pay mentioned in CD&A prose in favour of the Summary Compensation Table total.",
+  "evidence": [
+   {
+    "id": "SQ1-21",
+    "quote": "The deep extraction (parsing the SCT table to dollars + computing",
+    "url": "https://raw.githubusercontent.com/AI4Finance-Foundation/FinRobot/master/finrobot_desktop/finrobot/engine/models/sec.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-48aa4ff1e3.txt"
+   },
+   {
+    "id": "LEAD-1",
+    "quote": "No LLM touches these numbers.",
+    "url": "https://raw.githubusercontent.com/AI4Finance-Foundation/FinRobot/master/finrobot_desktop/finrobot/engine/compute/operators/ownership.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-26357eca57.txt"
+   },
+   {
+    "id": "LEAD-2",
+    "quote": "DEF 14A prose often contains \"target CEO compensation\" before the required",
+    "url": "https://raw.githubusercontent.com/AI4Finance-Foundation/FinRobot/master/finrobot_desktop/finrobot/engine/compute/operators/ownership.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-26357eca57.txt"
+   }
+  ]
+ }
+]

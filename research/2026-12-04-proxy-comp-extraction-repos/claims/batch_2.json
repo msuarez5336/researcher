@@ -1,0 +1,104 @@
+[
+ {
+  "cid": "C6",
+  "claim": "def14a-parser self-reports extracting 1,206 of 1,347 proxies (89.5%) from 236 regional bank holding companies with a local qwen2.5:7b model via Ollama, capturing only salary and total, with pipe-delimited output rather than JSON.",
+  "evidence": [
+   {
+    "id": "SQ1-8",
+    "quote": "Two calls per filing:",
+    "url": "https://raw.githubusercontent.com/ajwalsh08/def14a-parser/main/README.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-43f327990a.txt"
+   },
+   {
+    "id": "SQ1-9",
+    "quote": "Successfully extracted | 1,206 | 89.5% |",
+    "url": "https://raw.githubusercontent.com/ajwalsh08/def14a-parser/main/README.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-43f327990a.txt"
+   },
+   {
+    "id": "SQ1-11",
+    "quote": "_COMP_MAX_CHARS =  8_000   # compensation context: comp table section",
+    "url": "https://raw.githubusercontent.com/ajwalsh08/def14a-parser/main/def14a/extractor.py",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-dd3d1ce8bc.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "sepehrbeygi/DEF-14A-Extraction is a Codex/Claude agent skill that runs parallel workers (default 20, gpt-5.4) over chunks of filings for the SCT, outstanding equity awards and beneficial ownership, and tells workers not to accept a row just because its total reconciles.",
+  "evidence": [
+   {
+    "id": "SQ1-15",
+    "quote": "split input filings into chunk CSVs, run Codex workers over chunks in parallel waves, then merge completed chunk outputs after schema validation.",
+    "url": "https://raw.githubusercontent.com/sepehrbeygi/DEF-14A-Extraction/main/README.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-354ff56d9f.txt"
+   },
+   {
+    "id": "SQ1-16",
+    "quote": "Defaults are `PARALLELISM=20`, `MODEL=gpt-5.4`, and `REASONING_EFFORT=medium`.",
+    "url": "https://raw.githubusercontent.com/sepehrbeygi/DEF-14A-Extraction/main/def14a-table-extraction/SKILL.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-d0e77389d1.txt"
+   },
+   {
+    "id": "SQ1-17",
+    "quote": "Do not accept a row as correct just because the total appears to reconcile.",
+    "url": "https://raw.githubusercontent.com/sepehrbeygi/DEF-14A-Extraction/main/def14a-table-extraction/references/summary-compensation-table/Summary-Compensation-Table-Agent-Plan-V3.md",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/raw.githubusercontent.com-b902a981ec.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "The Hugging Face dataset pierjoe/execcomp-ai covers only the Summary Compensation Table, is marked work in progress, and its authors warn of misclassified and duplicate tables, recommending filtering on sct_probability >= 0.7.",
+  "evidence": [
+   {
+    "id": "SQ3-1",
+    "quote": "This dataset contains Summary Compensation Tables extracted from SEC filings, with:",
+    "url": "https://huggingface.co/datasets/pierjoe/execcomp-ai-sample",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/huggingface.co-d8cdc4c01a.txt"
+   },
+   {
+    "id": "SQ3-2",
+    "quote": "The current version contains ~12,000 records out of a target of 100,000+ SEC filings (2005-2022).",
+    "url": "https://huggingface.co/datasets/pierjoe/execcomp-ai-sample",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/huggingface.co-d8cdc4c01a.txt"
+   },
+   {
+    "id": "SQ3-3",
+    "quote": "Qwen3-VL-32B for classification and extraction",
+    "url": "https://huggingface.co/datasets/pierjoe/execcomp-ai-sample",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/huggingface.co-d8cdc4c01a.txt"
+   },
+   {
+    "id": "SQ3-4",
+    "quote": "Recommendation : Filter by sct_probability >= 0.7 to get high-confidence records only.",
+    "url": "https://huggingface.co/datasets/pierjoe/execcomp-ai-sample",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/huggingface.co-d8cdc4c01a.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "pierjoe/SEC-DEF14A-2005-2022 on Hugging Face is an unlabelled raw-text corpus of 109,087 DEF 14A filings (about 18.7 GB, MIT) covering 2005-2022, so it contains no Pay Versus Performance-era proxies.",
+  "evidence": [
+   {
+    "id": "SQ3-5",
+    "quote": "DEF14A filings downlaoded from SEC",
+    "url": "https://huggingface.co/datasets/pierjoe/SEC-DEF14A-2005-2022",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/huggingface.co-30cd0ee353.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C10",
+  "claim": "Wang and Wang (arXiv 2412.02065) report human-level accuracy collecting CEO pay ratios from about 10,000 proxy statements using GPT-4o-mini with retrieval-augmented generation, at under US$10 and 9 minutes of LLM processing.",
+  "evidence": [
+   {
+    "id": "SQ3-7",
+    "quote": "achieves human-level accuracy in collecting CEO pay ratios from approximately 10,000 proxy statements",
+    "url": "https://arxiv.org/abs/2412.02065",
+    "page": "research/2026-12-04-proxy-comp-extraction-repos/pages/arxiv.org-6e8c0add4f.txt"
+   }
+  ]
+ }
+]
