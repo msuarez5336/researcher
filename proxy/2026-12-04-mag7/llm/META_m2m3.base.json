@@ -1,0 +1,37 @@
+{
+ "base": {
+  "company": "Meta Platforms, Inc.",
+  "ticker": "META",
+  "cik": "1326801",
+  "form": "DEF 14A",
+  "filing_date": "2026-04-16",
+  "accession": "0001628280-26-025532",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+  "table": "cdna",
+  "year": 2025,
+  "fy": 2025,
+  "fye": "2025-12-31"
+ },
+ "neos": [
+  [
+   "Mark Zuckerberg",
+   "Chief Executive Officer"
+  ],
+  [
+   "Susan Li",
+   "Chief Financial Officer"
+  ],
+  [
+   "Christopher K. Cox",
+   "Chief Product Officer"
+  ],
+  [
+   "Javier Olivan",
+   "Chief Operating Officer"
+  ],
+  [
+   "Andrew Bosworth",
+   "Chief Technology Officer"
+  ]
+ ]
+}

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Check every extracted value against the cached filing, then run the quality checks.
 
-Usage (repo root):  python3 .claude/skills/proxy-comp/scripts/check_values.py RUN
-Reads RUN/values/<T>.jsonl (+ <T>_pages.json) and RUN/llm/<T>_pay_ratio.json.
+Usage (repo root):  python3 .claude/skills/proxy-comp/scripts/check_values.py RUN [--ticker T]
+Reads RUN/values/<T>.jsonl (+ <T>_pages.json) and every RUN/llm/<T>_*.json (not templates).
 Writes RUN/out/checks.json (per value: ok + flags) and prints failures only.
 
 Checks
@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from proxy_comp import page_label  # noqa: E402
 
 DASHES = "—–―‒−-"
+VALUE_TYPES = ("Reported", "Target", "Actual", "Calculated")
 
 
 def nows(s):
@@ -42,7 +43,11 @@ def check_citation(v, pages, printed):
     flags, ok = [], True
     snip = nows(v.get("snippet"))
     idx = v.get("page_index")
+    if v.get("value_type") not in VALUE_TYPES:
+        return False, [f"FAIL: value_type must be one of {', '.join(VALUE_TYPES)}"]
     if not snip:
+        if v.get("value", "") == "" and v.get("notes"):
+            return True, []           # Not disclosed, with the reason in notes
         return False, ["FAIL: no snippet"]
     if idx and 0 < idx <= len(pages) and snip in nows(pages[idx - 1]):
         pass
@@ -56,6 +61,12 @@ def check_citation(v, pages, printed):
         else:
             ok = False; flags.append("FAIL: snippet not found in filing text")
     val = v.get("value", "")
+    if v.get("value_type") == "Calculated":
+        if "=" not in v.get("notes", ""):
+            ok = False; flags.append("FAIL: Calculated value needs 'formula = result' and inputs in notes")
+        else:
+            flags.append("Calculated: " + v["notes"])
+        return ok, flags
     if val == "—":
         if not any(c in v.get("snippet", "") for c in DASHES):
             ok = False; flags.append("FAIL: dash value but no dash in snippet")
@@ -64,11 +75,13 @@ def check_citation(v, pages, printed):
     return ok, flags
 
 
-def main(run):
+def main(run, only=None):
     run = Path(run)
     results = []
     for vf in sorted((run / "values").glob("*.jsonl")):
         t = vf.stem
+        if only and t != only:
+            continue
         pg = json.loads((run / "values" / f"{t}_pages.json").read_text())
         pages, printed = pg["pages"], pg["printed"]
         vals = [json.loads(l) for l in open(vf)]
@@ -117,7 +130,7 @@ def main(run):
                     v["page"] = page_label(v["page_index"], printed)
                 ok, flags = check_citation(v, pages, printed)
                 byel[v["key"]] = (i, v, flags)
-                results.append(dict(ticker=t, vid=f"r{i}", ok=ok, flags=flags))
+                results.append(dict(ticker=t, vid=f"{t}_pay_ratio:{i}", ok=ok, flags=flags))
             lf.write_text(json.dumps(rv, indent=1))
             ceo, med, rat = (byel.get(k) for k in ("ceo_total", "median_total", "ratio"))
             sct_totals = {num(c["total"][1]) for (ex, yr), c in rows.items() if yr == fy and "total" in c}
@@ -132,8 +145,30 @@ def main(run):
         elif any(v["table"] == "sct" for v in vals):
             results.append(dict(ticker=t, vid="r-", ok=False, flags=["pay ratio not yet extracted (LLM step)"]))
 
-    (run / "out").mkdir(exist_ok=True)
-    (run / "out" / "checks.json").write_text(json.dumps(results, indent=1))
+        # other LLM-extracted modules (CD&A etc.), quote-checked; final bonus cross-checked to the SCT
+        sct_fy = defaultdict(set)
+        for (ex, yr), c in rows.items():
+            if yr == fy:
+                for k in ("bonus", "non_equity_incentive"):
+                    if k in c and num(c[k][1]):
+                        sct_fy[ex].add(num(c[k][1]))
+        for lf in sorted((run / "llm").glob(f"{t}_*.json")) if (run / "llm").exists() else []:
+            if lf.name.endswith((".template.json", ".base.json")) or lf.stem == f"{t}_pay_ratio":
+                continue
+            rv = json.loads(lf.read_text())
+            for i, v in enumerate(rv):
+                if v.get("page_index") and not v.get("page"):
+                    v["page"] = page_label(v["page_index"], printed)
+                ok, flags = check_citation(v, pages, printed)
+                if (v.get("key") == "ai_final_payout" and v.get("executive") in sct_fy
+                        and num(v.get("value")) not in sct_fy[v["executive"]]):
+                    flags.append("final annual incentive differs from the FY SCT Bonus/Non-equity amounts: review")
+                results.append(dict(ticker=t, vid=f"{lf.stem}:{i}", ok=ok, flags=flags))
+            lf.write_text(json.dumps(rv, indent=1, ensure_ascii=False))
+
+    if not only:   # a per-ticker run (parallel agents) doesn't write the shared checks file
+        (run / "out").mkdir(exist_ok=True)
+        (run / "out" / "checks.json").write_text(json.dumps(results, indent=1))
     by_t = defaultdict(lambda: [0, 0, 0])
     for r in results:
         by_t[r["ticker"]][0] += 1
@@ -148,4 +183,8 @@ def main(run):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("run"); ap.add_argument("--ticker", help="check one ticker only; don't write out/checks.json")
+    a = ap.parse_args()
+    sys.exit(main(a.run, a.ticker))

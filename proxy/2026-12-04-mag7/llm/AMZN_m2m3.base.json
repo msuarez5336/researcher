@@ -1,0 +1,41 @@
+{
+ "base": {
+  "company": "AMAZON COM INC",
+  "ticker": "AMZN",
+  "cik": "1018724",
+  "form": "DEF 14A",
+  "filing_date": "2026-04-09",
+  "accession": "0001104659-26-041026",
+  "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+  "table": "cdna",
+  "year": 2025,
+  "fy": 2025,
+  "fye": "2025-12-31"
+ },
+ "neos": [
+  [
+   "Andrew R. Jassy",
+   "President and Chief Executive Officer"
+  ],
+  [
+   "Jeffrey P. Bezos",
+   "Founder and Executive Chair"
+  ],
+  [
+   "Brian T. Olsavsky",
+   "SVP and Chief Financial Officer"
+  ],
+  [
+   "Matthew S. Garman",
+   "CEO Amazon Web Services"
+  ],
+  [
+   "Douglas J. Herrington",
+   "CEO Worldwide Amazon Stores"
+  ],
+  [
+   "David A. Zapolsky",
+   "SVP, Chief Global Affairs & Legal Officer"
+  ]
+ ]
+}

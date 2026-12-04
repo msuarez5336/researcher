@@ -1,6 +1,6 @@
 ---
 name: proxy-comp
-description: Extract executive and director compensation from SEC proxy statements (DEF 14A) with a page-level citation and a verbatim-snippet check for every value. Covers Module 1 (Summary Compensation Table), Module 7 CEO pay ratio and Module 9 director compensation table, output in the standard output table. Use for "pull the SCT / pay ratio / director comp for <tickers>", "/proxy-comp AAPL MSFT".
+description: Extract executive and director compensation from SEC proxy statements (DEF 14A) with a page-level citation and a verbatim-snippet check for every value. Covers Module 1 (Summary Compensation Table), Module 2 (annual incentive), Module 3 (long-term incentives), Module 7 CEO pay ratio and Module 9 director compensation table, output in the standard output table. Use for "pull the SCT / pay ratio / director comp for <tickers>", "/proxy-comp AAPL MSFT".
 ---
 
 # Proxy compensation extraction
@@ -13,9 +13,9 @@ found verbatim on the cited page.
 
 ## 0. Inputs and defaults
 - Tickers (or CIKs). Fiscal year: the most recent DEF 14A. Scope: all NEOs in the SCT plus
-  all directors in the director table. Modules: 1, 7 (pay ratio), 9 (table).
+  all directors in the director table. Modules: 1, 7 (pay ratio), 9 (table); 2 and 3 when asked.
 - State any default you applied at the top of your reply. Don't ask why the data is needed.
-- Not built yet: Modules 2–6, 8, 10, PvP values, a chosen past fiscal year, 10-K Item 11
+- Not built yet: Modules 4–6, 8, 10, PvP values, a chosen past fiscal year, 10-K Item 11
   filers, smaller reporting companies' scaled disclosure. Say so if asked for them.
 
 ## 1. Setup (once per container)
@@ -33,6 +33,7 @@ python3 $S/proxy_comp.py fetch RUN AAPL MSFT ...   # latest DEF 14A + list of la
 python3 $S/proxy_comp.py extract RUN               # SCT + director table -> RUN/values/
 python3 $S/proxy_comp.py supplements RUN           # screens later DEFA14A/DEFR14A
 python3 $S/proxy_comp.py ratio RUN                 # pay-ratio passages + JSON templates -> RUN/llm/
+python3 $S/proxy_comp.py cdna RUN                  # Modules 2-3: CD&A excerpt + base record -> RUN/llm/
 ```
 
 ## 3. Your steps
@@ -50,6 +51,14 @@ python3 $S/proxy_comp.py ratio RUN                 # pay-ratio passages + JSON t
 3. **Directors with no table** (flag "Director compensation table not located"): find the
    statement in the pages file and record it in `reviews.json` with its page.
 
+4. **Modules 2 and 3** (when asked). Launch one `comp-extractor` agent per company, all in one
+   message (if the type isn't registered yet, a general-purpose agent with `model: sonnet` told
+   to follow `.claude/agents/comp-extractor.md`). Brief: `RUN`, `T`, "write only
+   RUN/llm/T_m2m3.json; pass --ticker T to check_values.py". When they return, run
+   `proxy_comp.py verify-batch RUN` and launch one `comp-verifier` (fresh context; never pass
+   the extractor's notes or replies) on all batch files. Apply every non-`correct` verdict to the
+   value in `T_m2m3.json` (fix it, or set value "" with the reason) and list it in flags.
+
 ## 4. Check, fix, output
 ```bash
 python3 $S/check_values.py RUN      # exit 1 on any FAIL
@@ -59,7 +68,9 @@ python3 $S/proxy_comp.py table RUN  # RUN/out/standard_table.csv, flags.md, sour
   is removed, not guessed. Page mismatches are auto-corrected and flagged.
 - Checks: snippet on the cited page; value inside its snippet; SCT components sum to Total;
   each NEO has an FY row; interim/former titles; pay-ratio CEO total equals an SCT Total;
-  disclosed ratio = CEO / median within 1.
+  disclosed ratio = CEO / median within 1; Modules 2–3 values sit inside a verbatim quote on the
+  cited page, value types are valid, Calculated values carry a formula, and each NEO's final
+  annual incentive matches an FY SCT Bonus or Non-equity amount (else flagged).
 - Reply with: assumptions, a short per-company summary (FY, NEOs, CEO total, ratio, director
   count), the contents of `flags.md` that need human judgment, and the output paths. No
   opinions or benchmarking unless asked.

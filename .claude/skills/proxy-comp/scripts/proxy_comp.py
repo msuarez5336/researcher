@@ -9,6 +9,8 @@ Subcommands (run from repo root; RUN is a folder like proxy/2026-12-04-mag7):
   extract RUN [TICKER...]        SCT + director comp with page, section and row snippet -> RUN/values/<T>.jsonl
   supplements RUN [TICKER...]    screen DEFA14A/DEFR14A filed after the DEF 14A for comp-table corrections
   ratio   RUN [TICKER...]        pay-ratio candidate passages for the LLM step -> RUN/llm/<T>_ratio_candidates.md
+  cdna    RUN [TICKER...]        CD&A excerpt with page markers + base record for Modules 2-3 -> RUN/llm/
+  verify-batch RUN [TICKER...]   sample load-bearing Module 2-3 values + cited page for a fresh verifier -> RUN/verify/
   table   RUN                    merge values + checked LLM values -> RUN/out/standard_table.csv
 """
 import argparse, csv, json, os, re, sys
@@ -358,6 +360,73 @@ def cmd_ratio(run, t):
     print(f"{t}: {n} passage(s) -> llm/{t}_ratio_candidates.md, template llm/{t}_pay_ratio.template.json")
 
 
+# ── CD&A excerpt (Modules 2 and 3, LLM step) ───────────────────────
+
+def cmd_cdna(run, t):
+    """Write the CD&A pages (through 3 pages past the SCT) with page markers, plus a base record."""
+    meta = json.loads((run / "meta" / f"{t}.json").read_text())
+    pg = json.loads((run / "values" / f"{t}_pages.json").read_text())
+    info = json.loads((run / "values" / f"{t}_flags.json").read_text())
+    pages, printed = pg["pages"], pg["printed"]
+    vals = [json.loads(l) for l in open(run / "values" / f"{t}.jsonl")]
+    sct = [v for v in vals if v["table"] == "sct"]
+    if not sct:
+        sys.exit(f"{t}: no SCT extracted; run extract first")
+    sct_page = sct[0]["page_index"]
+    hits = [i + 1 for i, p in enumerate(pages) if re.search(r"(?i)compensation discussion (?:and|&) analysis", p)]
+    start = next((h for h in hits if sct_page - 35 <= h < sct_page), max(1, sct_page - 25))
+    end = min(len(pages), sct_page + 3)
+    neos = []
+    for v in sct:
+        if v["year"] == info["fy"] and (v["executive"], v["title"]) not in neos:
+            neos.append((v["executive"], v["title"]))
+    out = [f"# CD&A excerpt: {t} {meta['company']} {meta['form']} filed {meta['filing_date']} (FY{info['fy']}, FYE {info['fye']})",
+           f"HTML pages {start}-{end} of {len(pages)}. Cite page_index from the markers.",
+           "NEOs (as in the SCT): " + "; ".join(f"{n} ({ti})" for n, ti in neos), ""]
+    for i in range(start, end + 1):
+        out += [f"=== page_index {i} (printed page {page_label(i, printed)}) ===", pages[i - 1], ""]
+    base = dict(company=meta["company"], ticker=t, cik=meta["cik"], form=meta["form"],
+                filing_date=meta["filing_date"], accession=meta["accession"], url=meta["url"],
+                table="cdna", year=info["fy"], fy=info["fy"], fye=info["fye"])
+    (run / "llm").mkdir(exist_ok=True)
+    (run / "llm" / f"{t}_cdna.md").write_text("\n".join(out))
+    (run / "llm" / f"{t}_m2m3.base.json").write_text(json.dumps(dict(base=base, neos=neos), indent=1))
+    print(f"{t}: CD&A pages {start}-{end} ({sum(len(pages[i - 1]) for i in range(start, end + 1)):,} chars) -> llm/{t}_cdna.md")
+
+
+# ── verification sample (fresh-context verifier) ───────────────────
+
+VERIFY_PRIORITY = ["ai_target_pct", "ai_final_payout", "ai_metric_weight", "ai_formulaic_pct", "ai_max_pct",
+                   "psu_range", "psu_metric_weight", "lti_target_usd", "psu_comparator", "psu_cycle_payout",
+                   "lti_one_time", "ai_discretion", "lti_mix", "lti_vesting", "ai_program"]
+
+
+def cmd_verify_batch(run, t, n=8):
+    """Pick up to n load-bearing LLM values for T and write them, with the full cited page, for a verifier."""
+    lf = run / "llm" / f"{t}_m2m3.json"
+    if not lf.exists():
+        return print(f"{t}: no m2m3 file")
+    pg = json.loads((run / "values" / f"{t}_pages.json").read_text())
+    vals = json.loads(lf.read_text())
+    picked, seen = [], set()
+    for key in VERIFY_PRIORITY:
+        for i, v in enumerate(vals):
+            if v.get("key") == key and v.get("value") and (key, v.get("executive")) not in seen and len(picked) < n:
+                picked.append(i); seen.add((key, v.get("executive")))
+                break
+    batch = []
+    for i in picked:
+        v = vals[i]; idx = v.get("page_index")
+        batch.append(dict(vid=f"{t}_m2m3:{i}", company=v["company"], fiscal_year=v["fy"], fye=v["fye"],
+                          executive=v["executive"], element=v["element"], value=v["value"], unit=v["unit"],
+                          value_type=v["value_type"], page_index=idx,
+                          page_text=pg["pages"][idx - 1] if idx else "",
+                          next_page_start=pg["pages"][idx][:1500] if idx and idx < len(pg["pages"]) else ""))
+    (run / "verify").mkdir(exist_ok=True)
+    (run / "verify" / f"{t}_batch.json").write_text(json.dumps(batch, indent=1, ensure_ascii=False))
+    print(f"{t}: {len(batch)} values -> verify/{t}_batch.json")
+
+
 # ── supplements screen ──────────────────────────────────────────────
 
 SUPP_TERMS = ["summary compensation table", "pay ratio", "director compensation", "correct", "erratum",
@@ -414,9 +483,10 @@ def cmd_table(run):
                     rows.append((dict(v0, key=col, element=SCT_LABELS[col], value="", snippet="",
                                       notes="column not presented in the SCT (SEC rules allow omitting a column with no amounts)"), None))
     if (run / "llm").exists():
-        for lf in sorted((run / "llm").glob("*_pay_ratio.json")):
-            rows += [(v, f"r{i}") for i, v in enumerate(json.loads(lf.read_text()))]
-    order = {"1 SCT": 0, "7 Pay ratio": 1, "9 Director comp": 2}
+        for lf in sorted((run / "llm").glob("*.json")):
+            if not lf.name.endswith((".template.json", ".base.json")):
+                rows += [(v, f"{lf.stem}:{i}") for i, v in enumerate(json.loads(lf.read_text()))]
+    order = {"1 SCT": 0, "2 Annual incentive": 1, "3 LTI": 2, "7 Pay ratio": 3, "9 Director comp": 4}
     rows.sort(key=lambda r: (r[0]["ticker"], order.get(r[0]["module"], 9)))
     (run / "out").mkdir(exist_ok=True)
     n_fail = 0
@@ -430,7 +500,7 @@ def cmd_table(run):
                 notes.insert(0, "CHECK FAILED")
             if v.get("year") and v.get("fy") and v["year"] != v["fy"]:
                 notes.insert(0, f"prior-year value shown in the FY{v['fy']} proxy")
-            value = v["value"] if v.get("value") != "" else "Not disclosed"
+            value = v["value"] if v.get("value") != "" else (v.get("not_disclosed_label") or "Not disclosed")
             yr = v.get("year") or v.get("fy")
             fy_label = f"FY{yr}" + (f" ({v['fye']})" if v.get("fye") and yr == v.get("fy") else "")
             w.writerow([v["company"], v["ticker"], v["cik"], fy_label, v.get("executive", ""), v.get("title", ""),
@@ -480,7 +550,7 @@ def cmd_table(run):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["fetch", "extract", "supplements", "ratio", "table"])
+    ap.add_argument("cmd", choices=["fetch", "extract", "supplements", "ratio", "cdna", "verify-batch", "table"])
     ap.add_argument("run"); ap.add_argument("tickers", nargs="*")
     a = ap.parse_args(); run = Path(a.run)
     tickers = [t.upper() for t in a.tickers] or sorted(p.stem for p in (run / "meta").glob("*.json"))
@@ -490,6 +560,10 @@ def main():
         for t in tickers: extract_tables(run, t)
     elif a.cmd == "supplements":
         for t in tickers: cmd_supplements(run, t)
+    elif a.cmd == "verify-batch":
+        for t in tickers: cmd_verify_batch(run, t)
+    elif a.cmd == "cdna":
+        for t in tickers: cmd_cdna(run, t)
     elif a.cmd == "ratio":
         for t in tickers: cmd_ratio(run, t)
     else:

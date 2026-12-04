@@ -1,0 +1,41 @@
+{
+ "base": {
+  "company": "Apple Inc.",
+  "ticker": "AAPL",
+  "cik": "320193",
+  "form": "DEF 14A",
+  "filing_date": "2026-01-08",
+  "accession": "0001308179-26-000008",
+  "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm",
+  "table": "cdna",
+  "year": 2025,
+  "fy": 2025,
+  "fye": "2025-09-27"
+ },
+ "neos": [
+  [
+   "Tim Cook",
+   "Chief Executive Officer"
+  ],
+  [
+   "Kevan Parekh",
+   "Senior Vice President, Chief Financial Officer"
+  ],
+  [
+   "Kate Adams",
+   "Senior Vice President, General Counsel and Secretary"
+  ],
+  [
+   "Sabih Khan",
+   "Senior Vice President, Chief Operating Officer"
+  ],
+  [
+   "Luca Maestri",
+   "Former Senior Vice President, Chief Financial Officer"
+  ],
+  [
+   "Deirdre O\u2019Brien",
+   "Senior Vice President, Retail + People"
+  ]
+ ]
+}

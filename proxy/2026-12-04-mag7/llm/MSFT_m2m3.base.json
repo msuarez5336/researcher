@@ -1,0 +1,37 @@
+{
+ "base": {
+  "company": "MICROSOFT CORP",
+  "ticker": "MSFT",
+  "cik": "789019",
+  "form": "DEF 14A",
+  "filing_date": "2026-10-21",
+  "accession": "0001193125-26-427849",
+  "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+  "table": "cdna",
+  "year": 2026,
+  "fy": 2026,
+  "fye": "2026-06-30"
+ },
+ "neos": [
+  [
+   "Satya Nadella",
+   "Chairman and Chief Executive Officer"
+  ],
+  [
+   "Amy E. Hood",
+   "Executive Vice President and Chief Financial Officer"
+  ],
+  [
+   "Judson B. Althoff",
+   "Chief Executive Officer, Microsoft Commercial Business"
+  ],
+  [
+   "Takeshi Numoto",
+   "Executive Vice President and Chief Marketing Officer"
+  ],
+  [
+   "Bradford L. Smith",
+   "Vice Chair and President"
+  ]
+ ]
+}

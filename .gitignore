@@ -7,3 +7,4 @@ __pycache__/
 # cached SEC filings for proxy-comp runs
 proxy/*/filings/
 proxy/*/values/*_pages.json
+proxy/*/llm/*_cdna.md
