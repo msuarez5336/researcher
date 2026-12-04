@@ -145,4 +145,4 @@ evaluation data for the user's agent. Record any reported accuracy with the numb
 ```
 
 ## Approval
-- [ ] Pending user approval (revision 2: repos only, per user on 2026-12-04).
+- [x] User approved revision 2 (repos only) on 2026-12-04.
