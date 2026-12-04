@@ -619,19 +619,19 @@
  },
  {
   "ticker": "AAPL",
-  "vid": "r0",
+  "vid": "AAPL_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "AAPL",
-  "vid": "r1",
+  "vid": "AAPL_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "AAPL",
-  "vid": "r2",
+  "vid": "AAPL_pay_ratio:2",
   "ok": true,
   "flags": []
  },
@@ -1117,19 +1117,19 @@
  },
  {
   "ticker": "AMZN",
-  "vid": "r0",
+  "vid": "AMZN_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "AMZN",
-  "vid": "r1",
+  "vid": "AMZN_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "AMZN",
-  "vid": "r2",
+  "vid": "AMZN_pay_ratio:2",
   "ok": true,
   "flags": []
  },
@@ -1891,19 +1891,19 @@
  },
  {
   "ticker": "GOOGL",
-  "vid": "r0",
+  "vid": "GOOGL_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "GOOGL",
-  "vid": "r1",
+  "vid": "GOOGL_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "GOOGL",
-  "vid": "r2",
+  "vid": "GOOGL_pay_ratio:2",
   "ok": true,
   "flags": []
  },
@@ -2695,19 +2695,19 @@
  },
  {
   "ticker": "META",
-  "vid": "r0",
+  "vid": "META_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "META",
-  "vid": "r1",
+  "vid": "META_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "META",
-  "vid": "r2",
+  "vid": "META_pay_ratio:2",
   "ok": true,
   "flags": []
  },
@@ -3529,19 +3529,19 @@
  },
  {
   "ticker": "MSFT",
-  "vid": "r0",
+  "vid": "MSFT_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "MSFT",
-  "vid": "r1",
+  "vid": "MSFT_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "MSFT",
-  "vid": "r2",
+  "vid": "MSFT_pay_ratio:2",
   "ok": true,
   "flags": []
  },
@@ -4213,19 +4213,19 @@
  },
  {
   "ticker": "NVDA",
-  "vid": "r0",
+  "vid": "NVDA_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "NVDA",
-  "vid": "r1",
+  "vid": "NVDA_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "NVDA",
-  "vid": "r2",
+  "vid": "NVDA_pay_ratio:2",
   "ok": true,
   "flags": []
  },
@@ -4609,19 +4609,19 @@
  },
  {
   "ticker": "TSLA",
-  "vid": "r0",
+  "vid": "TSLA_pay_ratio:0",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "TSLA",
-  "vid": "r1",
+  "vid": "TSLA_pay_ratio:1",
   "ok": true,
   "flags": []
  },
  {
   "ticker": "TSLA",
-  "vid": "r2",
+  "vid": "TSLA_pay_ratio:2",
   "ok": true,
   "flags": []
  }
