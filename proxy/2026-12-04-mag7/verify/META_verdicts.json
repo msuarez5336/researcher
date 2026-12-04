@@ -1,0 +1,52 @@
+[
+ {
+  "vid": "META_m2m3:2",
+  "verdict": "correct",
+  "fix": "",
+  "quote": ""
+ },
+ {
+  "vid": "META_m2m3:11",
+  "verdict": "correct",
+  "fix": "",
+  "quote": ""
+ },
+ {
+  "vid": "META_m2m3:6",
+  "verdict": "wrong_executive",
+  "fix": "All NEOs other than Mark Zuckerberg",
+  "quote": "All of our named executive officers, except our CEO, participated in the Bonus Plan in 2025.",
+  "applied": true
+ },
+ {
+  "vid": "META_m2m3:9",
+  "verdict": "correct",
+  "fix": "",
+  "quote": ""
+ },
+ {
+  "vid": "META_m2m3:15",
+  "verdict": "correct",
+  "fix": "",
+  "quote": ""
+ },
+ {
+  "vid": "META_m2m3:10",
+  "verdict": "wrong_executive",
+  "fix": "All NEOs other than Mark Zuckerberg",
+  "quote": "All of our named executive officers, except our CEO, participated in the Bonus Plan in 2025.",
+  "applied": true
+ },
+ {
+  "vid": "META_m2m3:24",
+  "verdict": "correct",
+  "fix": "",
+  "quote": ""
+ },
+ {
+  "vid": "META_m2m3:25",
+  "verdict": "correct",
+  "fix": "",
+  "quote": ""
+ }
+]

@@ -535,6 +535,8 @@ def cmd_table(run):
                 items.append(f"{r['form']} {r['filing_date']} mentions {', '.join(r['hits'])}: review for corrections ({r['url']})")
         reviews = json.loads((run / "reviews.json").read_text()) if (run / "reviews.json").exists() else {}
         items += [f"REVIEWED: {x}" for x in reviews.get(t, [])]
+        ri = json.loads((run / "review_items.json").read_text()) if (run / "review_items.json").exists() else {}
+        items += [f"FOR REVIEW: {x}" for x in ri.get(t, [])]
         if scr:
             items.append(f"later proxy filings screened: {len(scr)}; needing review: {sum(r['needs_review'] for r in scr)}")
         if not info.get("fye"):

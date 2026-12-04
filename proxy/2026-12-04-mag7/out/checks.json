@@ -990,6 +990,36 @@
   "flags": []
  },
  {
+  "ticker": "AAPL",
+  "vid": "AAPL_m2m3:59",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "AAPL_m2m3:60",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "AAPL_m2m3:61",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "AAPL_m2m3:62",
+  "ok": true,
+  "flags": []
+ },
+ {
+  "ticker": "AAPL",
+  "vid": "AAPL_m2m3:63",
+  "ok": true,
+  "flags": []
+ },
+ {
   "ticker": "AMZN",
   "vid": "v0",
   "ok": true,
