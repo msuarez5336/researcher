@@ -24,8 +24,8 @@ Status: ✓ verified against the original page · ~ read via summary/snippet onl
 | 15 | [Grassley press release on the 2013 Senate staff report](https://www.grassley.senate.gov/news/news-releases/senators-release-report-dental-clinics-skirt-regulations) | Government | 2013-07 | ✓ press release; report not read | SQ1-3 | Single-company Medicaid case; don't generalise. |
 | 16 | [D Magazine Best Dentists](https://www.dmagazine.com/awards_and_events/best-dentists/) | Publisher methodology | 2026-07 | ✓ | SQ4-1..3 | Peer vote, no outcomes; tie-breaker only. |
 | 17 | [CMS Medicaid/CHIP dental dataset](https://catalog.data.gov/dataset/dental-services-provided-to-medicaid-and-chip-beneficiaries-under-age-19) | Federal data | 2024-01-05 | ✓ | SQ2-14 | Not usable per dentist. |
-| 18 | [Okike et al., JMIR 2016](https://www.jmir.org/2016/12/e324) | Peer-reviewed, cardiac surgery | 2016-12 | see verdicts/batch_1 | SQ3-5 | Medical, not dental. |
-| 19 | [JMIR 2020 Healthgrades dentist review topics](https://jmir.org/2020/7/e18652/PDF) | Peer-reviewed text mining | 2020-07 | see verdicts/batch_1 | SQ3-7 | Supports mining review text for upsell themes. |
+| 18 | [Okike et al., JMIR 2016](https://www.jmir.org/2016/12/e324) | Peer-reviewed, cardiac surgery | 2016-12 | ✓ via Europe PMC (PMC5192234) | SQ3-5 | Medical, not dental. |
+| 19 | [JMIR 2020 Healthgrades dentist review topics](https://jmir.org/2020/7/e18652/PDF) | Peer-reviewed text mining | 2020-07 | ✓ abstract via Europe PMC | SQ3-7 | Supports mining review text for upsell themes. |
 | 20 | [Daskivich et al., JAMIA 2018](https://academic.oup.com/jamia/article/25/4/401/4107665) | Peer-reviewed | 2018-04 | ~ (403) | SQ3-6 | Supports "ratings ≠ outcomes"; unverified. |
 | 21 | [ADA 2015 periodontitis guideline](https://www.ada.org/en/resources/research/science-and-research-institute/evidence-based-dental-research/nonsurgical-treatment-of-periodontitis-guideline) | Clinical guideline | 2015 | ~ | SQ4-12 | Criteria not extracted. |
 

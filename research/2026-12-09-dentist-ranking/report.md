@@ -11,14 +11,14 @@ noted) · **~** read only via a summary or search snippet, not verified.
 1. **Overtreatment is common enough to plan around.** In a Swiss field experiment, a test
    patient who needed no treatment visited 180 dentists, and 28% recommended treatment anyway,
    with large differences between dentists. [E] ([Gottschalk, Mimra & Waibel, *Economic Journal*
-   2020](https://econpapers.repec.org/RePEc:oup:econjl:v:130:y:2020:i:629:p:1346-1383.)) ✓
+   2020](https://econpapers.repec.org/RePEc:oup:econjl:v:130:y:2020:i:629:p:1346-1383.), DOI 10.1093/ej/ueaa024) ✓ (verified)
    This is Swiss data, and no comparable US field experiment was found.
 2. **Star ratings measure service, not clinical quality.** The outcome studies found are all
    medical, not dental. In cardiac surgery, online ratings did not correlate with risk-adjusted
-   mortality (r = −0.06, P = .13). [E] ([Okike et al., JMIR 2016](https://www.jmir.org/2016/12/e324)) {{C4}}
+   mortality (r = −0.06, P = .13). [E] ([Okike et al., JMIR 2016](https://www.jmir.org/2016/12/e324)) ✓ (verified)
 3. **Review text is more useful than the star average.** A text-mining study of Healthgrades
    reviews of US dentists found "high-pressure sales and unnecessary dental work" as a review
-   theme. [E] ([JMIR 2020](https://jmir.org/2020/7/e18652/PDF)) {{C5}}
+   theme. [E] ([JMIR 2020](https://jmir.org/2020/7/e18652/PDF)) ✓ (verified)
 4. **No public dataset rates individual dentists' clinical quality.**
    - Dental Quality Alliance measures are plan and programme level. Clinician-level measures
      are still in interim testing. [O] ([ADA/DQA](https://www.ada.org/en/science-research/dental-quality-alliance)) ✓
@@ -47,8 +47,9 @@ noted) · **~** read only via a summary or search snippet, not verified.
 
 - **[E] It varies a lot by dentist.** In the Swiss experiment, the same healthy patient got
   anything from no treatment to several procedures recommended. ✓
-  - Patients who appeared better off received significantly fewer overtreatment
-    recommendations. [E] ✓ {{C2}}
+  - In standard visits, patients who appeared better off received significantly fewer
+    overtreatment recommendations. The authors call the role of socio-economic status
+    complex. [E] ✓
   - Practical point for the tool: patients who seem informed may get more conservative advice.
     The first-visit scorecard is partly about signalling that.
 - **[E~] Price transparency and waiting times, from the same experiment (search summary only,
@@ -60,7 +61,7 @@ noted) · **~** read only via a summary or search snippet, not verified.
 - **Private-equity ownership.**
   - [E] A US claims study of PE-acquired offices found submitted charges rose about 3.3%, with
     a shift from preventive toward restorative procedures. Negotiated payments were unchanged.
-    ([Nasseh et al., *Health Services Research* 2025, via Dental Economics](https://dentaleconomics.com/macro-op-ed/industry-news/news/55341670/how-does-private-equity-ownership-really-affect-dental-practices)) {{C3}}
+    ([Nasseh et al., *Health Services Research* 2025, via Dental Economics](https://dentaleconomics.com/macro-op-ed/industry-news/news/55341670/how-does-private-equity-ownership-really-affect-dental-practices)) ✓ (verified)
   - This shows a change in treatment mix, not that the extra treatment was unnecessary.
 - **[O] Corporate dentistry in Medicaid.** The 2013 Senate staff report (Grassley–Baucus) found
   "unnecessary treatment on children". It is largely a single-company case (Small Smiles), and
@@ -75,8 +76,8 @@ noted) · **~** read only via a summary or search snippet, not verified.
 
 ## What online ratings can and cannot tell you
 
-- **[E~] No link to outcomes in medicine.** Ratings did not track surgical mortality (Okike 2016)
-  or specialty performance scores (Daskivich et al., JAMIA 2018, 78 physicians). Older studies
+- **No link to outcomes in medicine.** [E] Ratings did not track surgical mortality (Okike 2016, ✓ via Europe PMC full text). [E~]
+  Ratings also did not track specialty performance scores (Daskivich et al., JAMIA 2018, 78 physicians). Older studies
   found positive correlations with credential-type measures.
 - **[O] Dentists solicit reviews, and dental reviews mostly reflect service.** ProPublica's
   2015 analysis of Yelp health reviews found dentists more often "actively seeking out customers
@@ -162,7 +163,7 @@ agreed, once the tool has users.
 
 | Signal | Weight | Source | Evidence | Notes |
 |---|---|---|---|---|
-| Conservative-care language in reviews: mentions of upselling, pressure, "said I needed X, second dentist said no" (−); "explained options", "didn't push", "watch and wait" (+) | 30 | Review text from Zocdoc, Google or Yelp, read live | [E~] JMIR 2020 theme | Classify with an LLM on the fly; store only the derived score. Check that this is allowed under each platform's terms. |
+| Conservative-care language in reviews: mentions of upselling, pressure, "said I needed X, second dentist said no" (−); "explained options", "didn't push", "watch and wait" (+) | 30 | Review text from Zocdoc, Google or Yelp, read live | [E] JMIR 2020 theme ✓; not validated against outcomes | Classify with an LLM on the fly; store only the derived score. Check that this is allowed under each platform's terms. |
 | Adjusted rating (Wilson lower bound or Bayesian average) | 15 | Zocdoc, Google | [E~] weak link to quality | Service quality only; never the main term. |
 | Discipline record (not excluded by the gate) | 15 | TSBDE lookup | [O] regulator record | Full points if clean. |
 | Posts prices or gives written estimates up front | 10 | Practice website, Zocdoc profile (manual or LLM-checked) | [E~] Gottschalk, unverified | Raise to 15 if the paper confirms the effect. |
@@ -212,7 +213,10 @@ Over time, how often second opinions agree becomes the tool's own quality data.
 - Four `researcher` agents, about 15 tool calls each, on 2026-12-09.
 - 41 evidence items. 33 quotes matched their cached pages word for word. The other 8 rest on
   search snippets of pages that were blocked, and are marked ~.
-- Ten load-bearing claims went to two independent `claim-verifier` agents (see `verdicts/`).
+- Ten load-bearing claims went to two independent `claim-verifier` agents (see `verdicts/`):
+  eight supported, two narrowed (socio-economic effect limited to standard visits; Google also
+  allows caching coordinates for 30 days). None were contradicted. The Okike and JMIR 2020
+  studies were verified through Europe PMC after jmir.org failed.
 - **Blocked:**
   - zocdoc.com (403 on every page)
   - academic.oup.com, houstoniamag.com, healthcaredive.com (403)
