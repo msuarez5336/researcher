@@ -199,7 +199,7 @@ Over time, how often second opinions agree becomes the tool's own quality data.
 | Question | Position A | Position B | When each holds |
 |---|---|---|---|
 | Do corporate or large practices treat more aggressively? | Yes: PE-acquired offices shift toward restorative work and raise charges (Nasseh 2025); Senate report on Small Smiles | No: large groups drilled early decay less than solo dentists (US research-network studies, ~) | A fits PE ownership and Medicaid chains with production incentives. B fits integrated or salaried groups with clinical protocols. Ownership model and pay structure matter more than size. |
-| Do online ratings reflect quality? | Positive correlation with credentials and safety measures (older studies, Doyle review, ~) | No correlation with measured outcomes (Okike 2016, Daskivich 2018, ~) | A holds for credential proxies, B for hard outcomes. Neither is dental. |
+| Do online ratings reflect quality? | Positive correlation with credentials and safety measures (older studies, Doyle review, ~) | No correlation with measured outcomes (Okike 2016 ✓, Daskivich 2018 ~) | A holds for credential proxies, B for hard outcomes. Neither is dental. |
 | Are Zocdoc advertisers always at the top? | Zocdoc pages describe Sponsored Results "above" regular results | Other Zocdoc help text describes personalised ordering | Unresolved; zocdoc.com blocked our fetches. |
 
 ## Outdated or superseded material
