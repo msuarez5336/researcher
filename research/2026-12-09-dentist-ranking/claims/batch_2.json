@@ -1,0 +1,72 @@
+[
+ {
+  "cid": "C6",
+  "claim": "The Texas State Board of Dental Examiners publishes its full licensee database (dentists and others) as comma-separated text updated every 24 hours.",
+  "evidence": [
+   {
+    "quote": "The database files will be updated every 24 hours. The information is available as comma separated text which can be saved as a file or viewed in your web browser.",
+    "url": "https://tsbde.texas.gov/resources/licensee-lists/",
+    "page": "research/2026-12-09-dentist-ranking/pages/tsbde.texas.gov-26cbf31dfb.txt"
+   },
+   {
+    "quote": "The initial search may be requested by city, county, zip code, zip code ranges, specialty, date of birth, year graduated, school attended, method of licensure, status of the license, and gender.",
+    "url": "https://tsbde.texas.gov/resources/licensee-lists/",
+    "page": "research/2026-12-09-dentist-ranking/pages/tsbde.texas.gov-26cbf31dfb.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "The TSBDE public license search shows all disciplinary actions and remedial plans.",
+  "evidence": [
+   {
+    "quote": "All disciplinary actions and remedial plans can now be found using this search function.",
+    "url": "https://tsbde.texas.gov/resources/public-license-search",
+    "page": "research/2026-12-09-dentist-ranking/pages/tsbde.texas.gov-c06c5945f0.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "Google Places API terms forbid caching or storing Places content except place IDs.",
+  "evidence": [
+   {
+    "quote": "You must not pre-fetch, cache, or store Places API content beyond the allowed exceptions, although the place_id is exempt from caching restrictions.",
+    "url": "https://developers.google.com/maps/documentation/places/web-service/policies",
+    "page": "research/2026-12-09-dentist-ranking/pages/developers.google.com-beb405e3a1.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "Zocdoc's published agent policy forbids copying, reselling or republishing Zocdoc provider and review data.",
+  "evidence": [
+   {
+    "quote": "Do not copy, resell, or republish Zocdoc provider, review, insurance, availability, or appointment data.",
+    "url": "https://www.zocdoc.com/business/welcome-agents.md",
+    "page": "research/2026-12-09-dentist-ranking/pages/www.zocdoc.com-388290f095.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C10",
+  "claim": "ADA/FDA radiograph guidance: adult recall patients without clinical caries and not at increased risk get bitewings every 24-36 months; those with caries or increased risk every 6-18 months. The guidance supplements professional judgment.",
+  "evidence": [
+   {
+    "quote": "Posterior bitewing exam at 24-36 month intervals",
+    "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/selection-patients-dental-radiographic-examinations",
+    "page": "research/2026-12-09-dentist-ranking/pages/www.fda.gov-0c6f99dd43.txt"
+   },
+   {
+    "quote": "Posterior bitewing exam at 6-18 month intervals",
+    "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/selection-patients-dental-radiographic-examinations",
+    "page": "research/2026-12-09-dentist-ranking/pages/www.fda.gov-0c6f99dd43.txt"
+   },
+   {
+    "quote": "These guidelines were developed to serve as an adjunct to the dentist’s professional judgment of how to best use diagnostic imaging for each patient.",
+    "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/selection-patients-dental-radiographic-examinations",
+    "page": "research/2026-12-09-dentist-ranking/pages/www.fda.gov-0c6f99dd43.txt"
+   }
+  ]
+ }
+]

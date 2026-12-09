@@ -1,0 +1,62 @@
+[
+ {
+  "cid": "C1",
+  "claim": "In a Swiss field experiment, a test patient who needed no treatment visited 180 dentists; 28% recommended overtreatment, with large variation between dentists.",
+  "evidence": [
+   {
+    "quote": "We observe an overtreatment recommendation rate of 28% and a striking heterogeneity in treatment recommendations.",
+    "url": "https://econpapers.repec.org/RePEc:oup:econjl:v:130:y:2020:i:629:p:1346-1383.",
+    "page": "research/2026-12-09-dentist-ranking/pages/econpapers.repec.org-1d4ed481c0.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "In the same experiment, patients of higher apparent socio-economic status received significantly fewer overtreatment recommendations.",
+  "evidence": [
+   {
+    "quote": "Furthermore, we find significantly fewer overtreatment recommendations for patients with higher socio-economic status compared with lower so",
+    "url": "https://econpapers.repec.org/RePEc:oup:econjl:v:130:y:2020:i:629:p:1346-1383.",
+    "page": "research/2026-12-09-dentist-ranking/pages/econpapers.repec.org-1d4ed481c0.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "A US claims study (Nasseh et al., Health Services Research, 2025) found private-equity-acquired dental offices raised submitted charges about 3.3% versus never-acquired offices and shifted service mix from preventive toward restorative procedures.",
+  "evidence": [
+   {
+    "quote": "Submitted charges in PE-acquired offices increased by approximately 3.3% compared to those that were never acquired.",
+    "url": "https://dentaleconomics.com/macro-op-ed/industry-news/news/55341670/how-does-private-equity-ownership-really-affect-dental-practices",
+    "page": "research/2026-12-09-dentist-ranking/pages/dentaleconomics.com-3eae486e5b.txt"
+   },
+   {
+    "quote": "Private equity firms can enhance dental practice revenue by shifting from preventive procedures to higher-cost restorative procedures while not reimbursing providers at a higher amount.",
+    "url": "https://dentaleconomics.com/macro-op-ed/industry-news/news/55341670/how-does-private-equity-ownership-really-affect-dental-practices",
+    "page": "research/2026-12-09-dentist-ranking/pages/dentaleconomics.com-3eae486e5b.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "Okike et al. 2016 (JMIR) found online ratings of cardiac surgeons did not correlate with risk-adjusted mortality (r = -0.06, P = .13).",
+  "evidence": [
+   {
+    "quote": "Surgeon online rating did not correlate with risk-adjusted mortality rate (Pearson correlation coefficient –.06, P=.13).",
+    "url": "https://www.jmir.org/2016/12/e324",
+    "page": "research/2026-12-09-dentist-ranking/pages/www.jmir.org-7989d465fe.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "A 2020 JMIR text-mining study of Healthgrades reviews of US dentists identified high-pressure sales and unnecessary dental work among review themes.",
+  "evidence": [
+   {
+    "quote": "high-pressure sales and unnecessary dental work",
+    "url": "https://jmir.org/2020/7/e18652/PDF",
+    "page": "research/2026-12-09-dentist-ranking/pages/jmir.org-de55291aa7.txt"
+   }
+  ]
+ }
+]
