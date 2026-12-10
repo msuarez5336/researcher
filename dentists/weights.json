@@ -1,0 +1,13 @@
+{
+  "_note": "Points out of 100. Missing data scores half the weight (neutral). See research/2026-12-09-dentist-ranking/report.md for why each weight is what it is.",
+  "review_language": 30,
+  "discipline": 20,
+  "rating": 15,
+  "volume": 10,
+  "prices": 10,
+  "ownership": 10,
+  "peer_list": 5,
+  "rating_prior_reviews": 20,
+  "rating_floor": 3.5,
+  "volume_full_at": 50
+}

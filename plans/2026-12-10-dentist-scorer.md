@@ -63,3 +63,12 @@ the data lives in `dentists/data/`, which is gitignored.
   This plan assumes personal use.
 - **Cost:** Google Places API calls (paid per request beyond the free tier) and a small LLM cost
   per dentist scored.
+
+## Decisions (2026-12-10)
+- **Personal use only.**
+- **Ratings come from Zocdoc and Yelp, not Google.** Zocdoc's search order is never used.
+- **No Zocdoc partner registration.** Zocdoc ratings and profile links are entered by hand, and
+  Find on Zocdoc is a web search.
+- **Phases 0–2 built in `dentists/`.** The board file includes yes/no discipline and
+  remedial-plan flags, so no per-dentist lookup is needed. NPI matching is deferred: nothing in
+  the score needs it yet.

@@ -3,3 +3,6 @@ research/*/pages/
 .claude/settings.local.json
 CLAUDE.local.md
 __pycache__/
+
+# Dentist scorer: downloaded board data, Yelp cache, your manual notes, generated report
+dentists/data/
