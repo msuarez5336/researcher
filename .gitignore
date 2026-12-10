@@ -6,3 +6,4 @@ __pycache__/
 
 # Dentist scorer: downloaded board data, Yelp cache, your manual notes, generated report
 dentists/data/
+dentists/artifact/dentists.json

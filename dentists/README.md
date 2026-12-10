@@ -33,3 +33,9 @@ Tests: `python3 -m unittest discover -s dentists/tests`
   dentists won't match.
 - **Yelp rates practices, not dentists.**
 - **`dentists/data/` is gitignored** (downloaded data, your notes, the report).
+
+## Artifact (the easy way)
+`dentists/artifact/` is the same scorer as a web page, published as a private claude.ai
+artifact. It adds per-account saved notes, Claude reading pasted reviews, and the first-visit
+checklist with the second-opinion rule. To refresh its data: `python3 dentists/ingest_tsbde.py
+&& python3 dentists/build_artifact_data.py`, then republish `index.html` and `dentists.json`.

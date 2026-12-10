@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFW dentist finder</title>
+<meta name="claude:search" content="A ranked list of licensed general dentists in the Dallas–Fort Worth area, scored on board record, ratings, review language, price transparency and ownership. Click a dentist to see the score breakdown, add notes and ratings, shortlist them, and fill in a first-visit checklist that says when to get a second opinion. Looks like a clean dental record card with blue and red chart marks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool, calm and exact
+   IDEA a dental chart record: blue marks for what's sound, red for what needs attention
+   PICTURE each dentist's score drawn as a segmented bar, one segment per signal, hatched where there's no data
+   COLOUR white ground, black ink, chart blue leads, chart red for flags and second-opinion verdicts
+   TYPE Archivo 800 titles + Public Sans text
+   LAYOUT blue title band; list left with detail panel sticky right on laptop; stacked list then detail on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1218);--ink:light-dark(#111418,#e9ecf2);--mut:light-dark(#596170,#9aa3b2);--line:light-dark(#e2e5ea,#262c36);--pan:light-dark(#f4f6fa,#161b23);--blue:light-dark(#1f4fd1,#7f9dff);--blue2:light-dark(#dfe7fb,#1d2a4d);--red:light-dark(#c8311f,#ff7b6b);--red2:light-dark(#fbe3df,#3d1d19);--band:light-dark(#1f4fd1,#16255a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+.band{background:var(--band);color:#fff;padding:22px max(4vw,16px) 0}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 32px;max-width:1240px;margin:0 auto}
+.top h1{font-size:clamp(28px,4vw,40px);font-weight:800}
+.top p{margin:6px 0 0;opacity:.85;max-width:60ch;font-size:15px}
+.stats{display:flex;gap:24px;flex-wrap:wrap}
+.stats div{font-size:13px;opacity:.85}.stats b{display:block;font:800 26px Archivo,sans-serif;opacity:1}
+nav{display:flex;gap:4px;max-width:1240px;margin:18px auto 0;overflow-x:auto}
+nav a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px 8px 0 0;font-weight:600;white-space:nowrap;opacity:.8}
+nav a.on{background:var(--bg);color:var(--ink);opacity:1}
+main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px}
+.view{display:none}.view.on{display:block}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.side{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:10px}
+input,select,textarea{font:16px "Public Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:8px;padding:9px 10px;min-height:44px}
+textarea{width:100%;min-height:110px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 55%,transparent);outline-offset:1px}
+#q{flex:1 1 220px}
+label.ck{display:flex;gap:6px;align-items:center;font-size:14px;min-height:44px;white-space:nowrap}
+label.ck input{min-height:0;width:18px;height:18px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin:4px 0 10px}
+.legend i{display:inline-block;width:22px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.sw-d{background:var(--blue)}.sw-n{background:repeating-linear-gradient(45deg,var(--line) 0 3px,transparent 3px 6px);border:1px solid var(--line)}.sw-l{background:var(--pan);border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:2.6em minmax(0,1fr) 3.4em;gap:4px 12px;padding:12px 10px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:8px;width:100%;text-align:left;background:none;color:inherit;font:inherit;border-left:0;border-right:0;border-top:0}
+.row:hover{background:var(--pan)}.row.sel{background:var(--blue2)}
+.rk{color:var(--mut);font-size:13px;padding-top:2px;font-variant-numeric:tabular-nums}
+.nm{font-weight:600}.sub{font-size:13px;color:var(--mut)}
+.sc{font:800 20px Archivo,sans-serif;text-align:right;white-space:nowrap}
+.bar{grid-column:2/4;display:flex;height:10px;border-radius:3px;background:var(--pan);overflow:hidden;border:1px solid var(--line)}
+.bar span{height:100%;border-right:1.5px solid var(--bg)}
+.bar .d{background:var(--blue)}.bar .n{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--mut) 45%,transparent) 0 3px,transparent 3px 6px)}
+.flag{color:var(--red);font-size:13px}
+.star{color:var(--blue)}
+.more{margin:14px auto 0;display:block}
+button,.btn{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--blue);background:var(--bg);color:var(--blue);cursor:pointer}
+button.pri{background:var(--blue);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+.dh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dh h2{font-size:28px}
+.big{font:800 clamp(40px,6vw,56px)/1 Archivo,sans-serif;color:var(--blue);white-space:nowrap}
+.big small{font-size:15px;color:var(--mut);font-weight:600;display:block;text-align:right}
+.brk{margin:16px 0;display:grid;gap:6px}
+.br{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px}
+.br .t{height:10px;background:var(--pan);border-radius:3px;overflow:hidden;border:1px solid var(--line)}
+.br .t span{display:block;height:100%}
+.br .t .d{background:var(--blue)}.br .t .n{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--mut) 45%,transparent) 0 3px,transparent 3px 6px)}
+.br .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:12px 0;font-size:15px}
+a{color:var(--blue)}
+fieldset{border:0;padding:0;margin:18px 0 0}
+legend{font:800 18px Archivo,sans-serif;padding:0;margin-bottom:8px}
+.f2{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px}
+.f2 label,.fl{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin:6px 0 0}
+.ai{background:var(--pan);border-radius:10px;padding:12px;margin-top:10px;font-size:14px}
+.ai q{display:block;margin:4px 0;font-style:italic}
+.ai .neg{color:var(--red)}
+.empty{color:var(--mut);padding:24px 0}
+.chk{display:grid;gap:8px}
+.ci{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.ci b{color:var(--red)}
+.yn{display:flex;gap:6px}
+.yn button{min-width:56px;padding:0 10px}
+.yn button.y{background:var(--blue);color:#fff}
+.yn button.no{background:var(--red);color:#fff;border-color:var(--red)}
+.verdict{border-radius:12px;padding:20px;background:var(--blue2)}
+.verdict.warn{background:var(--red2)}
+.verdict h3{font-size:30px;margin-bottom:8px}
+.verdict.warn h3{color:var(--red)}
+.verdict ul{margin:8px 0 0;padding-left:20px}
+.wt{width:100%;border-collapse:collapse;font-size:15px}
+.wt th,.wt td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.wt td.n{text-align:right;font-variant-numeric:tabular-nums}
+.status{font-size:13px;opacity:.85;margin-top:4px}
+.prose{max-width:70ch}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none}}
+@media(max-width:600px){.br{grid-template-columns:7.5em minmax(0,1fr) 3.2em}.dh h2{font-size:24px}.stats b{font-size:22px}}
+@media(prefers-reduced-motion:no-preference){.bar span,.br .t span{transition:width .35s ease}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="top">
+    <div><h1>DFW dentist finder</h1>
+      <p>Active general dentists in Dallas, Tarrant, Collin and Denton counties, from the Texas dental board, scored on the evidence about overtreatment and reviews.</p>
+      <div class="status" id="status">Loading dentists…</div></div>
+    <div class="stats"><div><b id="sAll">–</b>dentists</div><div><b id="sShort">0</b>on your shortlist</div><div><b id="sNotes">0</b>with your notes</div></div>
+  </div>
+  <nav><a href="#ranking" data-v="ranking" class="on">Ranking</a><a href="#checklist" data-v="checklist">Visit checklist</a><a href="#method" data-v="method">How scores work</a></nav>
+</header>
+<main>
+<section class="view on" id="v-ranking">
+  <div class="grid">
+    <div>
+      <div class="filters">
+        <input id="q" type="search" placeholder="Name, city or ZIP" aria-label="Filter by name, city or ZIP">
+        <select id="county" aria-label="County"><option value="">All counties</option><option>Dallas</option><option>Tarrant</option><option>Collin</option><option>Denton</option></select>
+        <label class="ck"><input type="checkbox" id="onlyShort"> Shortlist only</label>
+        <label class="ck"><input type="checkbox" id="hideFlag"> Hide board actions</label>
+      </div>
+      <div class="legend"><span><i class="sw-d"></i>points from real data</span><span><i class="sw-n"></i>no data yet (half points)</span><span><i class="sw-l"></i>points lost</span></div>
+      <div id="list"><p class="empty">Loading 4,000+ dentists…</p></div>
+      <button class="more" id="more" hidden>Show 50 more</button>
+    </div>
+    <aside class="side" id="detail"><p class="empty">Pick a dentist to see their score, links and notes.</p></aside>
+  </div>
+</section>
+<section class="view" id="v-checklist">
+  <div class="grid">
+    <div>
+      <h2 style="font-size:32px">First-visit checklist</h2>
+      <p class="note" style="font-size:15px">Fill this in after the visit. A “no” on any red-starred item, or a large plan for a new patient with no symptoms, means: get a second opinion before any work starts.</p>
+      <div class="fl" style="margin:16px 0"><span>Dentist you visited</span><select id="cDent"></select></div>
+      <div class="chk" id="cItems"></div>
+      <fieldset><legend>What they proposed</legend>
+        <div class="f2">
+          <label>New patient?<select id="pNew"><option value="yes">Yes</option><option value="no">No</option></select></label>
+          <label>Pain or symptoms?<select id="pSym"><option value="no">No</option><option value="yes">Yes</option></select></label>
+          <label>Fillings or crowns<input id="pFill" type="number" min="0" inputmode="numeric" placeholder="0"></label>
+          <label>Deep cleaning?<select id="pDeep"><option value="no">No</option><option value="yes">Yes</option></select></label>
+          <label>Total quoted ($)<input id="pCost" type="number" min="0" inputmode="numeric" placeholder="0"></label>
+        </div></fieldset>
+    </div>
+    <aside class="side" id="verdict"></aside>
+  </div>
+</section>
+<section class="view prose" id="v-method">
+  <h2 style="font-size:32px;margin-bottom:12px">How scores work</h2>
+  <p>No public data measures how good a dentist's treatment is, so the score combines proxies with what you see at a visit. Missing data counts as neutral (half points), and the bar shows which parts rest on real data. In a Swiss field experiment, 28% of 180 dentists recommended treatment to a test patient who needed none (<a href="https://econpapers.repec.org/RePEc:oup:econjl:v:130:y:2020:i:629:p:1346-1383." target="_blank" rel="noopener">Gottschalk et al., 2020</a>). That's why the checklist and second opinions matter more than any score.</p>
+  <div class="scroll"><table class="wt"><thead><tr><th>Signal</th><th>Points</th><th>Where it comes from</th><th>Why</th></tr></thead><tbody id="wt"></tbody></table></div>
+  <p class="note" style="font-size:14px;margin-top:14px">Board data: Texas State Board of Dental Examiners licensee file, refreshed daily. The board file says yes or no for disciplinary actions and remedial plans; read the actual order at the board lookup before ruling anyone out. Ratings are pulled toward the area average when a dentist has few reviews. Zocdoc's search order is never used.</p>
+</section>
+</main>
+<script>
+{
+const W={rl:30,disc:20,rate:15,vol:10,prices:10,own:10,peer:5};
+const SIG=[["rl","Review language"],["disc","Board record"],["rate","Adjusted rating"],["vol","Review volume"],["prices","Posts prices"],["own","Ownership"],["peer","Peer list"]];
+const WHY={rl:["Your notes, or Claude reading reviews you paste in","A large study of US dentist reviews found “high-pressure sales and unnecessary dental work” as a theme; star averages can't show this"],
+disc:["Texas dental board file","Disciplinary action scores 0, a remedial plan only scores half"],
+rate:["Zocdoc and Yelp ratings you enter","Ratings track service, not clinical results (no link to surgical death rates in Okike et al., 2016), so this weight is modest"],
+vol:["Total reviews","More reviews give a steadier rating; full points at about 50"],
+prices:["Practice website or Zocdoc profile","Swiss data suggest dentists who post prices overtreat less (unverified)"],
+own:["Practice website, “managed by” notices","Private-equity-owned offices shifted toward pricier restorative work; evidence is mixed by practice size"],
+peer:["D Magazine or Texas Monthly lists","Peer vote with no outcome data; a small tie-breaker"]};
+const OWN={independent:1,small_group:.75,dso:.25};
+const CHECK=[["plan",1,"Itemised written plan with fees, and time to decide"],["xray",1,"X-rays fit your risk: low-risk adults need bitewings every 2–3 years, not every visit (ADA/FDA)"],["watch",1,"Early spots were offered non-drilling options: fluoride, sealant or monitoring (ADA 2018)"],["shown",0,"Each recommendation was shown to you: on the X-ray or photo, or pocket depths for deep cleaning"],["options",0,"Options were explained, including doing nothing"],["second",0,"They welcomed a second opinion and offered your X-rays"],["pressure",0,"No pressure to finance, join a membership plan or prepay"]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=v=>v===""||v==null||isNaN(+v)?null:+v;
+let D=[],N={},byLic={},sel=null,shown=50,ready=false,mode="",col=null,sample=null,prior=4.5;
+const timers={};
+
+function pooled(n){const p=[];if(num(n.zr)!=null&&num(n.zn))p.push([+n.zr,+n.zn]);if(num(n.yr)!=null&&num(n.yn))p.push([+n.yr,+n.yn]);const c=p.reduce((a,x)=>a+x[1],0);return c?[p.reduce((a,x)=>a+x[0]*x[1],0)/c,c]:[null,0]}
+function areaMean(){let s=0,c=0;for(const k in N){const [m,n]=pooled(N[k]);if(m!=null){s+=m*n;c+=n}}return c?s/c:4.5}
+function vals(d,n){const v={};v.disc=d.disc?0:d.rem?.5:1;const [m,c]=pooled(n);
+  if(m!=null){const adj=(20*prior+c*m)/(20+c);v.rate=Math.min(Math.max((adj-3.5)/1.5,0),1);v.vol=Math.min(Math.log1p(c)/Math.log1p(50),1)}
+  if(num(n.rl)!=null)v.rl=(Math.min(Math.max(+n.rl,-1),1)+1)/2;
+  if(n.prices==="yes"||n.prices==="no")v.prices=n.prices==="yes"?1:0;
+  if(OWN[n.own]!=null)v.own=OWN[n.own];if(n.peer==="yes")v.peer=1;return v}
+function rescore(){prior=areaMean();for(const d of D){const n=N[d.lic]||{};const v=vals(d,n);let s=0,cov=0;d.pts={};
+  for(const [k] of SIG){const f=v[k]??.5;d.pts[k]=W[k]*f;s+=d.pts[k];if(v[k]!=null)cov+=W[k]}d.v=v;d.score=Math.round(s*10)/10;d.cov=cov}
+  D.sort((a,b)=>b.score-a.score||b.cov-a.cov||a.last.localeCompare(b.last));D.forEach((d,i)=>d.rank=i+1);
+  $("sShort").textContent=Object.values(N).filter(n=>n.short).length;$("sNotes").textContent=Object.keys(N).filter(k=>Object.keys(N[k]).some(f=>f!=="short"&&f!=="lic"&&f!=="updated"&&N[k][f]!==""&&N[k][f]!=null)).length}
+
+function barHTML(d){return SIG.map(([k])=>`<span class="${d.v[k]!=null?"d":"n"}" style="width:${d.pts[k]}%" title="${SIG.find(s=>s[0]===k)[1]}: ${d.pts[k].toFixed(1)} of ${W[k]}"></span>`).join("")}
+function filtered(){const q=$("q").value.trim().toLowerCase(),c=$("county").value,os=$("onlyShort").checked,hf=$("hideFlag").checked;
+  return D.filter(d=>(!q||d.hay.includes(q))&&(!c||d.county===c)&&(!os||N[d.lic]?.short)&&(!hf||!(d.disc||d.rem)))}
+function renderList(){const f=filtered();
+  if(!f.length){$("list").innerHTML=`<p class="empty">${$("onlyShort").checked?"Your shortlist is empty. Open a dentist and press “Add to shortlist”.":"No dentists match that filter."}</p>`;$("more").hidden=true;return}
+  $("list").innerHTML=f.slice(0,shown).map(d=>`<button class="row${sel===d.lic?" sel":""}" data-lic="${esc(d.lic)}"><span class="rk">${d.rank}</span><span><span class="nm">${esc(d.first)} ${esc(d.last)}</span> ${N[d.lic]?.short?'<span class="star" title="On your shortlist">★</span>':""}<br><span class="sub">${esc(d.city)} ${esc(d.zip)} · licensed ${esc(d.year)}</span>${d.disc?'<br><span class="flag">Board action on record</span>':d.rem?'<br><span class="flag">Remedial plan on record</span>':""}</span><span class="sc">${d.score.toFixed(0)}</span><span class="bar">${barHTML(d)}</span></button>`).join("");
+  $("more").hidden=f.length<=shown;$("more").textContent=`Show 50 more (${(f.length-shown).toLocaleString()} left)`}
+
+function links(d,n){const q=encodeURIComponent,name=`${d.first} ${d.last}`;const L=[];
+  L.push(/^https:\/\/www\.zocdoc\.com\//.test(n.zurl||"")?["Zocdoc profile",n.zurl]:["Find on Zocdoc","https://www.google.com/search?q="+q(`site:zocdoc.com ${name} dentist ${d.city} TX`)]);
+  L.push(/^https:\/\/(www\.)?yelp\.com\//.test(n.yurl||"")?["Yelp page",n.yurl]:["Find on Yelp","https://www.google.com/search?q="+q(`site:yelp.com dentist ${d.addr} ${d.city}`)]);
+  L.push(["Map","https://www.google.com/maps/search/?api=1&query="+q(`${d.addr}, ${d.city}, TX ${d.zip}`)]);
+  L.push([`Board lookup (licence ${d.lic})`,"https://ls.tsbde.texas.gov/index.php"]);
+  return L.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}
+function inp(id,label,val,type="text",extra=""){return `<label>${label}<input id="${id}" type="${type}" value="${esc(val??"")}" ${extra} ${ready?"":"disabled"}></label>`}
+function sel3(id,label,val,opts){return `<label>${label}<select id="${id}" ${ready?"":"disabled"}>${opts.map(([v,t])=>`<option value="${v}"${(val??"")===v?" selected":""}>${t}</option>`).join("")}</select></label>`}
+function renderDetail(){const d=byLic[sel];if(!d){$("detail").innerHTML='<p class="empty">Pick a dentist to see their score, links and notes.</p>';return}
+  const n=N[d.lic]||{};const visit=n.visit?checkCount(n.visit):null;
+  $("detail").innerHTML=`<div class="dh"><div><h2>${esc(d.first)} ${esc(d.last)}</h2><div class="sub">${esc(d.addr)}, ${esc(d.city)} ${esc(d.zip)} · ${esc(d.county)} County<br>Licensed ${esc(d.year)} · #${d.rank} of ${D.length.toLocaleString()}</div>
+   ${d.disc?'<div class="flag">Disciplinary action on record: read the order at the board lookup.</div>':d.rem?'<div class="flag">Remedial plan on record.</div>':""}${d.typeKnown?"":'<div class="sub">Practice type not stated to the board.</div>'}
+   ${visit?`<div class="sub">Your visit checklist: ${visit[0]} of 7 yes</div>`:""}</div>
+   <div class="big">${d.score.toFixed(0)}<small>${d.cov}% real data</small></div></div>
+   <div class="brk">${SIG.map(([k,t])=>`<div class="br"><span>${t}</span><span class="t"><span class="${d.v[k]!=null?"d":"n"}" style="width:${d.pts[k]/W[k]*100}%"></span></span><span class="v">${d.pts[k].toFixed(1)}/${W[k]}</span></div>`).join("")}</div>
+   <div class="links">${links(d,n)}</div>
+   <button class="${n.short?"":"pri"}" id="shortBtn" ${ready?"":"disabled"}>${n.short?"Remove from shortlist":"Add to shortlist"}</button>
+   <fieldset><legend>Ratings you've looked up</legend><div class="f2">
+    ${inp("zr","Zocdoc rating",n.zr,"number",'step="0.1" min="1" max="5"')}${inp("zn","Zocdoc reviews",n.zn,"number",'min="0"')}
+    ${inp("yr","Yelp rating",n.yr,"number",'step="0.5" min="1" max="5"')}${inp("yn","Yelp reviews",n.yn,"number",'min="0"')}</div>
+    <div class="f2" style="margin-top:10px">${inp("zurl","Zocdoc profile link",n.zurl,"url",'placeholder="https://www.zocdoc.com/…"')}${inp("yurl","Yelp page link",n.yurl,"url",'placeholder="https://www.yelp.com/biz/…"')}</div></fieldset>
+   <fieldset><legend>What reviews say</legend>
+    <label class="fl">Review language, from −1 (upselling, pressure) to +1 (explains options, doesn't push)<input id="rl" type="range" min="-1" max="1" step="0.1" value="${num(n.rl)??0}" ${ready?"":"disabled"}></label>
+    <div class="sub" id="rlv">${num(n.rl)!=null?`Set to ${(+n.rl).toFixed(1)}`:"Not set (neutral)"} ${num(n.rl)!=null?'· <a href="#" id="rlClear">clear</a>':""}</div>
+    <div id="aiBox"></div></fieldset>
+   <fieldset><legend>Practice</legend><div class="f2">
+    ${sel3("prices","Posts prices up front",n.prices,[["","Don't know"],["yes","Yes"],["no","No"]])}
+    ${sel3("own","Ownership",n.own,[["","Don't know"],["independent","Independent"],["small_group","Small group"],["dso","Corporate chain (DSO)"]])}
+    ${sel3("peer","On a peer “best” list",n.peer,[["","No / don't know"],["yes","Yes"]])}</div></fieldset>
+   <p class="note">${mode==="db"?"Notes save to your account, only you can see them.":mode==="local"?"Notes save in this browser only.":"Loading your saved notes…"}</p>`;
+  renderAI(d,n)}
+function renderAI(d,n){const box=$("aiBox");if(!box)return;
+  const res=n.ai?`<div class="ai"><b>Claude's read (${esc(n.ai.date)}):</b> ${esc(n.ai.summary)}${(n.ai.neg||[]).map(x=>`<q class="neg">${esc(x)}</q>`).join("")}${(n.ai.pos||[]).map(x=>`<q>${esc(x)}</q>`).join("")}</div>`:"";
+  box.innerHTML=sample?`<label class="fl" style="margin-top:12px">Paste reviews from Zocdoc, Yelp or Google and Claude will rate them (the text isn't saved)<textarea id="revs" placeholder="Paste several reviews here"></textarea></label><button id="aiBtn" style="margin-top:8px" ${ready?"":"disabled"}>Ask Claude to read these</button><span class="sub" id="aiMsg"></span>${res}`:res}
+
+function save(lic){const n=N[lic];n.lic=lic;n.updated=Date.now();clearTimeout(timers[lic]);
+  timers[lic]=setTimeout(async()=>{try{if(mode==="db")await col.doc(lic).set(JSON.parse(JSON.stringify(n)));else localStorage.setItem("dfwDentNotes",JSON.stringify(N))}catch(e){$("status").textContent="Couldn't save that change. Try again."}},500)}
+function setNote(field,val){const n=N[sel]=N[sel]||{};n[field]=val;save(sel);rescore();renderList();
+  const d=byLic[sel],big=document.querySelector(".big");if(big)big.innerHTML=`${d.score.toFixed(0)}<small>${d.cov}% real data</small>`;
+  document.querySelectorAll(".br").forEach((r,i)=>{const k=SIG[i][0];r.querySelector(".t span").style.width=d.pts[k]/W[k]*100+"%";r.querySelector(".t span").className=d.v[k]!=null?"d":"n";r.querySelector(".v").textContent=d.pts[k].toFixed(1)+"/"+W[k]})}
+
+$("detail").addEventListener("input",e=>{const t=e.target;if(!sel||!ready)return;
+  if(["zr","zn","yr","yn","zurl","yurl"].includes(t.id))setNote(t.id,t.value.trim());
+  if(t.id==="rl"){setNote("rl",t.value);$("rlv").textContent="Set to "+(+t.value).toFixed(1)}});
+$("detail").addEventListener("change",e=>{const t=e.target;if(!sel||!ready)return;if(["prices","own","peer"].includes(t.id))setNote(t.id,t.value);if(["zurl","yurl"].includes(t.id))renderDetail()});
+$("detail").addEventListener("click",async e=>{const t=e.target;if(!sel)return;
+  if(t.id==="shortBtn"){const n=N[sel]=N[sel]||{};n.short=!n.short;save(sel);rescore();renderList();renderDetail();fillCheckDent()}
+  if(t.id==="rlClear"){e.preventDefault();setNote("rl","");renderDetail()}
+  if(t.id==="aiBtn")askClaude()});
+async function askClaude(){const txt=$("revs").value.trim(),msg=$("aiMsg");if(txt.length<40){msg.textContent=" Paste a few reviews first.";return}
+  const lic=sel;$("aiBtn").disabled=true;msg.textContent=" Reading…";
+  try{const r=await sample.json(`You are screening online reviews of a dentist for signs of overtreatment or upselling versus conservative, patient-centred care. Judge only what the reviews say; ignore wait times, parking and front-desk friendliness unless they involve pressure to buy.
+Return JSON only: {"score": number from -1 (clear pattern of upselling, pressure, unnecessary work, second dentist disagreed) to 1 (clear pattern of explaining options, not pushing, conservative advice), 0 if the reviews say nothing either way, "summary": one sentence, "negative": up to 3 short exact quotes showing pressure or unnecessary work, "positive": up to 3 short exact quotes showing conservative care}.
+Reviews:
+"""${txt.slice(0,20000)}"""`,{modelTier:"default"});
+    const sc=Math.max(-1,Math.min(1,+r.score||0));const n=N[lic]=N[lic]||{};
+    n.ai={summary:String(r.summary||"").slice(0,400),neg:(r.negative||[]).slice(0,3).map(x=>String(x).slice(0,200)),pos:(r.positive||[]).slice(0,3).map(x=>String(x).slice(0,200)),date:new Date().toLocaleDateString()};
+    sel=lic;setNote("rl",String(Math.round(sc*10)/10));renderDetail()}
+  catch(err){msg.textContent=err&&err.code==="rate_limited"?" Claude is busy; try again in a minute.":err&&err.code==="not_granted"?" Claude isn't available on this page.":" Couldn't read those. Try again.";if($("aiBtn"))$("aiBtn").disabled=false}}
+
+$("list").addEventListener("click",e=>{const r=e.target.closest(".row");if(!r)return;sel=r.dataset.lic;renderList();renderDetail();if(innerWidth<=900)$("detail").scrollIntoView({behavior:"smooth"})});
+$("more").addEventListener("click",()=>{shown+=50;renderList()});
+["q","county","onlyShort","hideFlag"].forEach(id=>$(id).addEventListener("input",()=>{shown=50;renderList()}));
+
+function checkCount(v){let y=0,starNo=false;for(const [k,star] of CHECK){if(v[k]==="y")y++;if(star&&v[k]==="n")starNo=true}return [y,starNo]}
+function fillCheckDent(){const cur=$("cDent").value||sel||"";const short=D.filter(d=>N[d.lic]?.short);const opts=[...short];if(sel&&!N[sel]?.short&&byLic[sel])opts.unshift(byLic[sel]);
+  $("cDent").innerHTML=opts.length?opts.map(d=>`<option value="${esc(d.lic)}">${esc(d.first)} ${esc(d.last)}, ${esc(d.city)}</option>`).join(""):'<option value="">Shortlist or select a dentist first</option>';
+  if(opts.some(d=>d.lic===cur))$("cDent").value=cur;renderCheck()}
+function renderCheck(){const lic=$("cDent").value,n=lic?(N[lic]=N[lic]||{}):{},v=n.visit||{};
+  $("cItems").innerHTML=CHECK.map(([k,star,t])=>`<div class="ci"><span>${star?"<b>★</b> ":""}${t}</span><span class="yn"><button data-k="${k}" data-a="y" class="${v[k]==="y"?"y":""}" ${lic&&ready?"":"disabled"}>Yes</button><button data-k="${k}" data-a="n" class="${v[k]==="n"?"no":""}" ${lic&&ready?"":"disabled"}>No</button></span></div>`).join("");
+  for(const id of ["pNew","pSym","pFill","pDeep","pCost"]){$(id).disabled=!lic||!ready;$(id).value=v[id]??({pNew:"yes",pSym:"no",pDeep:"no"}[id]||"")}
+  renderVerdict()}
+function renderVerdict(){const lic=$("cDent").value;if(!lic){$("verdict").innerHTML='<p class="empty">Add dentists to your shortlist on the Ranking tab, then pick the one you visited.</p>';return}
+  const v=(N[lic]||{}).visit||{},[y,starNo]=checkCount(v),R=[];
+  for(const [k,star,t] of CHECK)if(star&&v[k]==="n")R.push("No to: "+t.split(":")[0].split(" (")[0].toLowerCase());
+  const fill=+v.pFill||0,cost=+v.pCost||0,big=(v.pNew??"yes")==="yes"&&(v.pSym??"no")==="no"&&(fill>=3||v.pDeep==="yes"||cost>1000);
+  if(big)R.push(`New patient with no symptoms, offered ${[fill>=3?fill+" fillings or crowns":"",v.pDeep==="yes"?"deep cleaning":"",cost>1000?"$"+cost.toLocaleString()+" of work":""].filter(Boolean).join(", ")}`);
+  const warn=R.length>0,d=byLic[lic];
+  const next=D.filter(x=>x.lic!==lic&&N[x.lic]?.short).slice(0,2);const alt=next.length?next:D.filter(x=>x.lic!==lic&&x.zip===d.zip&&!x.disc).slice(0,2);
+  $("verdict").innerHTML=`<div class="verdict${warn?" warn":""}"><h3>${warn?"Get a second opinion":Object.keys(v).length?"Plan looks proportionate":"Fill in the checklist"}</h3>
+   <div>${esc(d.first)} ${esc(d.last)} · ${y} of 7 yes</div>${warn?`<ul>${R.map(r=>`<li>${esc(r)}</li>`).join("")}</ul><p>Ask for your X-rays and the written plan, and take them to:</p><ul>${alt.map(x=>`<li><b>${esc(x.first)} ${esc(x.last)}</b>, ${esc(x.city)} · score ${x.score.toFixed(0)}${N[x.lic]?.short?" · shortlisted":" · same ZIP"}</li>`).join("")||"<li>another dentist on the Ranking tab</li>"}</ul>`:'<p class="note">Nothing here calls for a second opinion. Ask again if the plan grows.</p>'}</div>`}
+$("cDent").addEventListener("change",renderCheck);
+$("cItems").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");const lic=$("cDent").value;if(!b||!lic||!ready)return;const n=N[lic]=N[lic]||{};n.visit=n.visit||{};n.visit[b.dataset.k]=n.visit[b.dataset.k]===b.dataset.a?"":b.dataset.a;save(lic);renderCheck();if(sel===lic)renderDetail()});
+["pNew","pSym","pFill","pDeep","pCost"].forEach(id=>$(id).addEventListener("input",()=>{const lic=$("cDent").value;if(!lic||!ready)return;const n=N[lic]=N[lic]||{};n.visit=n.visit||{};n.visit[id]=$(id).value;save(lic);renderVerdict()}));
+
+$("wt").innerHTML=SIG.map(([k,t])=>`<tr><td>${t}</td><td class="n">${W[k]}</td><td>${WHY[k][0]}</td><td>${WHY[k][1]}</td></tr>`).join("");
+function route(){const h=location.hash.slice(1),v=["ranking","checklist","method"].includes(h)?h:"ranking";document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));if(v==="checklist")fillCheckDent()}
+addEventListener("hashchange",route);route();
+
+function refreshAll(){rescore();renderList();renderDetail();fillCheckDent()}
+async function loadData(){try{const r=await fetch("dentists.json");const rd=r.body?.getReader();let txt="",got=0;
+  if(rd){const dec=new TextDecoder();for(;;){const {done,value}=await rd.read();if(done)break;got+=value.length;txt+=dec.decode(value,{stream:true});$("status").textContent=`Loading dentists… ${Math.round(got/1024)} KB`}}else txt=await r.text();
+  D=JSON.parse(txt).map(a=>({lic:a[0],first:a[1],last:a[2],addr:String(a[3]).replace(/\s+/g," "),city:a[4],zip:a[5],county:a[6],year:a[7],disc:a[8],rem:a[9],typeKnown:a[10]}));
+  D.forEach(d=>{d.hay=`${d.first} ${d.last} ${d.city} ${d.zip}`.toLowerCase();byLic[d.lic]=d});$("sAll").textContent=D.length.toLocaleString();
+  rescore();sel=D[0]?.lic;refreshAll();$("status").textContent=mode?"":"Loading your saved notes…"}
+ catch(e){$("status").textContent="Couldn't load the dentist list. Reload the page to try again.";$("list").innerHTML=""}}
+loadData();
+
+function useLocal(){mode="local";try{N=JSON.parse(localStorage.getItem("dfwDentNotes")||"{}")||{}}catch(e){N={}}ready=true;$("status").textContent="Notes save in this browser only.";if(D.length)refreshAll()}
+(async()=>{try{if(!window.claude?.use)return useLocal();const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);if(!db||!user)return useLocal();
+  const uid=await user.id();col=db.collection("data/users/"+uid);
+  const t=setTimeout(()=>{if(!ready)$("status").textContent="Still loading your saved notes…"},10000);
+  col.onSnapshot(s=>{clearTimeout(t);if(s.metadata?.fromCache&&!s.docs.length&&!ready)return;const M={};s.docs.forEach(x=>{const v={...x.data()};M[v.lic||x.id]=v});
+    for(const k in M)if(!timers[k]||!N[k])N[k]=M[k];mode="db";const first=!ready;ready=true;$("status").textContent="";if(D.length&&first)refreshAll();else if(D.length){rescore();renderList()}},
+   ()=>{clearTimeout(t);useLocal()})}catch(e){useLocal()}})();
+window.claude?.use?.("sample")?.then(s=>{sample=s;if(sel)renderDetail()}).catch(()=>{});
+}
+</script>
+</body>
+</html>
