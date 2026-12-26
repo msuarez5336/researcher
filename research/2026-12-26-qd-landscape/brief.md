@@ -76,8 +76,8 @@ of trader; SQ3 uses returns by type of strategy. CTA and hedge-fund index return
 
 ## 9. Deliverables
 - `report.md`, `sources.md`, `notes/`, `evidence/`, `verdicts/` in the run folder.
-- In the plan file: R01 status, edited run list, trader profile, at most 5 ledger findings,
-  open questions and glossary terms.
+- `handoff.md` in the run folder, with the headings given in `plans/2026-12-26-qd-briefs/R01.md`.
+  The plan file is edited only by R19, because the runs now happen in parallel.
 
 ## 10. Worker briefs
 Each worker receives the COMMON block followed by its own block, and nothing else.
@@ -219,4 +219,4 @@ matching planned project or "gap" | evidence ids
 ```
 
 ## Approval
-- [ ] Pending. Trader profile to be confirmed at the same time.
+- [ ] Pending. Pasting `plans/2026-12-26-qd-briefs/R01.md` into a session approves it and sets the trader profile.

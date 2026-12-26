@@ -33,6 +33,12 @@ When writing that run's `brief.md`:
 A run may start only when the runs it builds on are `done`. Runs in the same layer with no
 dependency on each other can go in parallel sessions.
 
+## Parallel mode (owner's decision, 2026-12-26)
+R01 to R18 run at the same time in separate sessions, using the prompts in
+`plans/2026-12-26-qd-briefs/`. This replaces the "How a run uses this file" and "Order" sections.
+Each run states its assumptions about the others and writes `handoff.md` in its run folder. Only
+R19, run last, reads those files and edits this one.
+
 ## Runs
 
 Tier: S = STANDARD, D = DEEP (money rests on it or the literature is contested).
@@ -107,3 +113,4 @@ Shortest useful path if time is limited: R01 → R02 → R03 → R04 → R05 →
 
 ### Changes to this plan
 - 2026-12-26: created.
+- 2026-12-26: switched to parallel mode; prompts added in `plans/2026-12-26-qd-briefs/`.
