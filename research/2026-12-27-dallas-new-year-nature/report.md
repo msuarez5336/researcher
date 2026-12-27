@@ -17,8 +17,8 @@ Tags: [E] fact from a source, [O] someone's opinion, ✓ confirmed by the indepe
 3. **Backup: Enchanted Rock, Texas.** A pink granite dome with one of the driest forecasts. Reserve day
    passes before you go.
 4. **Best days: Wed Dec 30 to Fri Jan 1.** Rain chances rise on Saturday, Jan 2.
-5. **$200 per family covers about one night in a shared cabin, or two at the cheapest rates.** Prices and
-   openings for New Year's were not visible to me.
+5. **$200 per family can cover two nights in a shared home.** See the lodging update at the end; it replaces the
+   estimates in the budget table below.
 
 ## Ranking
 Scores are my judgment, 1–5, using the weights in the brief: winter scenery 40%, independent praise 20%,
@@ -164,3 +164,18 @@ For 3–4 families, plan on two cabins or a lodge.
 ## What would change the answer
 - Palo Duro confirms its trails are open and your maps app shows under 6 hours: it becomes the prettier choice.
 - No Medicine Park cabins left: go to the backup, once day passes are reserved.
+
+## Update: New Year's lodging prices (checked 2026-12-27)
+Airbnb showed homes available for Dec 30 to Jan 1. Totals are for two nights, with fees, before taxes.
+Snapshot: `evidence/airbnb-2026-12-27.json`. Page with every link: `page/index.html`.
+
+| Group (4 people per family) | Homes at $200 or less per family | Lowest, per family | Where |
+|---|---|---|---|
+| 2 families | 5 | $132 | Talimena area, Wichita Mountains, Beavers Bend |
+| 3 families | 5 | $142 | Wichita Mountains, Palo Duro, Talimena area |
+| 4 families | 2 | $178 | Lawton, near the Wichita Mountains |
+
+This replaces top finding 5: $200 per family can cover **both** nights, not about one, if you take one of these homes.
+The Palo Duro booking page lists the horse trail and horse campsites as closed, warns of possible planned burns,
+and mentions no flood closures. Calling the park is still worthwhile.
+Vrbo, Booking.com, Expedia and Evolve refused automated checks.

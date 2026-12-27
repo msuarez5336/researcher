@@ -1,0 +1,1575 @@
+{
+ "checked": "2026-12-27",
+ "stay": "2026-12-30 to 2027-01-01",
+ "note": "Airbnb search results; total for 2 nights incl. fees, before taxes; keys of p = guests searched",
+ "homes": {
+  "wichita": [
+   {
+    "id": "1794323892329397476",
+    "n": "Family friendly near Ft Sill, Lawton & Witchita Mt",
+    "t": "Home in Cache",
+    "r": "4.8 (10)",
+    "b": "4 bedrooms, 5 beds, 2 baths",
+    "mi": 9,
+    "p": {
+     "8": 291
+    }
+   },
+   {
+    "id": "1775833095687709199",
+    "n": "The Central Bell",
+    "t": "Home in Lawton",
+    "r": "4.78 (9)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 20,
+    "p": {
+     "8": 335
+    }
+   },
+   {
+    "id": "1733810475799520875",
+    "n": "Roaming Buffalo Near the Wichita Mtns | sleeps 8",
+    "t": "Home in Cache",
+    "r": "New",
+    "b": "3 bedrooms, 6 beds, 2 baths",
+    "mi": 9,
+    "p": {
+     "8": 362
+    }
+   },
+   {
+    "id": "1730531263381079898",
+    "n": "Cool Village",
+    "t": "Home in Lawton",
+    "r": "4.96 (28)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 22,
+    "p": {
+     "8": 423
+    }
+   },
+   {
+    "id": "1193649004033728725",
+    "n": "2BR Sleeps 11 · Near Fort Sill | Juniper & Sun",
+    "t": "Home in Lawton",
+    "r": "4.93 (54)",
+    "b": "2 bedrooms, 6 beds, 1 bath",
+    "mi": 20,
+    "p": {
+     "12": 425
+    }
+   },
+   {
+    "id": "33855999",
+    "n": "Lonesome Dove",
+    "t": "Cabin in Lawton",
+    "r": "4.84 (64)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 13,
+    "p": {
+     "8": 527
+    }
+   },
+   {
+    "id": "20617009",
+    "n": "White Horse Lodge",
+    "t": "Cabin in Medicine Park",
+    "r": "4.73 (145)",
+    "b": "3 bedrooms, 5 beds, 1 bath",
+    "mi": 12,
+    "p": {
+     "8": 543
+    }
+   },
+   {
+    "id": "1799765546499609391",
+    "n": "Cozy Staycation",
+    "t": "Home in Lawton",
+    "r": "5.0 (5)",
+    "b": "3 bedrooms, 5 beds, 2 baths",
+    "mi": 17,
+    "p": {
+     "8": 563
+    }
+   },
+   {
+    "id": "1197205618907684927",
+    "n": "TMJ Comfort Stay",
+    "t": "Home in Lawton",
+    "r": "4.92 (79)",
+    "b": "4 bedrooms, 5 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "8": 584
+    }
+   },
+   {
+    "id": "34276828",
+    "n": "Home of the Brave",
+    "t": "Home in Lawton",
+    "r": "4.94 (188)",
+    "b": "4 bedrooms, 8 beds, 3 baths",
+    "mi": 20,
+    "p": {
+     "12": 642,
+     "16": 778
+    }
+   },
+   {
+    "id": "53392730",
+    "n": "The Bungalow on Big Rock",
+    "t": "Home in Medicine Park",
+    "r": "4.92 (142)",
+    "b": "3 bedrooms, 3 beds, 2 baths",
+    "mi": 13,
+    "p": {
+     "8": 684
+    }
+   },
+   {
+    "id": "1667025657356852079",
+    "n": "Bravo Alpha Whiskey",
+    "t": "Home in Lawton",
+    "r": "5.0 (26)",
+    "b": "3 bedrooms, 8 beds, 2 baths",
+    "mi": 18,
+    "p": {
+     "12": 710,
+     "16": 710
+    }
+   },
+   {
+    "id": "1711705970117142005",
+    "n": "Creekfront Home | Hot Tub | Grill | Walk Downtown",
+    "t": "Home in Medicine Park",
+    "r": "5.0 (29)",
+    "b": "3 bedrooms, 8 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "8": 738,
+     "12": 738
+    }
+   },
+   {
+    "id": "1485696607506827986",
+    "n": "Beatrice's Lake House",
+    "t": "Home in Lawton",
+    "r": "4.63 (8)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 13,
+    "p": {
+     "8": 757
+    }
+   },
+   {
+    "id": "1777877642965877968",
+    "n": "Mountain Vista Cozy Retreat, Med Park/Ft. Sill",
+    "t": "Home in Medicine Park",
+    "r": "",
+    "b": "3 bedrooms, 6 beds, 3 baths",
+    "mi": 13,
+    "p": {
+     "8": 773,
+     "12": 773
+    }
+   },
+   {
+    "id": "36797112",
+    "n": "Lawtonka Lodge",
+    "t": "Home in Lawton",
+    "r": "4.79 (43)",
+    "b": "4 bedrooms, 8 beds, 2.5 baths",
+    "mi": 13,
+    "p": {
+     "8": 782,
+     "12": 782
+    }
+   },
+   {
+    "id": "49571477",
+    "n": "Spacious & comfy 4 bedroom house with large yard!",
+    "t": "Home in Lawton",
+    "r": "4.87 (87)",
+    "b": "4 bedrooms, 7 beds, 3 baths",
+    "mi": 13,
+    "p": {
+     "12": 864
+    }
+   },
+   {
+    "id": "35373975",
+    "n": "Superb view of Lake Ellsworth & Wichita Mountains!",
+    "t": "Farm stay in Apache",
+    "r": "4.71 (105)",
+    "b": "3 bedrooms, 3 beds, 2 baths",
+    "mi": 23,
+    "p": {
+     "8": 876
+    }
+   },
+   {
+    "id": "1441552348908260861",
+    "n": "Mtn Escape • Pool, Hot Tub, Fire Pit, Pet OK!",
+    "t": "Home in Lawton",
+    "r": "4.79 (34)",
+    "b": "4 bedrooms, 4 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "8": 888
+    }
+   },
+   {
+    "id": "1683480429543135738",
+    "n": "Spacious Home with Large yard at Medicine Park",
+    "t": "Cabin in Lawton",
+    "r": "5.0 (15)",
+    "b": "3 bedrooms, 6 beds, 2.5 baths",
+    "mi": 13,
+    "p": {
+     "8": 912,
+     "12": 912
+    }
+   },
+   {
+    "id": "930564970125229680",
+    "n": "New Construction- Upper Deck- 3 Bedroom/3 Bath",
+    "t": "Home in Medicine Park",
+    "r": "4.75 (63)",
+    "b": "3 bedrooms, 5 beds, 3 baths",
+    "mi": 12,
+    "p": {
+     "8": 918
+    }
+   },
+   {
+    "id": "1391657340128184647",
+    "n": "Waters Edge: A Luxurious Waterfront Retreat hottub",
+    "t": "Home in Medicine Park",
+    "r": "4.99 (84)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 12,
+    "p": {
+     "8": 1238
+    }
+   }
+  ],
+  "paloduro": [
+   {
+    "id": "1665558786327833721",
+    "n": "YeeHaw BnB",
+    "t": "Home in Amarillo",
+    "r": "4.7 (66)",
+    "b": "2 bedrooms, 2 beds, 1 bath",
+    "mi": 15,
+    "p": {
+     "4": 200
+    }
+   },
+   {
+    "id": "1782243685278531942",
+    "n": "Casita on 11th",
+    "t": "Home in Amarillo",
+    "r": "4.83 (6)",
+    "b": "2 bedrooms, 3 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "4": 266
+    }
+   },
+   {
+    "id": "52104353",
+    "n": "Central, Clean, 2 Bedroom, Walk In Shower",
+    "t": "Home in Amarillo",
+    "r": "4.93 (299)",
+    "b": "2 bedrooms, 2 beds, 1 bath",
+    "mi": 17,
+    "p": {
+     "4": 294
+    }
+   },
+   {
+    "id": "1618973220842094885",
+    "n": "Bryan Place",
+    "t": "Home in Amarillo",
+    "r": "4.67 (21)",
+    "b": "3 bedrooms, 4 beds, 1.5 baths",
+    "mi": 18,
+    "p": {
+     "4": 294
+    }
+   },
+   {
+    "id": "1406151239807159278",
+    "n": "Parkside Melody",
+    "t": "Home in Amarillo",
+    "r": "4.96 (93)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 20,
+    "p": {
+     "4": 370,
+     "8": 530
+    }
+   },
+   {
+    "id": "1612809132093860643",
+    "n": "Family-Friendly Texas Escape",
+    "t": "Home in Amarillo",
+    "r": "4.88 (16)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 14,
+    "p": {
+     "4": 390
+    }
+   },
+   {
+    "id": "1533346574481026916",
+    "n": "Tulane Haus",
+    "t": "Home in Amarillo",
+    "r": "5.0 (21)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "8": 416
+    }
+   },
+   {
+    "id": "1375749993864411501",
+    "n": "The Cozy Loft - Feel at home!",
+    "t": "Home in Amarillo",
+    "r": "4.92 (79)",
+    "b": "4 bedrooms, 5 beds, 2 baths",
+    "mi": 14,
+    "p": {
+     "8": 433
+    }
+   },
+   {
+    "id": "50575870",
+    "n": "Canyon Armadillo: home base for your adventures!",
+    "t": "Home in Canyon",
+    "r": "4.99 (90)",
+    "b": "3 bedrooms, 5 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "4": 464
+    }
+   },
+   {
+    "id": "1758382223832389953",
+    "n": "The Little House on The Hill | Cozy Stay Near WT",
+    "t": "Home in Canyon",
+    "r": "5.0 (9)",
+    "b": "3 bedrooms, 3 beds, 2 baths",
+    "mi": 13,
+    "p": {
+     "4": 470
+    }
+   },
+   {
+    "id": "21851685",
+    "n": "8 Beds, Spacious Clean Canyon Square Charmer",
+    "t": "Home in Canyon",
+    "r": "4.72 (79)",
+    "b": "5 bedrooms, 6 beds, 2 baths",
+    "mi": 13,
+    "p": {
+     "8": 472
+    }
+   },
+   {
+    "id": "1794354174703370344",
+    "n": "The Conner House",
+    "t": "Townhouse in Canyon",
+    "r": "5.0 (7)",
+    "b": "3 bedrooms, 4 beds, 2.5 baths",
+    "mi": 12,
+    "p": {
+     "4": 489
+    }
+   },
+   {
+    "id": "1442009777459569399",
+    "n": "The Panhandle Palace 4 bedroom",
+    "t": "Home in Canyon",
+    "r": "5.0 (17)",
+    "b": "4 bedrooms, 5 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "8": 493
+    }
+   },
+   {
+    "id": "1676729670390549817",
+    "n": "Rustic Retreat",
+    "t": "Home in Canyon",
+    "r": "4.9 (41)",
+    "b": "4 bedrooms, 9 beds, 2 baths",
+    "mi": 8,
+    "p": {
+     "4": 510,
+     "8": 510,
+     "12": 510
+    }
+   },
+   {
+    "id": "1770657700170084811",
+    "n": "Glorious Harmony Andover: Enjoy space and comfort",
+    "t": "Home in Amarillo",
+    "r": "5.0 (6)",
+    "b": "3 bedrooms, 7 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "4": 550
+    }
+   },
+   {
+    "id": "1845937071342755641",
+    "n": "The Mack House",
+    "t": "Home in Amarillo",
+    "r": "New",
+    "b": "4 bedrooms, 7 beds, 2 baths",
+    "mi": 18,
+    "p": {
+     "8": 560
+    }
+   },
+   {
+    "id": "520315163508468746",
+    "n": "Historic Home - 5 Min. Walk to Canyon Square",
+    "t": "Home in Canyon",
+    "r": "4.94 (265)",
+    "b": "4 bedrooms, 4 beds, 2 baths",
+    "mi": 13,
+    "p": {
+     "4": 564,
+     "8": 564
+    }
+   },
+   {
+    "id": "1805263276460512935",
+    "n": "The Charming Brick Haven | Cozy and Spacious",
+    "t": "Home in Amarillo",
+    "r": "New",
+    "b": "4 bedrooms, 6 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "8": 567,
+     "12": 567
+    }
+   },
+   {
+    "id": "1846073690786997435",
+    "n": "The Eddy Revival",
+    "t": "Home in Amarillo",
+    "r": "New",
+    "b": "4 bedrooms, 7 beds, 2 baths",
+    "mi": 17,
+    "p": {
+     "8": 581,
+     "12": 581
+    }
+   },
+   {
+    "id": "43176062",
+    "n": "*Newly Remodeled*Game Room-TV's in all Bedrooms",
+    "t": "Home in Amarillo",
+    "r": "4.86 (139)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "8": 607
+    }
+   },
+   {
+    "id": "51281986",
+    "n": "H.B. Sanborn House",
+    "t": "Home in Amarillo",
+    "r": "4.92 (51)",
+    "b": "4 bedrooms, 4 beds, 3.5 baths",
+    "mi": 17,
+    "p": {
+     "8": 609
+    }
+   },
+   {
+    "id": "1846672798236623006",
+    "n": "The Bohnam Retreat/Spacious 4BDR/ 3BA",
+    "t": "Home in Amarillo",
+    "r": "New",
+    "b": "4 bedrooms, 4 beds, 2.5 baths",
+    "mi": 14,
+    "p": {
+     "8": 639
+    }
+   },
+   {
+    "id": "1421163963565989112",
+    "n": "The Cowgirl Cottage",
+    "t": "Home in Canyon",
+    "r": "5.0 (32)",
+    "b": "2 bedrooms, 2 beds, 1 bath",
+    "mi": 13,
+    "p": {
+     "4": 672
+    }
+   },
+   {
+    "id": "52083041",
+    "n": "1920 HobbyHouse: 2 Large Patios, Downtown, 4BR/3BA",
+    "t": "Home in Amarillo",
+    "r": "4.88 (139)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 17,
+    "p": {
+     "8": 700
+    }
+   },
+   {
+    "id": "52485303",
+    "n": "Your Home Away from Home",
+    "t": "Home in Canyon",
+    "r": "4.99 (144)",
+    "b": "4 bedrooms, 5 beds, 2 baths",
+    "mi": 13,
+    "p": {
+     "4": 718
+    }
+   },
+   {
+    "id": "1561263448936624647",
+    "n": "Spacious Layout, Kid Friendly, X2 King, Sleeps 15",
+    "t": "Home in Amarillo",
+    "r": "4.95 (57)",
+    "b": "4 bedrooms, 10 beds, 2.5 baths",
+    "mi": 19,
+    "p": {
+     "8": 723,
+     "12": 907
+    }
+   },
+   {
+    "id": "45625145",
+    "n": "⭐ Spacious & Modern 4BD/3BA ⭐ Near I-40",
+    "t": "Home in Amarillo",
+    "r": "4.84 (409)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 18,
+    "p": {
+     "8": 739,
+     "12": 907
+    }
+   },
+   {
+    "id": "963697219683637432",
+    "n": "Main Home Near Palo Duro Canyon, Sleeps 6, Golf",
+    "t": "Home in Canyon",
+    "r": "4.98 (92)",
+    "b": "3 bedrooms, 3 beds, 2 baths",
+    "mi": 16,
+    "p": {
+     "4": 752
+    }
+   },
+   {
+    "id": "1495374949217699115",
+    "n": "Chuck and Lincoln’s-near PDC/WT sleeps 16",
+    "t": "Home in Canyon",
+    "r": "5.0 (44)",
+    "b": "6 bedrooms, 8 beds, 4 baths",
+    "mi": 10,
+    "p": {
+     "4": 817,
+     "8": 817,
+     "12": 817,
+     "16": 817
+    }
+   },
+   {
+    "id": "1395124791111739785",
+    "n": "4BR Sleep 14 Big Group Home Amarillo+AI Data Ctr",
+    "t": "Home in Amarillo",
+    "r": "4.96 (25)",
+    "b": "4 bedrooms, 8 beds, 2 baths",
+    "mi": 17,
+    "p": {
+     "12": 871
+    }
+   },
+   {
+    "id": "1634408197316472949",
+    "n": "6BR Sleep 20 DT Amarillo Tech/Data Ctr Corp Stays",
+    "t": "Home in Amarillo",
+    "r": "4.75 (4)",
+    "b": "6 bedrooms, 14 beds, 3 baths",
+    "mi": 16,
+    "p": {
+     "12": 1795,
+     "16": 1795
+    }
+   },
+   {
+    "id": "1704616013666252301",
+    "n": "HotTub, Sleeps 14, 360 Views of Palo Duro, X2 King",
+    "t": "Home in Canyon",
+    "r": "4.44 (9)",
+    "b": "5 bedrooms, 7 beds, 3 baths",
+    "mi": 1,
+    "p": {
+     "4": 2386,
+     "8": 2386,
+     "12": 2386
+    }
+   }
+  ],
+  "caprock": [
+   {
+    "id": "1647964540300922944",
+    "n": "Sagebrush Cabin | Cozy Getaway in Silverton, TX",
+    "t": "Cabin in Silverton",
+    "r": "4.86 (14)",
+    "b": "1 bedroom, 3 beds, 1 bath",
+    "mi": 16,
+    "p": {
+     "4": 282
+    }
+   },
+   {
+    "id": "1723421060670156487",
+    "n": "Ponderosa",
+    "t": "Home in Silverton",
+    "r": "5.0 (3)",
+    "b": "2 bedrooms, 2 beds, 1 bath",
+    "mi": 15,
+    "p": {
+     "4": 290
+    }
+   },
+   {
+    "id": "1817645544606713841",
+    "n": "The Ranchers Rest",
+    "t": "Home in Tulia",
+    "r": "New",
+    "b": "3 bedrooms, 3 queen beds, 2 baths",
+    "mi": 28,
+    "p": {
+     "4": 380
+    }
+   },
+   {
+    "id": "1136347739609658685",
+    "n": "Hikers Haven",
+    "t": "Home in Quitaque",
+    "r": "4.79 (33)",
+    "b": "3 bedrooms, 3 beds, 1 bath",
+    "mi": 3,
+    "p": {
+     "4": 498
+    }
+   },
+   {
+    "id": "1637542320064508580",
+    "n": "The Twilight Bungalow",
+    "t": "Tiny home in Turkey",
+    "r": "5.0 (24)",
+    "b": "2 bedrooms, 3 beds, 2 baths",
+    "mi": 9,
+    "p": {
+     "4": 500
+    }
+   },
+   {
+    "id": "670213794409621662",
+    "n": "The Turkey Coop in Turkey, Texas!",
+    "t": "Home in Turkey",
+    "r": "4.89 (73)",
+    "b": "2 bedrooms, 3 beds, 1 bath",
+    "mi": 9,
+    "p": {
+     "4": 639
+    }
+   },
+   {
+    "id": "1208877163192337602",
+    "n": "Cotton Canyon Oasis",
+    "t": "Farm stay in Clarendon",
+    "r": "4.96 (27)",
+    "b": "4 bedrooms, 8 beds, 2.5 baths",
+    "mi": 20,
+    "p": {
+     "4": 850,
+     "8": 1450,
+     "12": 2050
+    }
+   }
+  ],
+  "enchanted": [
+   {
+    "id": "685338755115852492",
+    "n": "“The Little Blue House” Cozy Lake LBJ Home",
+    "t": "Home in Granite Shoals",
+    "r": "4.98 (48)",
+    "b": "3 bedrooms, 5 beds, 2 baths",
+    "mi": 26,
+    "p": {
+     "8": 562
+    }
+   },
+   {
+    "id": "48715190",
+    "n": "Sunset Beach Bungalow- Lakefront w/ Views & Beach",
+    "t": "Home in Kingsland",
+    "r": "4.66 (56)",
+    "b": "2 bedrooms, 7 beds, 2 baths",
+    "mi": 23,
+    "p": {
+     "8": 588
+    }
+   },
+   {
+    "id": "1627871345476453330",
+    "n": "Lake Life Retreat | Cozy Condo | Sleeps 10",
+    "t": "Apartment in Horseshoe Bay",
+    "r": "5.0 (11)",
+    "b": "3 bedrooms, 8 beds, 2.5 baths",
+    "mi": 27,
+    "p": {
+     "8": 613
+    }
+   },
+   {
+    "id": "35127063",
+    "n": "Shade Tree Cottage- Lakefront w/ Views & Boat Dock",
+    "t": "Home in Kingsland",
+    "r": "4.92 (103)",
+    "b": "2 bedrooms, 5 beds, 2 baths",
+    "mi": 24,
+    "p": {
+     "8": 621
+    }
+   },
+   {
+    "id": "1679196809237730118",
+    "n": "Charming, dog-friendly 2BR with sunroom & patio",
+    "t": "Home in Fredericksburg",
+    "r": "4.73 (56)",
+    "b": "2 bedrooms, 2 beds, 2 baths",
+    "mi": 15,
+    "p": {
+     "8": 759
+    }
+   },
+   {
+    "id": "578302357870893319",
+    "n": "Lawrence Llano River Haus Castell fishing kayaking",
+    "t": "Home in Llano",
+    "r": "4.68 (19)",
+    "b": "3 bedrooms, 6 beds, 2 baths",
+    "mi": 15,
+    "p": {
+     "8": 837
+    }
+   },
+   {
+    "id": "1268856230051630525",
+    "n": "Mid-Century Modern Albert Home",
+    "t": "Home in Stonewall",
+    "r": "4.89 (27)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 26,
+    "p": {
+     "8": 860
+    }
+   },
+   {
+    "id": "30962501",
+    "n": "My Happy Place! One block off Main St!",
+    "t": "Home in Fredericksburg",
+    "r": "4.97 (177)",
+    "b": "3 bedrooms, 4 beds, 2 baths",
+    "mi": 15,
+    "p": {
+     "8": 888
+    }
+   },
+   {
+    "id": "1298046956713073832",
+    "n": "'Rustic Retreat’ - Scenic Hill Country Escape",
+    "t": "Home in Johnson City",
+    "r": "5.0 (5)",
+    "b": "3 bedrooms, 6 beds, 2.5 baths",
+    "mi": 19,
+    "p": {
+     "8": 919
+    }
+   },
+   {
+    "id": "1292812035777354784",
+    "n": "Horseshoe Bay | Sleeps 16 | 3 Kings + Game Room",
+    "t": "Home in Horseshoe Bay",
+    "r": "5.0 (21)",
+    "b": "3 bedrooms, 8 beds, 3 baths",
+    "mi": 26,
+    "p": {
+     "16": 930
+    }
+   },
+   {
+    "id": "1706759312567061718",
+    "n": "Lake LBJ Waterfront Home with Dock & Boathouse",
+    "t": "Home in Granite Shoals",
+    "r": "5.0 (5)",
+    "b": "3 bedrooms, 5 beds, 2.5 baths",
+    "mi": 27,
+    "p": {
+     "8": 933
+    }
+   },
+   {
+    "id": "1796695470016754129",
+    "n": "NEW! A Hill Country ranch silo for 8",
+    "t": "Ranch in Fredericksburg",
+    "r": "",
+    "b": "2 bedrooms, 4 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "8": 934
+    }
+   },
+   {
+    "id": "44002069",
+    "n": "Llano Riverfront Getaway Property Near Castell",
+    "t": "Home in Llano",
+    "r": "4.87 (165)",
+    "b": "4 bedrooms, 7 beds, 3 baths",
+    "mi": 15,
+    "p": {
+     "8": 955,
+     "12": 955
+    }
+   },
+   {
+    "id": "49128191",
+    "n": "Violet Haus, 3/2 Home, Walkable to Main St.",
+    "t": "Home in Fredericksburg",
+    "r": "4.95 (106)",
+    "b": "3 bedrooms, 5 beds, 2 baths",
+    "mi": 15,
+    "p": {
+     "8": 965
+    }
+   },
+   {
+    "id": "1197244401143606060",
+    "n": "Llano River House on 5 Acres",
+    "t": "Home in Llano",
+    "r": "4.78 (9)",
+    "b": "2 bedrooms, 9 beds, 2 baths",
+    "mi": 18,
+    "p": {
+     "8": 981
+    }
+   },
+   {
+    "id": "54354406",
+    "n": "Sandy Feet Retreat on LBJ - Pool, Hot Tub, Kayaks",
+    "t": "Vacation home in Kingsland",
+    "r": "4.81 (32)",
+    "b": "4 bedrooms, 8 beds, 2 baths",
+    "mi": 23,
+    "p": {
+     "8": 1000
+    }
+   },
+   {
+    "id": "594116086246399959",
+    "n": "Lake Memories 2 - Open water, with Private Casita",
+    "t": "Home in Kingsland",
+    "r": "4.74 (19)",
+    "b": "4 bedrooms, 7 beds, 3 baths",
+    "mi": 23,
+    "p": {
+     "12": 1000
+    }
+   },
+   {
+    "id": "1146497288085619339",
+    "n": "Firefly: Luxury w/pool, boat slip, sports court",
+    "t": "Home in Kingsland",
+    "r": "5.0 (9)",
+    "b": "4 bedrooms, 9 beds, 3.5 baths",
+    "mi": 26,
+    "p": {
+     "8": 1009
+    }
+   },
+   {
+    "id": "1146497448997496637",
+    "n": "Ladybug: Luxury w/pool, boat slip, sports court",
+    "t": "Home in Kingsland",
+    "r": "4.92 (12)",
+    "b": "4 bedrooms, 9 beds, 3.5 baths",
+    "mi": 26,
+    "p": {
+     "12": 1009
+    }
+   },
+   {
+    "id": "744187471098297175",
+    "n": "NEW! Private Hot Tub, One Mile from Town",
+    "t": "Cottage in Fredericksburg",
+    "r": "4.98 (44)",
+    "b": "3 bedrooms, 6 beds, 2 baths",
+    "mi": 18,
+    "p": {
+     "8": 1033
+    }
+   },
+   {
+    "id": "1146496922154490015",
+    "n": "Butterfly: Luxury w/pool, boat slip, sports court",
+    "t": "Home in Kingsland",
+    "r": "4.87 (15)",
+    "b": "5 bedrooms, 10 beds, 3.5 baths",
+    "mi": 25,
+    "p": {
+     "12": 1084
+    }
+   },
+   {
+    "id": "1710437401589933896",
+    "n": "Honeybee: Pool, Game Room, & Boat Slip",
+    "t": "Home in Kingsland",
+    "r": "",
+    "b": "5 bedrooms, 10 beds, 3.5 baths",
+    "mi": 26,
+    "p": {
+     "12": 1084
+    }
+   },
+   {
+    "id": "21397302",
+    "n": "Packsaddle Paradise- Lakefront w/ Beach & Views",
+    "t": "Home in Kingsland",
+    "r": "4.92 (101)",
+    "b": "5 bedrooms, 9 beds, 4 baths",
+    "mi": 23,
+    "p": {
+     "8": 1114,
+     "12": 1114
+    }
+   },
+   {
+    "id": "615128836181232454",
+    "n": "LBJ Lake Lounging-Lakefront w/ Private Pool",
+    "t": "Home in Kingsland",
+    "r": "4.88 (26)",
+    "b": "4 bedrooms, 7 beds, 4.5 baths",
+    "mi": 25,
+    "p": {
+     "8": 1130
+    }
+   },
+   {
+    "id": "1393452562024267768",
+    "n": "Splashtime at Lake LBJ!",
+    "t": "Home in Marble Falls",
+    "r": "4.94 (18)",
+    "b": "4 bedrooms, 7 beds, 2.5 baths",
+    "mi": 25,
+    "p": {
+     "12": 1150
+    }
+   },
+   {
+    "id": "1269701942521689865",
+    "n": "Tranquil Tides-Luxury Waterfront home, pool & dock",
+    "t": "Home in Kingsland",
+    "r": "4.95 (21)",
+    "b": "4 bedrooms, 8 beds, 4.5 baths",
+    "mi": 25,
+    "p": {
+     "8": 1205,
+     "12": 1205
+    }
+   },
+   {
+    "id": "1100003326955054801",
+    "n": "Crystal Cow Haus Luxury Home-Pool-HotTub-Near Main",
+    "t": "Home in Fredericksburg",
+    "r": "4.87 (63)",
+    "b": "4 bedrooms, 4 king beds, 3 baths",
+    "mi": 16,
+    "p": {
+     "8": 1377
+    }
+   },
+   {
+    "id": "1791542558815261161",
+    "n": "Waterfront Lake LBJ - Hot Tub - Kayak - Sleeps 12",
+    "t": "Home in Kingsland",
+    "r": "",
+    "b": "4 bedrooms, 7 beds, 3 baths",
+    "mi": 25,
+    "p": {
+     "8": 1408
+    }
+   },
+   {
+    "id": "38504150",
+    "n": "Casa Luna Rosa",
+    "t": "Home in Stonewall",
+    "r": "4.98 (145)",
+    "b": "6 bedrooms, 7 beds, 3 baths",
+    "mi": 20,
+    "p": {
+     "8": 1440
+    }
+   },
+   {
+    "id": "1245735701639740011",
+    "n": "Stay Beautiful LBJ Lakehouse!",
+    "t": "Home in Kingsland",
+    "r": "5.0 (14)",
+    "b": "4 bedrooms, 7 beds, 3 baths",
+    "mi": 26,
+    "p": {
+     "12": 1538
+    }
+   },
+   {
+    "id": "1349487322661260716",
+    "n": "Ladybird Lookout-Lakefront, boat & jet ski lift",
+    "t": "Home in Kingsland",
+    "r": "4.91 (11)",
+    "b": "5 bedrooms, 11 beds, 4 baths",
+    "mi": 24,
+    "p": {
+     "16": 1635
+    }
+   },
+   {
+    "id": "1170094456445584267",
+    "n": "Rosenhaus Countryside Retreat",
+    "t": "Home in Fredericksburg",
+    "r": "4.98 (41)",
+    "b": "4 bedrooms, 6 beds, 2.5 baths",
+    "mi": 16,
+    "p": {
+     "8": 1670
+    }
+   },
+   {
+    "id": "1103862487945314322",
+    "n": "Sunshine Haus-5/3, Slps 14, LARGE HOT TUB & Pool",
+    "t": "Home in Fredericksburg",
+    "r": "4.95 (61)",
+    "b": "5 bedrooms, 6 beds, 3 baths",
+    "mi": 15,
+    "p": {
+     "8": 1695,
+     "12": 1859
+    }
+   },
+   {
+    "id": "19120874",
+    "n": "Fire pit, hike, UTV/ATV, mountain biking, dark sky",
+    "t": "Home in Fredericksburg",
+    "r": "4.93 (176)",
+    "b": "5 bedrooms, 5 king beds, 5 baths",
+    "mi": 4,
+    "p": {
+     "12": 1707
+    }
+   },
+   {
+    "id": "38457379",
+    "n": "Azure 1-Lakefront w/ Shared Pool, Dock, & Fire Pit",
+    "t": "Home in Kingsland",
+    "r": "4.88 (26)",
+    "b": "6 bedrooms, 16 beds, 3 baths",
+    "mi": 25,
+    "p": {
+     "16": 1715
+    }
+   },
+   {
+    "id": "1512433973504518672",
+    "n": "Girls’ Getaway with Pink Pool & Karaoke/Speakeasy",
+    "t": "Home in Fredericksburg",
+    "r": "4.98 (54)",
+    "b": "3 bedrooms, 5 beds, 2 baths",
+    "mi": 17,
+    "p": {
+     "8": 1851
+    }
+   },
+   {
+    "id": "737644485967905832",
+    "n": "Queen Haus w/ Hot Tub 1 Mile to Main St. Sleeps 12",
+    "t": "Home in Fredericksburg",
+    "r": "4.97 (59)",
+    "b": "3 bedrooms, 6 queen beds, 3 baths",
+    "mi": 15,
+    "p": {
+     "8": 1901,
+     "12": 1901
+    }
+   },
+   {
+    "id": "1620154954357435816",
+    "n": "Beach House on River Oaks | Concerige Services",
+    "t": "Home in Kingsland",
+    "r": "5.0 (10)",
+    "b": "5 bedrooms, 8 beds, 4 baths",
+    "mi": 23,
+    "p": {
+     "12": 2227
+    }
+   },
+   {
+    "id": "1790458967682773799",
+    "n": "Good Vibes | 2 Pools, Waterslide & Game Room",
+    "t": "Home in Kingsland",
+    "r": "",
+    "b": "4 bedrooms, 9 beds, 2.5 baths",
+    "mi": 24,
+    "p": {
+     "16": 2247
+    }
+   },
+   {
+    "id": "1467394559583088273",
+    "n": "Oaks Sunset II | Concierge Services",
+    "t": "Home in Kingsland",
+    "r": "5.0 (8)",
+    "b": "5 bedrooms, 14 beds, 5.5 baths",
+    "mi": 23,
+    "p": {
+     "12": 2557,
+     "16": 2557
+    }
+   },
+   {
+    "id": "1642914008934284430",
+    "n": "Lake LBJ Waterfront | Sleeps 27 | Pool & Hot Tub",
+    "t": "Home in Kingsland",
+    "r": "4.91 (11)",
+    "b": "7 bedrooms, 16 beds, 5 baths",
+    "mi": 27,
+    "p": {
+     "12": 2569,
+     "16": 2569
+    }
+   },
+   {
+    "id": "1537157061734367888",
+    "n": "Lucid Dreams-Lakefront, Pool, Hot Tub, & Boat Lift",
+    "t": "Home in Kingsland",
+    "r": "5.0 (9)",
+    "b": "5 bedrooms, 12 beds, 6.5 baths",
+    "mi": 26,
+    "p": {
+     "16": 2641
+    }
+   },
+   {
+    "id": "1070974293921618618",
+    "n": "LBJ Retreat - Luxury Waterfront",
+    "t": "Home in Kingsland",
+    "r": "4.75 (16)",
+    "b": "7 bedrooms, 13 beds, 5.5 baths",
+    "mi": 27,
+    "p": {
+     "16": 3537
+    }
+   }
+  ],
+  "talimena": [
+   {
+    "id": "1710891231539096778",
+    "n": "Whispering Pines Retreat",
+    "t": "Home in Hatfield",
+    "r": "5.0 (14)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 14,
+    "p": {
+     "8": 263
+    }
+   },
+   {
+    "id": "573818461141492815",
+    "n": "Family & Pet Friendly 4 Bedroom Home!",
+    "t": "Home in Mena",
+    "r": "5.0 (49)",
+    "b": "4 bedrooms, 5 beds, 3 baths",
+    "mi": 11,
+    "p": {
+     "8": 430
+    }
+   },
+   {
+    "id": "1459700994117596480",
+    "n": "Dutton Farmhouse",
+    "t": "Home in Vandervoort",
+    "r": "5.0 (15)",
+    "b": "4 bedrooms, 4 queen beds, 2 baths",
+    "mi": 20,
+    "p": {
+     "8": 430
+    }
+   },
+   {
+    "id": "999369883538606311",
+    "n": "Hatfield Hideaway",
+    "t": "Home in Hatfield",
+    "r": "5.0 (6)",
+    "b": "3 bedrooms, 10 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "8": 443,
+     "12": 531
+    }
+   },
+   {
+    "id": "1071295322079904590",
+    "n": "The Richmond House",
+    "t": "Home in Mena",
+    "r": "4.77 (31)",
+    "b": "3 bedrooms, 7 beds, 2 baths",
+    "mi": 11,
+    "p": {
+     "8": 529
+    }
+   },
+   {
+    "id": "1384111873557007964",
+    "n": "The Howling “S” Cabins @ Wolf Pen Gap!",
+    "t": "Cabin in Mena",
+    "r": "5.0 (21)",
+    "b": "4 bedrooms, 7 beds, 2 baths",
+    "mi": 18,
+    "p": {
+     "8": 566
+    }
+   },
+   {
+    "id": "1458003268306822979",
+    "n": "The Hideout",
+    "t": "Home in Mena",
+    "r": "5.0 (7)",
+    "b": "2 bedrooms, 6 beds, 1 bath",
+    "mi": 11,
+    "p": {
+     "8": 578
+    }
+   },
+   {
+    "id": "1158587876886397124",
+    "n": "Stone House Escape-Sleeps 9",
+    "t": "Home in Mena",
+    "r": "",
+    "b": "3 bedrooms, 3 queen beds, 2 baths",
+    "mi": 10,
+    "p": {
+     "8": 651
+    }
+   },
+   {
+    "id": "923321731078887607",
+    "n": "Charming Large Home at Nature Resort w/ Amenities",
+    "t": "Home in Boles",
+    "r": "4.9 (21)",
+    "b": "3 bedrooms, 6 beds, 3 baths",
+    "mi": 17,
+    "p": {
+     "8": 667,
+     "12": 711
+    }
+   },
+   {
+    "id": "555718708544302192",
+    "n": "Carter Creek Retreat - Ride to trails!",
+    "t": "Cabin in Mena",
+    "r": "4.9 (49)",
+    "b": "4 bedrooms, 4 beds, 2 baths",
+    "mi": 14,
+    "p": {
+     "8": 680
+    }
+   },
+   {
+    "id": "1635138339987265252",
+    "n": "Ride-in Wolf Pen Gap, Secluded yet Near town.",
+    "t": "Home in Mena",
+    "r": "4.93 (30)",
+    "b": "4 bedrooms, 4 beds, 2 baths",
+    "mi": 12,
+    "p": {
+     "8": 730
+    }
+   },
+   {
+    "id": "36874448",
+    "n": "Fish Net Lodge",
+    "t": "Home in Mena",
+    "r": "4.8 (35)",
+    "b": "4 bedrooms, 8 beds, 2 baths",
+    "mi": 10,
+    "p": {
+     "8": 811,
+     "12": 995
+    }
+   },
+   {
+    "id": "44593538",
+    "n": "Mtn views, ride 2 trails 2 king suits, garage!",
+    "t": "Home in Mena",
+    "r": "4.94 (54)",
+    "b": "4 bedrooms, 5 beds, 2.5 baths",
+    "mi": 13,
+    "p": {
+     "8": 835
+    }
+   },
+   {
+    "id": "769464597333359965",
+    "n": "Mountain View Stay, LLC",
+    "t": "Home in Mena",
+    "r": "5.0 (27)",
+    "b": "4 bedrooms, 5 beds, 2 baths",
+    "mi": 5,
+    "p": {
+     "8": 849
+    }
+   },
+   {
+    "id": "669870186755624821",
+    "n": "Entire Campground - All 10 Cabins for Events",
+    "t": "Campsite in Hatfield",
+    "r": "",
+    "b": "10 bedrooms, 20 beds, 2 baths",
+    "mi": 11,
+    "p": {
+     "16": 2600
+    }
+   }
+  ],
+  "beavers": [
+   {
+    "id": "53412682",
+    "n": "Dogwood Den Cabin | Sleeps 8 | Cozy Retreat Near",
+    "t": "Cabin in Broken Bow",
+    "r": "4.62 (42)",
+    "b": "1 bedroom, 3 beds, 1 bath",
+    "mi": 7,
+    "p": {
+     "8": 333
+    }
+   },
+   {
+    "id": "53412694",
+    "n": "Honeysuckle Hideaway Cabin | Sleeps 8 | Cozy Log",
+    "t": "Cabin in Broken Bow",
+    "r": "4.74 (54)",
+    "b": "2 bedrooms, 5 beds, 1 bath",
+    "mi": 9,
+    "p": {
+     "8": 433
+    }
+   },
+   {
+    "id": "1301554013953640803",
+    "n": "Mo’s Country Place",
+    "t": "Home in Broken Bow",
+    "r": "4.29 (7)",
+    "b": "3 bedrooms, 4 beds, 1 bath",
+    "mi": 8,
+    "p": {
+     "8": 655
+    }
+   },
+   {
+    "id": "1455786134829185095",
+    "n": "The OG Bunkhouse @ Beavers Bend",
+    "t": "Camper/RV in Broken Bow",
+    "r": "",
+    "b": "2 bedrooms, 6 beds, 1 bath",
+    "mi": 4,
+    "p": {
+     "8": 688
+    }
+   },
+   {
+    "id": "39589661",
+    "n": "This charming authentic log cabin has 2 bedrooms,",
+    "t": "Cabin in Broken Bow",
+    "r": "4.87 (47)",
+    "b": "2 bedrooms, 4 beds, 2 baths",
+    "mi": 3,
+    "p": {
+     "8": 695
+    }
+   },
+   {
+    "id": "1445986387061733533",
+    "n": "Post Oak",
+    "t": "Cabin in Broken Bow",
+    "r": "4.84 (25)",
+    "b": "3 bedrooms, 5 beds, 2 baths",
+    "mi": 4,
+    "p": {
+     "8": 717
+    }
+   },
+   {
+    "id": "1467440079100858302",
+    "n": "Transcend Bunkhouse @ BeaversBend",
+    "t": "Camper/RV in Broken Bow",
+    "r": "",
+    "b": "2 bedrooms, 6 beds, 1.5 baths",
+    "mi": 4,
+    "p": {
+     "8": 746
+    }
+   },
+   {
+    "id": "1653318191842862445",
+    "n": "MPG King Suite Bunkhouse @ Beavers Bend",
+    "t": "Camper/RV in Broken Bow",
+    "r": "",
+    "b": "2 bedrooms, 5 beds, 1 bath",
+    "mi": 1,
+    "p": {
+     "8": 792
+    }
+   },
+   {
+    "id": "1034281149094829165",
+    "n": "Stayhocha: LUX cabin, Forest, Hot Tub, Games",
+    "t": "Cabin in Broken Bow",
+    "r": "4.95 (39)",
+    "b": "3 bedrooms, 7 beds, 3.5 baths",
+    "mi": 11,
+    "p": {
+     "8": 1698,
+     "12": 1698
+    }
+   },
+   {
+    "id": "52992743",
+    "n": "Kash~Me~Later",
+    "t": "Home in McCurtain County",
+    "r": "",
+    "b": "4 bedrooms, 4 beds, 3 baths",
+    "mi": 14,
+    "p": {
+     "8": 5883
+    }
+   }
+  ],
+  "cobend": [
+   {
+    "id": "903557511554610326",
+    "n": "Lake Time",
+    "t": "Home in Burnet",
+    "r": "4.86 (64)",
+    "b": "4 bedrooms, 6 beds",
+    "mi": 18,
+    "p": {
+     "8": 548
+    }
+   },
+   {
+    "id": "1289420144957485183",
+    "n": "Hankins' Hideaway",
+    "t": "Home in Lampasas",
+    "r": "5.0 (59)",
+    "b": "3 bedrooms, 4 beds",
+    "mi": 19,
+    "p": {
+     "8": 618
+    }
+   },
+   {
+    "id": "710245858285732357",
+    "n": "The Cave at Spider Mountain, Lake Buchanan",
+    "t": "Vacation home in Burnet",
+    "r": "4.9 (78)",
+    "b": "3 bedrooms, 7 beds",
+    "mi": 19,
+    "p": {
+     "8": 798,
+     "12": 798
+    }
+   },
+   {
+    "id": "1702201385448182013",
+    "n": "Hill Country Retreat with Private Pool",
+    "t": "Home in Buchanan Dam",
+    "r": "5.0 (9)",
+    "b": "4 bedrooms, 6 beds",
+    "mi": 22,
+    "p": {
+     "8": 865
+    }
+   },
+   {
+    "id": "973996916702679480",
+    "n": "Lakeside Leisure - Boat Dock, Deck and Game Room!",
+    "t": "Home in Burnet",
+    "r": "4.95 (41)",
+    "b": "3 bedrooms, 7 beds",
+    "mi": 14,
+    "p": {
+     "8": 1050
+    }
+   },
+   {
+    "id": "1127606547356708042",
+    "n": "Colorado River Cabin~ San Saba/Bend~W/pool & sauna",
+    "t": "Cabin in San Saba",
+    "r": "4.93 (27)",
+    "b": "4 bedrooms, 10 beds",
+    "mi": 4,
+    "p": {
+     "8": 1141,
+     "12": 1141
+    }
+   },
+   {
+    "id": "1096320557502625128",
+    "n": "Cozy Lakefront Retreat with two fireplaces!",
+    "t": "Home in Burnet",
+    "r": "4.83 (41)",
+    "b": "4 bedrooms, 7 beds",
+    "mi": 19,
+    "p": {
+     "8": 1275,
+     "12": 1275
+    }
+   },
+   {
+    "id": "35417739",
+    "n": "Tranquil Waterfront on LBJ with Hot Tub",
+    "t": "Home in Burnet",
+    "r": "4.94 (86)",
+    "b": "5 bedrooms, 9 beds, 4 baths",
+    "mi": 25,
+    "p": {
+     "16": 1812
+    }
+   },
+   {
+    "id": "539325977567345532",
+    "n": "The Creekside, Lampasas",
+    "t": "Home in Lampasas",
+    "r": "5.0 (55)",
+    "b": "5 bedrooms, 12 beds, 3.5 baths",
+    "mi": 22,
+    "p": {
+     "16": 2302
+    }
+   }
+  ]
+ }
+}
