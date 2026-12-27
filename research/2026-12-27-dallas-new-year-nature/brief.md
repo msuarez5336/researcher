@@ -1,4 +1,4 @@
-# Research brief: prettiest nature within ~5 hours of Dallas for New Year's
+# Research brief: prettiest nature within 6 hours of Dallas for New Year's
 
 | Field | Value |
 |---|---|
@@ -13,18 +13,20 @@ Where to go around New Year's: one place to book now, plus a backup in case it i
 rained out. The answer is a ranked shortlist of 5–7 places, not a catalogue.
 
 ## 2. Question and query type
-- **Main question:** Which natural places within about a 5-hour drive of Dallas are the most
+- **Main question:** Which natural places within a 6-hour drive of Dallas are the most
   beautiful *as they look in late December and early January*, and are open and practical to
   explore from Wed Dec 30, 2026 to Sun Jan 3, 2027?
 - **Query type:** breadth-first.
 - **Why this type:** each region can be assessed on its own; only the final ranking needs all of them.
 
-**Assumptions (correct any that are wrong at approval):**
+**Trip details (confirmed by the user 2026-12-27 unless marked assumed):**
 - The trip is this New Year's. New Year's Day 2027 is a Friday.
-- Starting point is downtown Dallas, by ordinary car, one way.
-- Overnight stays are fine; day trips are marked as such.
-- Easy to moderate walks, no special gear, no children, pets or mobility limits to plan around.
-- No budget limit was given, so costs are reported but don't affect the ranking.
+- Overnight trip. Six hours one way is a hard limit.
+- Most likely 2 families travelling together, possibly 3–4.
+- Budget: about $200 per family. *Assumed* to be the trip total for lodging and entry fees, not
+  counting gas and food; the report also gives nightly prices in case it was meant per night.
+- *Assumed:* start is downtown Dallas, by ordinary car.
+- No special needs to plan around. *Assumed:* easy to moderate walks, no special gear.
 
 ### How "prettiest" will be judged
 Beauty is an opinion, so the report shows its reasoning. The orchestrator scores each place 1–5:
@@ -34,26 +36,31 @@ Beauty is an opinion, so the report shows its reasoning. The orchestrator scores
 | Scenery in winter | 40% | Distinct landforms, water, views or wildlife that are good *without* leaves, wildflowers or swimming |
 | Independent agreement | 20% | Named as a standout by several unconnected sources, not only its own tourism office |
 | Things to explore | 20% | Enough trails, overlooks or scenic drives for a full day or more |
-| New Year's practicality | 20% | Open, bookable, and workable in the forecast weather |
+| New Year's practicality | 20% | Open, workable in the forecast weather, and has lodging that can fit 2 families at about $200 each |
 
 Drive time is a filter, not a score. A place that is closed or has lost its main attraction for the
 dates is dropped from the ranking and named in the report with the reason.
 
 ## 3. What we already know / assume
 
-### Drive times (computed 2026-12-27 with the OSRM public router, no traffic)
-Script: `notes/drive_times.py`. Destination coordinates are approximate. OSRM may differ from
-Google Maps, so check the final picks in a maps app.
+### Drive times
+Computed 2026-12-27 with the OSRM public router (`notes/drive_times.py`, approximate coordinates, no
+traffic), then compared with published times. **OSRM runs about 10–20% slow here:** Palo Duro Canyon
+7:00 against a published 5:45–5:49; Mount Magazine 6:43 against 6:00 in a search snippet of the park's page (not in the cached copy, so
+unverified); Hot
+Springs 5:11 against 4:30–4:51. The bands below allow for that, so places first marked "too far" are
+back in.
 
-| Band | Places (h:mm one way, miles) |
+| Band | Places (OSRM h:mm one way, miles) |
 |---|---|
-| **In range** (≤5:15) | *TX:* Dinosaur Valley 1:34 (80), Palo Pinto Mountains 2:16 (115), Daingerfield 2:43 (140), Caddo Lake 3:06 (168), Inks Lake 3:51 (206), Colorado Bend 4:01 (186), Pedernales Falls 4:19 (235), Enchanted Rock 4:53 (247) |
-| | *OK:* Turner Falls 2:25 (128), Chickasaw NRA 2:38 (141), Beavers Bend 3:52 (198), Robbers Cave 3:59 (198), Wichita Mountains 4:06 (220), Talimena Drive at Talihina 4:08 (214), Quartz Mountain 4:41 (243) |
-| | *AR/LA:* Cossatot River 4:52 (239), Kisatchie hills 5:04 (279), Hot Springs NP 5:11 (289) |
-| **Edge** (5:16–6:00) | Queen Wilhelmina AR 5:24 (264), Lake Ouachita AR 5:35 (302), Natural Falls OK 5:45 (305), Caprock Canyons TX 5:53 (307), Devil's Den AR 5:54 (320), Gloss Mountain OK 5:55 (318) |
-| **Out** (>6:00) | Lost Maples 6:23, Mount Magazine 6:43, Garner 6:45, Petit Jean 6:50, Palo Duro Canyon 7:00, Buffalo River at Ponca 7:31 |
+| **In range** | *TX:* Dinosaur Valley 1:34 (80), Palo Pinto Mountains 2:16 (115), Daingerfield 2:43 (140), Caddo Lake 3:06 (168), Inks Lake 3:51 (206), Colorado Bend 4:01 (186), Pedernales Falls 4:19 (235), Enchanted Rock 4:53 (247), Caprock Canyons 5:53 (307) |
+| | *OK:* Turner Falls 2:25 (128), Chickasaw NRA 2:38 (141), Beavers Bend 3:52 (198), Robbers Cave 3:59 (198), Wichita Mountains 4:06 (220), Talimena Drive at Talihina 4:08 (214), Quartz Mountain 4:41 (243), Natural Falls 5:45 (305), Gloss Mountain 5:55 (318) |
+| | *AR/LA:* Cossatot River 4:52 (239), Kisatchie hills 5:04 (279), Hot Springs NP 5:11 (289), Queen Wilhelmina 5:24 (264), Lake Ouachita 5:35 (302), Devil's Den 5:54 (320) |
+| **Near the 6-hour limit** (OSRM 6:00–7:00) | Lost Maples 6:23 (339), Mount Magazine 6:43 (352), Garner 6:45 (358), Petit Jean 6:50 (354), Palo Duro Canyon 7:00 (386) |
+| **Out** | Buffalo River at Ponca 7:31 (383) |
 
-"Out" places are not researched. The report names them in one line as options for a longer trip.
+A near-limit place is ranked only if a published drive time puts it at 6 hours or less, and the
+report flags it as a long drive.
 
 ### Conditions already checked (2026-12-27; all to be rechecked in SQ4)
 - **Caddo Lake:** canoe rentals and the boat ramp are closed because of extremely low water (notice
@@ -101,8 +108,8 @@ date-specific checks belong to SQ4 only.
 
 ## 5. Scope
 - In scope: parks, refuges, national forest areas, scenic drives and lakes in the "In range" and
-  "Edge" bands. Each worker may add up to two places we missed.
-- Out of scope: "Out" places, city attractions, light displays and parties, flights, theme parks.
+  "Near the 6-hour limit" bands. Each worker may add up to two places we missed.
+- Out of scope: anything over 6 hours, city attractions, light displays and parties, flights, theme parks.
 - Recency rule: for access, fees, trails and facilities use 2026 sources and flag anything older.
   Older sources are fine for geology and scenery.
 
@@ -146,7 +153,8 @@ Today is 2026-12-27. Work from the repo root /home/user/researcher.
 
 WHY
 Someone in Dallas is choosing a New Year's nature trip for Dec 30, 2026 to Jan 3, 2027, and wants the
-most beautiful places within about a 5-hour drive. The orchestrator will rank places across all
+most beautiful places within a 6-hour drive. It is an overnight trip, most likely 2 families
+together (possibly 3-4), with about $200 per family for lodging and entry. The orchestrator will rank places across all
 regions using your evidence. Three workers run in parallel: SQ1 = Texas, SQ2 = Oklahoma plus all of
 Talimena Drive, SQ3 = Arkansas and northwest Louisiana. Stay in your own region.
 
@@ -156,9 +164,10 @@ FOR EACH CANDIDATE, FIND
 2. The best one or two trails, overlooks or drives, with length and difficulty.
 3. Whether independent sources call it a standout, and who they are.
 4. The strongest reason NOT to go in winter.
-5. Where people stay nearby (type of lodging and the official booking page; not availability).
+5. Where 2 families could stay nearby for about $200 per family: lodging type, how many it sleeps, a
+   nightly price if a page states one, and the official booking page. Not availability.
 Spend one or two calls ruling out weak candidates, then most of the budget on the best four or five.
-You may add up to two places we missed if they are within about 300 road miles of Dallas.
+You may add up to two places we missed if they are within about 350 road miles of Dallas.
 
 OUT OF SCOPE
 Drive times (already computed), weather forecasts, and closures, hours or events for these specific
@@ -203,8 +212,9 @@ early January, with evidence for each.
 
 CANDIDATES
 In range: Enchanted Rock, Colorado Bend (Gorman Falls), Pedernales Falls, Inks Lake, Caddo Lake,
-Dinosaur Valley, Palo Pinto Mountains, Daingerfield. Edge of range: Caprock Canyons.
-Excluded as too far: Palo Duro Canyon, Garner, Lost Maples, Big Bend, Guadalupe Mountains.
+Dinosaur Valley, Palo Pinto Mountains, Daingerfield, Caprock Canyons.
+Near the 6-hour limit: Palo Duro Canyon, Lost Maples, Garner.
+Excluded as too far: Big Bend, Guadalupe Mountains.
 
 ALREADY KNOWN
 - Caddo Lake: the park's alert page says canoe rentals and the boat ramp are closed because of
@@ -216,7 +226,8 @@ ALREADY KNOWN
 QUESTIONS THAT DECIDE THE RANKING
 - Does Gorman Falls keep flowing, and stay green, in winter and drought?
 - Is there water at Pedernales Falls at current river levels?
-- Is Caprock Canyons (bison, red rock) enough better than the closer parks to justify the drive?
+- Are Palo Duro Canyon and Caprock Canyons (red rock, bison) enough better than the closer parks to
+  justify a drive of 5 to 6 hours? Which of the two is better in winter?
 ```
 
 ### Brief SQ2: Oklahoma and Talimena Drive
@@ -228,7 +239,7 @@ beautiful to explore in late December and early January, with evidence for each.
 CANDIDATES
 In range: Wichita Mountains National Wildlife Refuge, Beavers Bend / Broken Bow, Talimena Drive
 (including its Arkansas half), Robbers Cave, Quartz Mountain, Chickasaw National Recreation Area,
-Turner Falls. Edge of range: Natural Falls, Gloss Mountain.
+Turner Falls, Natural Falls, Gloss Mountain.
 
 ALREADY KNOWN
 - Oklahoma's 2027 First Day Hikes page includes Beavers Bend, Robbers Cave, Quartz Mountain and
@@ -252,9 +263,9 @@ explore in late December and early January, with evidence for each.
 
 CANDIDATES
 In range: Hot Springs National Park, Cossatot River State Park, the Kisatchie hills in Louisiana
-(Longleaf Trail byway). Edge of range: Queen Wilhelmina State Park, Lake Ouachita State Park,
-Devil's Den State Park.
-Excluded as too far: Petit Jean, Mount Magazine, Buffalo River.
+(Longleaf Trail byway), Queen Wilhelmina State Park, Lake Ouachita State Park, Devil's Den State Park.
+Near the 6-hour limit: Mount Magazine State Park, Petit Jean State Park.
+Excluded as too far: Buffalo River.
 
 ALREADY KNOWN
 - Talimena Scenic Drive belongs to SQ2. You cover Queen Wilhelmina State Park itself: lodge, trails
@@ -266,8 +277,12 @@ ALREADY KNOWN
 QUESTIONS THAT DECIDE THE RANKING
 - Hot Springs: is the natural scenery itself a standout, or is the draw mostly bathhouses and town?
 - Cossatot: are the falls at their best in winter flows, and is access easy without a kayak?
-- Is any edge-of-range place enough better than Hot Springs to justify the extra drive?
+- Are Mount Magazine, Petit Jean or Devil's Den enough better than Hot Springs to justify the longer
+  drive?
 ```
 
 ## Approval
-- [ ] Awaiting user approval. No workers have been launched.
+- [x] User approved on 2026-12-27, with these changes: this New Year's confirmed; overnight trip;
+  6-hour limit; about $200 per family, most likely 2 families (possibly 3–4).
+- Orchestrator change after approval: drive-time bands recalibrated, which brought back Palo Duro
+  Canyon, Garner, Lost Maples, Mount Magazine and Petit Jean.
