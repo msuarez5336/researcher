@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C1",
+  "verdict": "supported",
+  "reason": "The official refuge page states both the roaming herds of bison, longhorn and elk and that the refuge is free to visit. Camping costs extra; no opposing evidence found.",
+  "found": "Free to visit, but there is a fee for camping, which you can book on Recreation.gov. [...] Best known for its roaming herds of bison, longhorn, and Rocky Mountain elk",
+  "source": "https://fws.gov/refuge/wichita-mountains",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C2",
+  "verdict": "supported",
+  "reason": "The cited schedule and, more authoritatively, the refuge's Nov 13, 2026 press release list controlled hunts on Nov 17-19, Dec 1-3, Dec 14-18, Jan 4-8, Jan 11-15 and Jan 25-29, none of which falls in Dec 30-Jan 3. No other hunt closure for the window was found in searches on Dec 27, 2026. Limits: this covers controlled deer/elk hunts only (the brochure also allows waterfowl hunting on some refuge waters in season), non-hunt closures were not ruled out, and the FWS says to check the refuge website or call 580-429-3222 for closure updates. The FWS release is a better citation than huntingseasons.org.",
+  "found": "Additional elk hunts are scheduled for Dec. 1-3 and Dec. 14-18, 2026, and Jan. 4-8, Jan. 11-15 and Jan. 25-29, 2027. Closed areas will change for each hunt. For closure updates, visit the refuge website or call the visitor center at 580-429-3222.",
+  "source": "https://www.fws.gov/press-release/2026-11/controlled-hunts-wichita-mountains",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C3",
+  "verdict": "supported",
+  "reason": "The FWS winter page says bison viewing 'can't be beat' at places such as Wichita Mountains, and the MetroFamily article says the vistas and rock formations are easier to see in winter, explaining that the trees have dropped their leaves. The second half rests on one local parent's first-person article, so attribution would be fair. No source found says otherwise about winter visibility.",
+  "found": "the Wichitas provide beautiful vistas and spectacular rock formations that are easier to see in the winter. [...] The rock formations around the refuge are visually amazing, especially after the trees have dropped their leaves",
+  "source": "https://www.metrofamilymagazine.com/winter-hiking/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C4",
+  "verdict": "partial",
+  "reason": "The only cited source says 'three hours'; it does not give the 4-hour upper end. That end is supported by an uncited source, Rome2Rio, which gives about 4h 3m and about 215 miles, so the range is reasonable but needs that citation.",
+  "found": "In Oklahoma, one is not going to see or hear elk in the wild, except for in the refuge, three hours northwest of Dallas.",
+  "source": "https://www.dallasnews.com/life/travel/2018/11/01/mountains-near-dallas-visit-medicine-park-okla",
+  "suggested_fix": "The Wichita Mountains refuge is about 3 hours' drive from Dallas according to the Dallas Morning News, or about 4 hours (roughly 215 miles) according to Rome2Rio (https://www.rome2rio.com/s/Dallas/Wichita-Mountains)."
+ },
+ {
+  "cid": "C5",
+  "verdict": "partial",
+  "reason": "The $163 base rate, sleeps-8 capacity and 'before fees and taxes' are on the listing. But the cited listing does not say 'next to' the refuge: it puts the refuge 15 miles from the cabin (a Dallas Morning News article does say the town sits at the refuge's eastern entrance). $163 is also only the bottom of a $163-$528 range, with no rate or availability shown for Dec 30-Jan 3, so it should not be read as the New Year price. Capacity of 8 includes a sleeper sofa.",
+  "found": "**Nightly base rate:** $163 to $528 per night, before cleaning and other fees and taxes [...] Wichita Mountains Wildlife Refuge \\(15 miles\\)",
+  "source": "https://www.savvy.com/api/listings/medicine-park-cabin-w-mountain-views---IVX6/md",
+  "suggested_fix": "A 3-bedroom cabin in Medicine Park that sleeps 8 (including a sofa bed) lists base rates of $163 to $528 a night before cleaning, other fees and taxes; the listing puts it 15 miles from the Wichita Mountains refuge, and its New Year rate and availability were not confirmed."
+ }
+]

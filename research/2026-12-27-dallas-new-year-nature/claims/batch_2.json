@@ -1,0 +1,110 @@
+[
+ {
+  "cid": "C6",
+  "claim": "Palo Duro Canyon, the second-largest canyon in the United States, is just under 6 hours' drive from Dallas (about 5 hours 49 minutes, 379 miles).",
+  "evidence": [
+   {
+    "id": "SQ1-9",
+    "quote": "The second largest canyon in the country lies in the heart of the Texas Panhandle.",
+    "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-26da69acc6.txt"
+   },
+   {
+    "id": "SQ4-10",
+    "quote": "5 hours 49 minutes, (379.2 miles)",
+    "url": "https://www.holidify.com/state/texas/palo-duro-canyon-state-park-sightseeing-1260511.html",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.holidify.com-42abace2ea.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "Palo Duro Canyon State Park has rim cabins at $125 to $150 a night for up to 4 people and Cow Camp cabins at $60 a night without private bathrooms.",
+  "evidence": [
+   {
+    "id": "SQ1-14",
+    "quote": "Located on the canyon rim with a beautiful view, this CCC-built cabin has stairs leading down to it",
+    "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/cabins",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-e00474f5dd.txt"
+   },
+   {
+    "id": "SQ1-15",
+    "quote": "These cabins are in the Cow Camp loop. They do not have bathrooms; restrooms with showers are nearby.",
+    "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/cabins",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-e00474f5dd.txt"
+   },
+   {
+    "id": "SQ1-30",
+    "quote": "More »\n$150",
+    "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/cabins",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-e00474f5dd.txt"
+   },
+   {
+    "id": "SQ1-31",
+    "quote": "More »\n$125",
+    "url": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/cabins",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-e00474f5dd.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "Enchanted Rock is open Dec 30, 2026 to Jan 3, 2027, but requires reserved day passes on holidays, weekends and school breaks.",
+  "evidence": [
+   {
+    "id": "SQ4-6",
+    "quote": "Advanced reservations for day passes and overnight stays are required on weekends, school breaks and holidays.",
+    "url": "https://tpwd.texas.gov/state-parks/enchanted-rock/alert",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-6ccde4e5aa.txt"
+   },
+   {
+    "id": "SQ4-7",
+    "quote": "we usually reach capacity every day",
+    "url": "https://tpwd.texas.gov/state-parks/enchanted-rock/alert",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-6ccde4e5aa.txt"
+   },
+   {
+    "id": "SQ4-8",
+    "quote": "12:30 p.m. on Jan. 25 to 2 p.m. on Jan. 29",
+    "url": "https://tpwd.texas.gov/state-parks/enchanted-rock/alert",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-6ccde4e5aa.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "Caprock Canyons State Park has no closure listed for Dec 30, 2026 to Jan 3, 2027, and has red cliffs and a bison herd roaming over 10,000 acres.",
+  "evidence": [
+   {
+    "id": "SQ4-9",
+    "quote": "4 p.m. on Dec. 18 to 2 p.m. Dec. 23",
+    "url": "https://tpwd.texas.gov/state-parks/caprock-canyons/alert",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-2758079367.txt"
+   },
+   {
+    "id": "SQ1-16",
+    "quote": "Caprock Canyons State Park is home to the Texas State Bison Herd. Bison roam over 10,000 acres in the park.",
+    "url": "https://tpwd.texas.gov/state-parks/caprock-canyons/nature",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-a34ccedd6a.txt"
+   },
+   {
+    "id": "SQ1-17",
+    "quote": "These layers are commonly referred to as “red beds,” thanks to the red tones of the shales, sandstones, siltstones and mudstones.",
+    "url": "https://tpwd.texas.gov/state-parks/caprock-canyons/nature",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-a34ccedd6a.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C10",
+  "claim": "Caddo Lake State Park's canoe rentals and boat ramp are closed because of extremely low water.",
+  "evidence": [
+   {
+    "id": "SQ1-24",
+    "quote": "The canoe rentals and boat ramp are closed due to extremely low water levels.",
+    "url": "https://tpwd.texas.gov/state-parks/caddo-lake/alert",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/tpwd.texas.gov-bf712d92d9.txt"
+   }
+  ]
+ }
+]

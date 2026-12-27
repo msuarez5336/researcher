@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C6",
+    "verdict": "supported",
+    "reason": "TPWD states the second-largest ranking, and Holidify gives the exact time and mileage from Dallas. The drive figure rests on a travel aggregator, not a mapping service; search summaries of other sites gave about 5.5 to 6 hours. A search found no source disputing the ranking.",
+    "found": "Distance from Dallas : 5 hours 49 minutes, (379.2 miles).",
+    "source": "https://www.holidify.com/state/texas/palo-duro-canyon-state-park-sightseeing-1260511.html",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C7",
+    "verdict": "supported",
+    "reason": "The lodging page lists three rim cabins (Sorenson $150, Goodnight $125, Lighthouse $125), each for 4 people, and the Cow Camp cabins at $60 without bathrooms. Prices exclude tax and the daily entrance fee, and Cow Camp #2 sleeps only 2. The page does not show availability for the dates.",
+    "found": "These cabins are in the Cow Camp loop. They do not have bathrooms; restrooms with showers are nearby. [...] $60 Nightly Plus daily entrance fee",
+    "source": "https://tpwd.texas.gov/state-parks/palo-duro-canyon/fees-facilities/cabins",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C8",
+    "verdict": "partial",
+    "reason": "The reservation rule is supported. The alert page never says the park is open Dec 30 to Jan 3; it only lists no park closure for those dates (the nearest are Nov 30-Dec 4 and Jan 25-29). It also warns of possible intermittent backcountry trail closures, which the flat 'is open' omits.",
+    "found": "12:30 p.m. on Nov. 30 to 2 p.m. on Dec. 4 / 12:30 p.m. on Jan. 25 to 2 p.m. on Jan. 29 [...] Oct. 20, 2026 - The backcountry trails may have intermittent closures due to development of the new area. [...] Advanced reservations for day passes and overnight stays are required on weekends, school breaks and holidays.",
+    "source": "https://tpwd.texas.gov/state-parks/enchanted-rock/alert",
+    "suggested_fix": "As of Dec 27, 2026, Enchanted Rock's alert page lists no park closure for Dec 30, 2026 to Jan 3, 2027, though backcountry trails may close intermittently; advance reservations for day passes and overnight stays are required on weekends, school breaks and holidays."
+  },
+  {
+    "cid": "C9",
+    "verdict": "supported",
+    "reason": "The alert page, rechecked live on Dec 27, 2026, lists park closures only through Dec 23 and a headquarters office closure on Jan 7-8, 2027. The nature page supports the 10,000-acre bison range. 'Red cliffs' is a paraphrase of its 'steep and colorful canyons and bluffs' and exposed 'red beds'.",
+    "found": "4 p.m. on Dec. 18 to 2 p.m. Dec. 23 / The park headquarters office will be closed all day on Jan. 7 and 8, 2027",
+    "source": "https://tpwd.texas.gov/state-parks/caprock-canyons/alert",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C10",
+    "verdict": "supported",
+    "reason": "The notice is dated Oct. 21, 2026 but was still posted on the live TPWD alert page on Dec 27, and a NewsBreak article says the alert remained active as of Dec. 25, 2026. The lake has risen over the past month but was still about 0.7 ft below conservation pool on Dec 26 (waterdatafortexas.org), and no reopening notice was found.",
+    "found": "Oct. 21, 2026 - The canoe rentals and boat ramp are closed due to extremely low water levels.",
+    "source": "https://tpwd.texas.gov/state-parks/caddo-lake/alert",
+    "suggested_fix": ""
+  }
+]

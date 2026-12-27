@@ -48,7 +48,9 @@ Computed 2026-12-27 with the OSRM public router (`notes/drive_times.py`, approxi
 traffic), then compared with published times. **OSRM runs about 10–20% slow here:** Palo Duro Canyon
 7:00 against a published 5:45–5:49; Mount Magazine 6:43 against 6:00 in a search snippet of the park's page (not in the cached copy, so
 unverified); Hot
-Springs 5:11 against 4:30–4:51. The bands below allow for that, so places first marked "too far" are
+Springs 5:11 against 4:30–4:51. *Later correction:* Rome2Rio
+nearly matches OSRM for Enchanted Rock (4:40) and the Wichita Mountains (4:03), so the gap is not uniform
+and near-limit places need a maps-app check. The bands below allow for some error, so places first marked "too far" are
 back in.
 
 | Band | Places (OSRM h:mm one way, miles) |

@@ -1,0 +1,86 @@
+[
+ {
+  "cid": "C1",
+  "claim": "The Wichita Mountains Wildlife Refuge has free-roaming bison, longhorn and elk, and visiting is free.",
+  "evidence": [
+   {
+    "id": "SQ2-1",
+    "quote": "Best known for its roaming herds of bison, longhorn, and Rocky Mountain elk",
+    "url": "https://fws.gov/refuge/wichita-mountains",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/fws.gov-98e05e2080.txt"
+   },
+   {
+    "id": "SQ2-2",
+    "quote": "Free to visit, but there is a fee for camping, which you can book on Recreation.gov.",
+    "url": "https://fws.gov/refuge/wichita-mountains",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/fws.gov-98e05e2080.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "No public-area hunt closure is listed for the Wichita Mountains refuge from Dec 30, 2026 to Jan 3, 2027: the published 2026-27 hunt dates skip that window.",
+  "evidence": [
+   {
+    "id": "SQ4-1",
+    "quote": "Jan. 4-8, 2027",
+    "url": "https://huntingseasons.org/oklahoma-deer-season/",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/huntingseasons.org-228a73e39e.txt"
+   },
+   {
+    "id": "SQ4-2",
+    "quote": "The Refuge’s public use areas west of the Visitor Center to Indiahoma Road will be closed from Tuesday, Nov. 17 through to Thursday, Nov. 19.",
+    "url": "https://www.kswo.com/2026/11/12/wichita-mountains-wildlife-refuge-close-areas-controlled-hunts/",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.kswo.com-fd37bd4f6f.txt"
+   },
+   {
+    "id": "SQ4-3",
+    "quote": "The hunts will take place in the Special Use Area, so there will be no closures in the Public Use Area",
+    "url": "https://www.kswo.com/2025/12/29/wichita-mountains-wildlife-refuge-host-elk-deer-hunts/",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.kswo.com-ad4e5b3275.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "The Wichita Mountains' rock formations and views are easier to see in winter, and the refuge is one of the best places for winter bison viewing.",
+  "evidence": [
+   {
+    "id": "SQ2-3",
+    "quote": "Bison viewing can’t be beat at places such as  Rocky Mountain Arsenal National Wildlife Refuge  in Colorado and  Wichita Mountains Wildlife Refuge  in Oklahoma.",
+    "url": "https://www.fws.gov/refuges/visit/things-to-see/winter.html",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.fws.gov-ff7c6fc124.txt"
+   },
+   {
+    "id": "SQ2-4",
+    "quote": "the Wichitas provide beautiful vistas and spectacular rock formations that are easier to see in the winter.",
+    "url": "https://www.metrofamilymagazine.com/winter-hiking/",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.metrofamilymagazine.com-8efd44bb20.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "The Wichita Mountains refuge is about 3 to 4 hours' drive from Dallas.",
+  "evidence": [
+   {
+    "id": "SQ4-4",
+    "quote": "the refuge, three hours northwest of Dallas",
+    "url": "https://www.dallasnews.com/life/travel/2018/11/01/mountains-near-dallas-visit-medicine-park-okla",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.dallasnews.com-03f6f3c7c1.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "A cabin sleeping 8 in Medicine Park, next to the Wichita Mountains refuge, lists a base rate from $163 a night before fees and taxes.",
+  "evidence": [
+   {
+    "id": "SQ4-5",
+    "quote": "$163 to $528 per night, before cleaning and other fees and taxes",
+    "url": "https://www.savvy.com/api/listings/medicine-park-cabin-w-mountain-views---IVX6/md",
+    "page": "research/2026-12-27-dallas-new-year-nature/pages/www.savvy.com-358116eadb.txt"
+   }
+  ]
+ }
+]
