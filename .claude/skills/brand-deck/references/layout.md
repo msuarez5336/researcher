@@ -3,9 +3,12 @@
 Tells collected from [anti-slop-design-skills](https://github.com/jhuse25/anti-slop-design-skills),
 [slides_maker](https://github.com/addsumtech/slides_maker) and
 [power-design](https://github.com/ItsssssJack/power-design); chart and gate ideas from
-[Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill). The brand overrides all of it.
+[Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill). The user's reference and
+the brand override all of it.
 
 ## Pick the form from the evidence
+
+If the reference already shows this kind of evidence, do it the way the reference does.
 
 | The title claims | Show |
 |---|---|
@@ -42,6 +45,6 @@ If the evidence is only words, two good sentences at a readable size beat three 
 - **Label data directly.** Put values on the bars, and drop the legend, gridlines and value axis if
   the labels do the job. Bars start at zero.
 - **Uneven on purpose.** One thing on the slide is clearly biggest. A half-empty slide is fine.
-- **Accent means one thing.** If amber marks the problem on slide 3, it marks the problem on slide 7.
+- **Accent means one thing,** and the same thing on every slide.
 - **Readable.** Nothing under the brand's floor, contrast of at least 4.5:1 for text, and never
   meaning by color alone. Alt text on pictures and charts.

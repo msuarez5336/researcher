@@ -3,10 +3,10 @@
 
     python3 extract_brand.py template.potx --name "Acme" --out brands/acme/brand.json
     python3 extract_brand.py template.potx --name "Acme" --out brands/acme/brand.json \
-        --examples q3-board.pptx sales-kickoff.pptx
+        --examples reference.pptx
 
-The template gives the palette, fonts and layouts. --examples are decks people at the company
-made and like: they give the house style (title length, words per slide, slide types).
+The template gives the palette, fonts and layouts. --examples are the reference decks the
+user supplied: they give the house style (title length, words per slide, slide types).
 Re-running keeps the "rules" and "voice" blocks a person has edited. Standard library only.
 """
 import argparse
@@ -101,7 +101,7 @@ def main():
     ap.add_argument("template", help=".pptx or .potx")
     ap.add_argument("--name", required=True)
     ap.add_argument("--out", required=True, type=pathlib.Path)
-    ap.add_argument("--examples", nargs="*", default=[], help="decks made by people at the company")
+    ap.add_argument("--examples", nargs="*", default=[], help="reference decks supplied by the user")
     args = ap.parse_args()
 
     pkg = Package(args.template)

@@ -65,10 +65,10 @@ class BrandDeck(unittest.TestCase):
                                "--name", "T", "--out", str(cls.tmp / "brand.json"), "--examples",
                                *map(str, paths)], check=True, capture_output=True, text=True).stdout
 
-    def codes(self, *plant, title="Rugby causes four in ten late parcels", mode="present", rules=None):
+    def codes(self, *plant, title="A plain title with enough words", mode="present", rules=None):
         """Lint a cover plus one slide per function in plant; return the codes found."""
         prs = BUILD["open_template"](self.template)
-        BUILD["title_of"](BUILD["add_slide"](prs, "Title Only")).text = "Rugby needs a second shift"
+        BUILD["title_of"](BUILD["add_slide"](prs, "Title Only")).text = "Cover title"
         for fn in plant:
             s = BUILD["add_slide"](prs, "Title Only")
             BUILD["title_of"](s).text = title
@@ -80,7 +80,7 @@ class BrandDeck(unittest.TestCase):
         return {f["code"] for f in lint.found}
 
     def test_clean_deck_is_quiet(self):
-        self.assertEqual(self.codes(lambda s: words(s, "Rugby handles a fifth of our volume.")), set())
+        self.assertEqual(self.codes(lambda s: words(s, "A plain sentence with no figures.")), set())
 
     def test_each_habit_is_named(self):
         def cards(s, stripe=False, dots=False):
@@ -118,12 +118,12 @@ class BrandDeck(unittest.TestCase):
             "font": [styled("name", "Inter")],
             "small-text": [styled("size", Pt(9))],
             "emoji": [say("Launch \U0001F680")],
-            "unfinished": [say("Churn was [NEED: Q3 churn]")],
+            "unfinished": [say("It was [NEED: figure]")],
             "stock-words": [say("We leverage our network")],
-            "not-x-but-y": [say("It's not just a depot problem, it's a customer problem.")],
-            "tail-ing": [say("Late parcels rose, underscoring the problem.")],
-            "dashes": [say("Rugby \u2014 our largest \u2014 is late")],
-            "no-source": [say("Late parcels rose 41%")],
+            "not-x-but-y": [say("It's not just one thing, it's another thing.")],
+            "tail-ing": [say("The count rose, underscoring the point.")],
+            "dashes": [say("One \u2014 two \u2014 three")],
+            "no-source": [say("The count rose 41%")],
             "wordy": [say("word " * 60)],
             "bold-lead-bullets": [leads],
             "gradient": [gradient],
@@ -142,7 +142,7 @@ class BrandDeck(unittest.TestCase):
     def test_titles(self):
         body = lambda s: words(s, "Something")  # noqa: E731
         self.assertIn("stock-title", self.codes(body, title="Key Takeaways"))
-        self.assertIn("label-title", self.codes(body, title="Depot performance"))
+        self.assertIn("label-title", self.codes(body, title="Topic label"))
         self.assertIn("no-title", self.codes(body, title=""))
         self.assertIn("empty-ending", self.codes(body, title="Thank You"))
 
@@ -152,7 +152,7 @@ class BrandDeck(unittest.TestCase):
         self.assertNotIn("wordy", self.codes(lambda s: words(s, "word " * 60), mode="read"))
 
     def test_figure_needs_its_source_once(self):
-        first = lambda s: (words(s, "Late parcels rose 41%"), words(s, "Source: depot report", y=6.5))  # noqa: E731
+        first = lambda s: (words(s, "The count rose 41%"), words(s, "Source: a report", y=6.5))  # noqa: E731
         self.assertNotIn("no-source", self.codes(first, lambda s: words(s, "That 41% is the reason")))
 
     def test_template_opens_as_potx_without_sample_slides(self):
