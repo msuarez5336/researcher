@@ -13,6 +13,9 @@ dated folder under `research/`. The procedures live in skills, and the reusable 
 - `.claude/skills/codify/`: `/codify <name> "<goal>"` turns a repeated task into a tested
   script, plus a Haiku skill only if a judgment step is left. `bin/claude-run` runs a skill
   unattended with limits and fails on permission denials.
+- `.claude/skills/brand-deck/`: `/brand-deck <request>` builds or repairs PowerPoint decks on a
+  company's own template in a human voice. `scripts/` learn the brand and lint the deck; company
+  profiles live in `brands/<company>/`.
 - `.claude/agents/`: `researcher` (one sub-question, fixed budget), `claim-verifier` (fresh
   context, never sees the draft), `brief-reviewer` (read-only check of briefs before launch)
   and `haiku-runner` (cheap executor for mechanical steps).

@@ -44,6 +44,7 @@ how they get verified.
 | `.claude/agents/researcher.md` | Worker for one sub-question: budget, disconfirming search, verbatim quotes, file outputs |
 | `.claude/agents/claim-verifier.md` | Fresh-context fact-checker with explicit verdicts; never shown the draft |
 | `.claude/agents/brief-reviewer.md` | Read-only check that briefs are self-contained, non-overlapping and complete |
+| `.claude/skills/brand-deck/` | `/brand-deck`: PowerPoint decks on a company's own template that don't look AI-made; scripts to learn the brand and lint the deck |
 | `.claude/skills/codify/` | `/codify`: turn a repeated task into a script plus, if needed, a Haiku skill; `bin/claude-run` for unattended runs |
 | `.claude/agents/haiku-runner.md` | Cheap executor (Haiku, low effort) for long or verbose mechanical work |
 | `scripts/` | Deterministic helpers, listed in `scripts/INDEX.md` (e.g. `run_status.py` for a research run) |
