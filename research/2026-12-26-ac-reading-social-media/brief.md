@@ -380,4 +380,6 @@ Out: lawsuits (SQ6), platforms' own APIs (SQ1 to SQ5), scraping providers (SQ6).
 
 ## Approval
 - [x] `brief-reviewer` run 2026-12-26: "fix first"; every fix applied
-- [ ] User approved
+- [ ] User approved. **Launch declined 2026-12-29.** Owner's corrections, which override sections 1 to 10
+  until the briefs are rewritten: free routes only (no paid API, provider or Agent Reach Cloud), and
+  the purpose is investigative, not commercial. Open: whether to use Claude in Chrome with a login.
