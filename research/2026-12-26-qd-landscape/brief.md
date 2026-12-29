@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Date (as-of) | 2026-12-26 |
+| Date (as-of) | 2026-12-29 (brief written 2026-12-26; folder name kept) |
 | Requested by / for | Repo owner, to steer the 19-run set in `plans/2026-12-26-quant-derivatives-research-set.md` |
 | Run folder | `research/2026-12-26-qd-landscape/` |
 | Tier | STANDARD (set by the plan) |
@@ -18,10 +18,10 @@ Which of runs R02–R19 to keep, drop, merge or add, and in what order, for one 
   independent questions with different source types.
 
 ## 3. What we already know / assume
-- **Trader profile (ASSUMPTION, to be confirmed at approval):** US-based, self-directed individual
-  with a retail broker account, own capital, able to code. Will consider selling options as well
-  as buying them, and futures. Basis: four earlier runs in this repo were scoped to a
-  self-directed US trader who buys options. Account size is unknown.
+- **Trader profile:** US-based individual trading their own money through a retail broker, able to
+  code. Open to buying and selling options and to trading futures. Account size not fixed: where
+  size matters, report what changes at USD 25,000, 100,000 and 500,000. (Default from the R01
+  prompt; the user has not corrected it.)
 - **Known from earlier runs** (other branches, not merged; do not re-research):
   - Buying single options on intraday signals: no independently replicated rule is profitable after
     costs. `claude/intraday-algo-options-research-hrbks2`, `research/2026-11-07-intraday-algo-options/report.md`
@@ -95,7 +95,7 @@ Three workers run in parallel:
 Stay inside your own question. If you find something for another, give it one line in your notes.
 
 SETUP
-- As-of date: 2026-12-26.
+- As-of date: 2026-12-29.
 - RUN = /home/user/researcher/research/2026-12-26-qd-landscape
 - Work from /home/user/researcher. Write only your evidence file, your notes file and the page
   cache that fetch_page.py fills.
@@ -109,7 +109,7 @@ SOURCES
 - Prefer papers, regulators, exchanges, clearing houses, industry bodies and index methodology.
 - Treat broker or vendor marketing and returns published by a strategy's seller as self-reported.
 - Avoid content farms, listicles and AI-generated roundups.
-- These hosts refused a test request today: papers.ssrn.com, sec.gov, cmegroup.com, theocc.com,
+- These hosts refused a test request on 2026-12-26: papers.ssrn.com, sec.gov, cmegroup.com, theocc.com,
   onlinelibrary.wiley.com. For papers there, look for a copy on arxiv.org, nber.org,
   econpapers.repec.org or an author or university page. Don't spend more than one call on a refusal.
 
@@ -219,4 +219,5 @@ matching planned project or "gap" | evidence ids
 ```
 
 ## Approval
-- [ ] Pending. Pasting `plans/2026-12-26-qd-briefs/R01.md` into a session approves it and sets the trader profile.
+- [x] Approved 2026-12-29: the user said "Run R01" after seeing the brief and the R01 prompt. No changes
+  requested. No other run of the set had started on that date.
