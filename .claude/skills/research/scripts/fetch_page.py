@@ -3,14 +3,15 @@
 
 Why: WebFetch returns a model-written summary, so quotes taken from it are often
 paraphrased. Quoting from a cached raw copy makes every quote checkable later by
-check_quotes.py. Standard library only.
+check_quotes.py. Standard library only; PDFs are converted with the pdftotext command
+when it is installed, and reported as unsupported when it is not.
 
 Usage:
   python3 fetch_page.py --run-dir research/2026-10-31-topic URL [URL ...] [--json]
 
 Writes RUN/pages/<host>-<hash>.txt and appends one line per page to
 RUN/pages/index.jsonl: {"url", "file", "status", "chars", "fetched_at"}.
-status is one of: ok, thin (<800 chars of text), unsupported (not HTML/text),
+status is one of: ok, thin (<800 chars of text), unsupported (not HTML/text/PDF),
 unreachable (network or HTTP error). A URL already cached as ok is not refetched.
 """
 import argparse
@@ -19,6 +20,8 @@ import html
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import urllib.error
 import urllib.parse
@@ -38,6 +41,17 @@ def html_to_text(raw: str) -> str:
     lines = [re.sub(r"[ \t\r\f\v]+", " ", ln).strip() for ln in raw.split("\n")]
     text = "\n".join(ln for ln in lines if ln)
     return text
+
+
+def pdf_to_text(body: bytes) -> str | None:
+    """Text of a PDF, or None if pdftotext is missing or fails."""
+    if not shutil.which("pdftotext"):
+        return None
+    try:
+        out = subprocess.run(["pdftotext", "-layout", "-", "-"], input=body, capture_output=True, timeout=120)
+    except (subprocess.TimeoutExpired, OSError):
+        return None
+    return out.stdout.decode("utf-8", errors="replace") if out.returncode == 0 else None
 
 
 def cache_name(url: str) -> str:
@@ -72,6 +86,11 @@ def fetch(url: str) -> tuple[str, str]:
             body = resp.read()
     except (urllib.error.URLError, TimeoutError, OSError) as e:
         return "unreachable", f"{type(e).__name__}: {e}"
+    if body[:5] == b"%PDF-":
+        text = pdf_to_text(body)
+        if text is None:
+            return "unsupported", "PDF: pdftotext is missing or failed"
+        return ("ok" if len(text) >= 800 else "thin"), text
     if not any(t in ctype for t in ("html", "text", "json", "xml", "markdown")):
         return "unsupported", f"content-type {ctype}"
     charset = re.search(r"charset=([\w-]+)", ctype)
