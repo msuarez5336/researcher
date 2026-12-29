@@ -50,6 +50,9 @@ from the site.
   requests. Neither C04 nor any worker may use these routes.
 - No connected MCP server in this account reads social posts. The connector registry offers
   tools for managing your own accounts and ads, plus vidIQ (YouTube, Instagram and TikTok research).
+- **Agent Reach** (added 2026-12-29 at the owner's request): scanned and read, not installed. No prompt
+  injection found, but its Reddit, X and Instagram routes need a personal login and prefer a browser
+  built to evade bot detection, so they break this set's rules. Details: `RUN/notes/agent-reach.md`.
 - Official pages already cached in `RUN/pages/` are listed in each brief.
 - **Working hypotheses, to be tested:** H1: Hacker News, YouTube (Data API) and X (paid API) are
   usable through official routes for a few dollars. H2: Reddit has no permitted route for this
@@ -342,6 +345,8 @@ ANSWER THESE
 4. What providers' own terms say about who carries the legal responsibility.
 5. The vidIQ MCP connector (YouTube, Instagram and TikTok research): price, what post data it
    returns, whether it claims a platform licence, and its terms. Do not connect it.
+6. Agent Reach Cloud (https://agent-reach.ai, a paid hosted service; covers TikTok among others): price,
+   coverage, whether it claims a platform licence, and its terms. Do not sign up or connect it.
 Do not sign up, start trials or call their APIs.
 Out: official APIs (SQ1 to SQ5), search indexes (SQ7).
 ```
@@ -363,7 +368,9 @@ ANSWER THESE
 1. Which search engines still index Reddit, X and the others, and under what deals? Current source.
 2. Search APIs an individual can buy (Google Programmable Search JSON API, Brave Search API,
    others): price, free tier, whether results from these platforms appear, terms on storing
-   results. Is any of them closing or closed to new customers?
+   results. Is any of them closing or closed to new customers? Include Exa: a keyless test call to its
+   public endpoint (mcp.exa.ai/mcp) on 2026-12-29 returned dated results with page text, three of ten
+   from LinkedIn. Find that endpoint's limits, the paid price and the terms on storing results.
 3. Archives: Pushshift, Arctic Shift, Common Crawl, the Wayback Machine. Which still hold
    post-2025 Reddit or X content, who may use them, and does the platform permit it?
 4. Measured evidence, preferably peer-reviewed, on how search-engine or API samples of social
