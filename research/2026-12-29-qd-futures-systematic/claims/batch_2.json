@@ -1,0 +1,79 @@
+[
+ {
+  "cid": "C6",
+  "claim": "From 2015-01-02 to 2026-12-28, an equal mix of seven trend-following funds that still exist (AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX) returned about 3.3% a year after fund fees, against about 8.4% for an S&P 500 and T-bill mix with the same volatility.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_TICKER.json for AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX, DBMF (adjclose)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5ESP500TR.json (S&P 500 total return)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5EIRX.json (13-week T-bill yield, percent)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Daily adjusted closes to 2026-12-28. T-bill return = previous day yield/100 x calendar days/360. Fund mix = equal weight, rebalanced daily. Equal-volatility mix = w in the S&P 500 and 1-w in T-bills, w = fund volatility / S&P volatility over the period, rebalanced daily. 80/20 mixes are rebalanced monthly, drawdowns for them use month-ends."
+ },
+ {
+  "cid": "C7",
+  "claim": "Over the same period, a portfolio of 80% S&P 500 and 20% of that seven-fund mix returned about 11.4% a year with a worst month-end drawdown of about -15%, against 11.1% and about -19% for 80% S&P 500 and 20% T-bills; volatility was about the same (11.9%).",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_TICKER.json for AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX, DBMF (adjclose)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5ESP500TR.json (S&P 500 total return)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5EIRX.json (13-week T-bill yield, percent)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Daily adjusted closes to 2026-12-28. T-bill return = previous day yield/100 x calendar days/360. Fund mix = equal weight, rebalanced daily. Equal-volatility mix = w in the S&P 500 and 1-w in T-bills, w = fund volatility / S&P volatility over the period, rebalanced daily. 80/20 mixes are rebalanced monthly, drawdowns for them use month-ends."
+ },
+ {
+  "cid": "C8",
+  "claim": "DBMF returned about 9.2% a year from its launch in May 2019 to 2026-12-28, against about 10.7% for an equal-volatility S&P 500 and T-bill mix; from the start of 2023 it returned about 6.5% a year against about 15.7%.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_TICKER.json for AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX, DBMF (adjclose)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5ESP500TR.json (S&P 500 total return)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5EIRX.json (13-week T-bill yield, percent)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Daily adjusted closes to 2026-12-28. T-bill return = previous day yield/100 x calendar days/360. Fund mix = equal weight, rebalanced daily. Equal-volatility mix = w in the S&P 500 and 1-w in T-bills, w = fund volatility / S&P volatility over the period, rebalanced daily. 80/20 mixes are rebalanced monthly, drawdowns for them use month-ends."
+ },
+ {
+  "cid": "C9",
+  "claim": "At a 10% volatility target, an account of USD 25,000 can hold about 3 different micro futures markets with at least one contract each at an average signal, USD 100,000 about 5, and USD 500,000 about 11.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/f_*.json (Yahoo front-month futures, close, two years; ES NQ RTY TN 6E 6A 6B 6J GC SI HG CL NG ZC ZW ZS)",
+   "cached AMP contract table: research/2026-12-29-qd-futures-systematic/pages/www.ampfutures.com-321f6b0167.txt"
+  ],
+  "source": "Yahoo; AMP Futures",
+  "method": "Sizes: MES 5 x index, MNQ 2, M2K 5, MTN 100 x price (USD 10K note), M6E 12,500, M6A 10,000, M6B 6,250, MJY 1,250,000, MGC 10 oz, SIL 1,000 oz, MHG 2,500 lb, MCL 100 bbl, MNG 1,000, MZC/MZW/MZS 500 bushels (prices in cents). Contracts at an average signal = account x target x IDM / N / (contract value x annual volatility), IDM = 1/sqrt(w R w) with equal w and correlations floored at zero. Markets are added cheapest risk first, one per group (stock, bond, currency, metal, energy, grain) before a second from any group, while every market still gets at least one contract."
+ },
+ {
+  "cid": "C10",
+  "claim": "Rob Carver's live futures account cost 0.88% of starting capital in the 2025/26 UK tax year (0.33% commissions, 0.55% slippage), and the managed-futures ETFs DBMF, KMLM and CTA charge about 0.85% to 0.90% a year.",
+  "evidence": [
+   {
+    "id": "SQ4-6",
+    "quote": "was  0.55%  of my starting capital; and commissions were  0.33% . That's an all in cost of  0.88%",
+    "url": "https://qoppac.blogspot.com/2026/04/annual-performance-update-year-12.html",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/qoppac.blogspot.com-40c78aa90d.txt"
+   },
+   {
+    "id": "SQ4-17",
+    "quote": "Gross Expense Ratio\n0.91%\nNet Expense Ratio\n0.86%",
+    "url": "https://www.simplify.us/etfs/cta-simplify-managed-futures-strategy-etf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.simplify.us-ee7163e4d0.txt"
+   },
+   {
+    "id": "SQ4-19",
+    "quote": "Total Annual Fund Operating Expense\n0.90%\nInception Date\n12/1/2020",
+    "url": "https://kraneshares.com/etf/kmlm/",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/kraneshares.com-9c072f562f.txt"
+   },
+   {
+    "id": "SQ4-20",
+    "quote": "Expense Ratio\n0.85%",
+    "url": "https://www.imgp.com/us/fund/US53700T8273",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.imgp.com-b07a6604df.txt"
+   }
+  ]
+ }
+]

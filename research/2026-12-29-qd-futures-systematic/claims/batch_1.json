@@ -1,0 +1,59 @@
+[
+ {
+  "cid": "C1",
+  "claim": "Before trading costs, AQR's diversified time-series momentum (trend) factor earned 16.8% a year above T-bills with a Sharpe ratio of 1.41 from January 1985 to December 2009, but 5.3% with a Sharpe ratio of 0.40 from January 2010 to May 2026.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Time-Series-Momentum-Factors-Monthly.xlsx (first sheet; headers in the row starting with TSMOM, dates in column 1)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv (monthly block: Mkt-RF, SMB, HML, RF in percent)"
+  ],
+  "source": "AQR data library; Kenneth French data library",
+  "method": "Monthly excess returns, no costs. Return = arithmetic mean x 12. Sharpe = mean / standard deviation x sqrt(12). Alpha = intercept x 12 of a regression on Mkt-RF. t-values are Newey-West with 3 lags; small differences from another method are fine."
+ },
+ {
+  "cid": "C2",
+  "claim": "From January 2010 to May 2026 the same trend factor had a correlation of about -0.17 with the US stock market and an alpha of about 7.2% a year (t about 2.1), before trading costs.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Time-Series-Momentum-Factors-Monthly.xlsx (first sheet; headers in the row starting with TSMOM, dates in column 1)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv (monthly block: Mkt-RF, SMB, HML, RF in percent)"
+  ],
+  "source": "AQR data library; Kenneth French data library",
+  "method": "Monthly excess returns, no costs. Return = arithmetic mean x 12. Sharpe = mean / standard deviation x sqrt(12). Alpha = intercept x 12 of a regression on Mkt-RF. t-values are Newey-West with 3 lags; small differences from another method are fine."
+ },
+ {
+  "cid": "C3",
+  "claim": "From January 2010 to May 2026, before costs, AQR's trend factor had Sharpe ratios of about 0.45 in bonds, 0.19 in currencies, 0.18 in commodities and 0.09 in equity indices.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Time-Series-Momentum-Factors-Monthly.xlsx (first sheet; headers in the row starting with TSMOM, dates in column 1)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv (monthly block: Mkt-RF, SMB, HML, RF in percent)"
+  ],
+  "source": "AQR data library; Kenneth French data library",
+  "method": "Monthly excess returns, no costs. Return = arithmetic mean x 12. Sharpe = mean / standard deviation x sqrt(12). Alpha = intercept x 12 of a regression on Mkt-RF. t-values are Newey-West with 3 lags; small differences from another method are fine."
+ },
+ {
+  "cid": "C4",
+  "claim": "AQR's 'All Macro Carry' factor fell from a Sharpe ratio of 0.90 (3.3% a year) in January 1985 to December 2009 to 0.14 (0.5% a year) in January 2010 to February 2026, before costs, leaving out May 2025. Commodity carry fell from 10.6% to 4.6% a year (t 1.1 in the later period) with all months included.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Century-of-Factor-Premia-Monthly.xlsx (first sheet, header row starts with Date)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_IEF.json (Yahoo chart API, adjclose)"
+  ],
+  "source": "AQR data library; Yahoo",
+  "method": "As stated in the claim. Monthly excess returns, no costs, mean x 12, Sharpe = mean / sd x sqrt(12)."
+ },
+ {
+  "cid": "C5",
+  "claim": "AQR's Century of Factor Premia file shows the 'Fixed income Market' at about -13.4% in May 2025, which is not consistent with actual bond returns that month (a 7-10 year Treasury ETF, IEF, returned about -1.2%) and is probably a data error.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Century-of-Factor-Premia-Monthly.xlsx (first sheet, header row starts with Date)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_IEF.json (Yahoo chart API, adjclose)"
+  ],
+  "source": "AQR data library; Yahoo",
+  "method": "As stated in the claim. Monthly excess returns, no costs, mean x 12, Sharpe = mean / sd x sqrt(12)."
+ }
+]
