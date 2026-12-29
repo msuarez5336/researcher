@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C1",
+    "verdict": "supported",
+    "reason": "The vendor's FAQ states both prices for an individual license, the 2007 start, the one-time nature of the backfill, and the retention of delisted tickers. The $599/month found in a search is a different ORATS product (Live Intraday API).",
+    "found": "For an individual license, recurring delivery is $99 per month and the historical backfill from 2007 is $599 as a one-time purchase, roughly 500GB of data. [...] Yes. We actually retain delisted tickers in our dataset dating back to 2007-01-01.",
+    "source": "https://orats.com/near-eod-data",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C2",
+    "verdict": "supported",
+    "reason": "The product page states all three periods explicitly. The page's headline and other ORATS pages mention the 14-minute snapshot without this caveat, but none contradicts it with dated detail.",
+    "found": "The 14-minute timing applies to data from 2019 on. Snapshot times varied from October 2014 through 2018, and earlier files use closing data.",
+    "source": "https://orats.com/near-eod-data",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C3",
+    "verdict": "partial",
+    "reason": "The start date is overstated: 2019-02-09 comes from an unordered 'limit 1' query for dates before 2019-06-01, and the only other bound is no rows before 2019-01-01, so rows from 2019-01-01 to 2019-02-08 were not ruled out. The missing volume and open interest is shown only for the option_chain table, not the whole database. The bid/ask/IV/Greeks columns, the 2026-12-28 rows and the zero SPX/^SPX/SPXW rows that day are supported. Live re-queries timed out.",
+    "found": "QUERY: select date from option_chain where date<'2019-06-01' limit 1 ROWS: [{\"date\": \"2019-02-09\"}] QUERY: select date from option_chain where date<'2019-01-01' limit 1 ROWS: []",
+    "source": "https://www.dolthub.com/repositories/post-no-preference/options",
+    "suggested_fix": "The option_chain table of the free DoltHub database post-no-preference/options has rows from early 2019 (2019-02-09 is the earliest date we saw, and there are none before 2019-01-01) to at least 2026-12-28; it has bid, ask, implied volatility and Greeks, but no volume or open interest columns, and it had no SPX rows on 2026-12-28."
+  },
+  {
+    "cid": "C4",
+    "verdict": "supported",
+    "reason": "The homepage price table gives $1,150 (Level 1, 2002-Present) and $615 (Level 1, most recent five years), says historical data is a one-time purchase, and lists bid, ask and last price under Level 1. The product pages show the same prices; their files run to the most recent complete month (November 2026).",
+    "found": "One-time purchase for historical data. [...] 24-Year Full History 2002–Present $1,150 Buy [...] 5-Year History Most recent 5 years $615 Buy",
+    "source": "https://historicaloptiondata.com/",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C5",
+    "verdict": "supported",
+    "reason": "The retail pricing page lists Options Standard at $80 per month with 10 years of data and US index and stock symbols, and describes Individual access as personal use only. ThetaData's docs give a first access date of 2016-01-01 for this tier, slightly more than the advertised 10 years, which does not conflict materially.",
+    "found": "Options Standard Best for research. $80 per month [...] Symbols included are US Index & Stocks [...] 10 Years of data; Individual Personal use only, no redistribution or business use",
+    "source": "https://www.thetadata.net/pricing",
+    "suggested_fix": ""
+  }
+]

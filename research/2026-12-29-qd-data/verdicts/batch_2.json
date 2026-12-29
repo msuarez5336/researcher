@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C6",
+  "verdict": "supported",
+  "reason": "The docs state the June 2010 coverage and list settlement price and open interest under the statistics schema; the extract gives USD 1 per GB and a 2010-06-06 start. The per-GB price rests on the run's extract only: the rendered dataset, catalog and pricing pages show no per-schema price, so I could not reproduce it, and no conflicting figure was found. Caveat: the docs say CME publishes no settlement price for instruments without open interest or volume.",
+  "found": "Databento provides full coverage of all futures and options on futures beginning in June 2010.",
+  "source": "https://databento.com/docs/venues-and-datasets/glbx-mdp3",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C7",
+  "verdict": "supported",
+  "reason": "The price, individual contracts, two continuous forms, arithmetic back-adjustment and history are all on the cited page. Caveat: the page says history starts around 1980 or at a market's first day of trading, with a few exceptions, and covers around 100 selected markets.",
+  "found": "Historical data extends back to around 1980 or to the first day of trading in a market (with a few exceptions).",
+  "source": "https://norgatedata.com/futurespackage.php",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C8",
+  "verdict": "supported",
+  "reason": "The May 2004 file is openly downloadable, and Cboe's archive page lists VX contract files by year from 2004 to 2013. The May 2007 file goes from a 138.70 settle on 23 March to 13.79 on 26 March 2007. The cited sources only label this a scale change; the cause is stated in Cboe circular IC07-03, which should be cited. The cited historical_data page does not itself show the 2007 row; the file CFE_K07_VX.csv does (https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K07_VX.csv).",
+  "found": "As a result, the traded futures price will be reduced by a factor of ten and the minimum tick will be reduced from $0.10 to 0.01 index point, but the dollar value of both will remain the same.",
+  "source": "https://cdn.cboe.com/resources/regulation/circulars/general/CFE-IC-2007-003.pdf",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C9",
+  "verdict": "supported",
+  "reason": "The post gives the 22 June 2026 date, the USD 199 rate, and USD 179 as the previous rate, which existing customers keep for 12 months. Databento's pricing and catalog pages still show USD 199 a month for Standard.",
+  "found": "If you have an existing CME Standard plan, it will continue at the current rate of $179/month for 12 months. Thereafter, it will renew at the updated rate of $199/month.",
+  "source": "https://databento.com/blog/updates-to-subscription-pricing",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C10",
+  "verdict": "supported",
+  "reason": "The extract gives both values. Databento's OPRA catalog page independently gives 2013-04-01 as the earliest data, and its June 2025 post says CBBO-1m (minute-level NBBO) was among the schemas extended by 10 years. The USD 2 per GB price rests on the run's extract only: the rendered pages show no per-schema price, so I could not reproduce it, and no conflicting figure was found.",
+  "found": "cbbo-1m: historical 2 USD per GB",
+  "source": "https://databento.com/datasets/OPRA.PILLAR",
+  "suggested_fix": ""
+ }
+]

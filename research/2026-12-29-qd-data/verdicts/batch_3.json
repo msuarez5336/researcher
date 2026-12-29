@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C11",
+    "verdict": "partial",
+    "reason": "The quote is on the page, but it is a one-line secondhand description in a corporate-bond paper; the original RFS paper could not be read and no other page found gives a Sharpe-ratio inflation figure. The claim presents it as the authors' own finding and as applying to option strategies in general, while they examined only a few published strategies (Rice Business: three papers; CXO Advisory: two strategies). The same citing paper later puts the effect at 'from 0.5 to above 5', i.e. roughly tenfold. It cites the paper as 'Forthcoming', and the author's site still lists it that way.",
+    "found": "where ex-post sample filters selectively remove the worst-performing observations and inflate reported Sharpe ratios from 0.5 to above 5.",
+    "source": "https://arxiv.org/pdf/2604.07880",
+    "suggested_fix": "According to a later paper on corporate bond factors (arXiv 2604.07880), Duarte, Jones, Khorram, Mo and Wang (Review of Financial Studies, forthcoming as of 2025) showed that sample filters using later information inflated reported Sharpe ratios in the option strategies they re-examined about tenfold, from 0.5 to above 5; we did not read the original."
+  },
+  {
+    "cid": "C12",
+    "verdict": "partial",
+    "reason": "Sample period, 17 of 24, and the before-mitigation qualifier all check out, and the abstract does say 'none remain profitable'. But the results section defines this as none having a positive AND significant net return: one variable (VOL deviation) still had a positive, insignificant net return (0.09% a month, t = 0.49, Table A1), so 'none stayed profitable' is too strong as written.",
+    "found": "The most striking result is that none of the long-short portfolios have a positive and significant return after adjustment for transaction costs, even given our conservative assumptions about transaction costs. In fact, only one variable, V OL deviation provides a positive return after adjusting for transaction costs",
+    "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2024-Lisbon/papers/OptionTC_Names.pdf",
+    "suggested_fix": "In a working paper by O'Donovan and Yu covering September 2003 to December 2021, 17 of 24 delta-hedged option long-short portfolios had significant gross returns, and none had a significantly positive return after trading costs before the authors applied cost-mitigation methods."
+  },
+  {
+    "cid": "C13",
+    "verdict": "supported",
+    "reason": "The working-paper abstract posted by OptionMetrics (December 3, 2019) states this directly. Note for the citation: it is the 2019 version, 'Very Noisy Option Prices and Inferences Regarding Option Returns'; the retitled Journal of Finance (2024) version could not be read, and a search summary of its abstract does not show the 50 bp figure, so do not attribute the number to the published article.",
+    "found": "We show that microstructure biases in the estimation of expected option returns and risk premia are large, in some cases over 50 basis points per day.",
+    "source": "https://optionmetrics.com/?p=308",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C14",
+    "verdict": "partial",
+    "reason": "The abstract says this, and the date, 17 markets and 2016-2023 are right, but the paper's own Table 6 shows it holds only for the 5- and 22-session horizons (gross roll-free Sharpe 0.00 to 0.36). Averaged over the 1-, 5- and 22-session horizons, gross roll-free Sharpe ratios are 0.22 to 0.58, which arithmetically implies about 1.1 at the 1-session horizon for the three curve models. It also applies only to the roll- and curve-aware models; the price-only ridge model never had a Sharpe near 3.0.",
+    "found": "Mean (q = 1, 5, 22): roll_rule +2.82 +0.22; mlp_curve +2.96 +0.55; rff_curve +2.89 +0.57; curve_ridge +2.78 +0.58 [Table 6, Panel A: paper quote SR, tradable gross SR]",
+    "source": "https://arxiv.org/pdf/2612.04031",
+    "suggested_fix": "In a December 2026 preprint on 17 commodity futures markets evaluated over 2016 to 2023, volatility-targeted portfolios built from roll- and curve-aware forecasts had Sharpe ratios of about 2.6 to 3.1 on unadjusted front-contract quotes at 5- and 22-session horizons, but only 0.00 to 0.36 before costs when the same positions were scored on roll-free returns."
+  },
+  {
+    "cid": "C15",
+    "verdict": "supported",
+    "reason": "Footnote 3 and Table A1 compare one-month long-short portfolio returns with and without filling the missing prices; the largest absolute difference across all 24 portfolios is 0.07% (IVOL), before and after trading costs. The text attributes the missing returns to merger announcements, exchanges and delistings.",
+    "found": "Results are similar if we simply drop those missing values. In Table A1, we show the impact on portfolio returns of this potential look-ahead bias. The largest reduction in returns is 7bp for the IVOL portfolio.",
+    "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2024-Lisbon/papers/OptionTC_Names.pdf",
+    "suggested_fix": ""
+  }
+]
