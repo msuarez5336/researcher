@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C21",
+  "verdict": "supported",
+  "reason": "Independently recomputed from the downloaded index files, Jan 2010 to 28 Dec 2026 (204 months): PUT excess return 6.77%/yr falls to 3.25%/yr with the wing, so 52.1% is given up (51.8% on compound returns), and worst month-end drawdown goes from -20.7% to -10.5%. The evidence quote's relevant column is 0.5205; 0.5142 is the window from 2007. Caveats, not errors: the wing is inferred as PPUT return minus S&P 500 TR return (S&P 500 TR and T-bill data are from Yahoo, not Cboe), and it is a hypothetical combination without trading costs. The search found no competing figure for this combination.",
+  "found": "share_of_excess_given_up,0.5142,0.5205,...; naked_mdd_monthly,-0.3266,-0.2068,...; spread_mdd_monthly,-0.1353,-0.1049,...",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PPUT_History.csv",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C22",
+  "verdict": "supported",
+  "reason": "The conclusion states the 7%+ drag, and the body gives a -7.4% annualized excess return over the whole sample, which the exhibits date 1985 to 2018. Optional precision: these are one-month at-the-money puts, before transaction costs, and the paper says the PutWrite Index returns it uses start in 1986.",
+  "found": "We show that a passive strategy that continually holds put options on the S&P 500 is prohibitively expensive, leading to a return drag of more than 7% per year. / During the whole sample (equity crisis and normal), the long put strategy's annualized excess return is -7.4%.",
+  "source": "https://people.duke.edu/~charvey/Research/Published_Papers/P140_The_best_of.pdf",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C23",
+  "verdict": "partial",
+  "reason": "The second half (puts versus less equity) is supported. The first half turns 'a generally stronger case for Trend' into 'a generally stronger tail hedge': the paper's case rests largely on Trend's positive long-run return against the put strategy's persistent cost, and it says puts are the more reliable insurance in fast drawdowns and that the view of puts as the more effective tail hedge has a kernel of truth.",
+  "found": "The common view that Put costs more but is a more effective tail hedge contains a kernel of truth but does not capture the full story. [...] In the end, we find a generally stronger case for Trend than for Put, except for investors who focus primarily on fast market drawdowns.",
+  "source": "https://www.Aqr.Com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en",
+  "suggested_fix": "AQR's authors find a generally stronger overall case for trend following than for puts as tail protection, counting long-run cost, except for investors focused on fast drawdowns, and a separate AQR paper finds that in typical use puts reduce drawdowns less effectively than simply holding less equity."
+ },
+ {
+  "cid": "C24",
+  "verdict": "supported",
+  "reason": "The CFTC release attributes this to its complaint, and describes LJM's short options trading strategies. The SEC's parallel release, seen only in search results, gives a consistent figure (more than 80% over two trading days).",
+  "found": "According to the complaint, in January 2018 LJM had over $1 billion in assets under management, but on February 5 and 6, 2018, LJM's portfolios suffered large trading losses (over 80%) when the Chicago Board Options Exchange's Volatility Index (VIX) spiked over 20 points and, shortly thereafter, LJM closed its business.",
+  "source": "https://www.cftc.gov/PressRoom/PressReleases/8392-21",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C25",
+  "verdict": "partial",
+  "reason": "Every number checks out on recomputation: PUT 2018.14 (20 Feb 2020) to 1434.38 (23 Mar 2020) = -28.9%, recovered 7 Jan 2021 = 322 calendar days; on 19 Oct 1987 PUTY 96.19 to 67.48 = -29.8% and S&P 500 price index 282.70 to 224.84 = -20.5%. Only the word 'back-filled' is unsourced: no cited or reachable source gives PUTY's launch date. It is a likely inference (the PUT index launched in 2007; PPUT, which has the same 30 June 1986 base date, launched in 2015), not a stated fact.",
+  "found": "PUTY_History.csv: first row 06/30/1986 = 100.0; 1987-10-16 = 96.19; 1987-10-19 = 67.48 (no launch date given)",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PUTY_History.csv",
+  "suggested_fix": "The Cboe PUT index fell 28.9% in February and March 2020 and took 322 calendar days from its peak to recover, and the 2% out-of-the-money put-write index PUTY, whose published history starts in June 1986, fell 29.8% on 19 October 1987 against 20.5% for the S&P 500 price index."
+ }
+]

@@ -1,0 +1,5 @@
+measure,n,mean_1990_2009,change_after_2010,t_change,trend_per_decade,t_trend
+vol points,443,4.571,-0.551,-0.761,-0.591,-2.166
+variance points,443,139.022,-48.187,-0.927,-37.093,-1.915
+payoff 1-RV2/IV2,443,0.367,-0.073,-1.079,-0.068,-2.724
+log(IV/RV),443,0.317,0.004,0.105,-0.025,-1.754

@@ -1,0 +1,106 @@
+[
+ {
+  "cid": "C1",
+  "claim": "A 2025 Chicago Fed working paper (Dew-Becker and Giglio) finds that CAPM alphas of traded S&P 500 options converged to zero after a break around 2010 (sample to December 2022), while a variance premium remains that is no larger than its CAPM beta implies.",
+  "evidence": [
+   {
+    "id": "SQ1-7",
+    "quote": "there is a break in the returns somewhere around 2010. In the period since 2010, in fact, the alphas of the traded options have converged to zero, consistent with the synthetic options.",
+    "url": "https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-17.pdf?sc_lang=en",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/www.chicagofed.org-8847674439.txt"
+   },
+   {
+    "id": "SQ1-9",
+    "quote": "There is still a premium for variance risk, but the results imply that the premium is no larger than what would be expected from the CAPM beta.",
+    "url": "https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-17.pdf?sc_lang=en",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/www.chicagofed.org-8847674439.txt"
+   },
+   {
+    "id": "SQ1-8",
+    "quote": "information ratio of traded options changed not only economically (from -0.6 to 0.09) but also statistically significantly over this time period.",
+    "url": "https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-17.pdf?sc_lang=en",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/www.chicagofed.org-8847674439.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "VIX averaged 4.1 volatility points above the S&P 500 volatility realised over the following 30 calendar days from January 1990 to November 2026, and 3.7 points from 2010 on; the decline after 2010 is not statistically significant.",
+  "evidence": [
+   {
+    "id": "LEAD-1",
+    "quote": "S&P 500 30d (VIX),all,1990-01-02,2026-11-27,9291,19.432,15.326,4.106,14.193,4.726,0.859,113.238,0.288,6.66,0.741,-36.561,2020-02-19",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp.csv"
+   },
+   {
+    "id": "LEAD-2",
+    "quote": "S&P 500 30d (VIX),2010-2026,2010-01-04,2026-11-27,4252,18.422,14.727,3.694,8.214,4.595,0.843,85.838,0.211,2.505,0.777,-36.561,2020-02-19",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp.csv"
+   },
+   {
+    "id": "LEAD-3",
+    "quote": "vol points,443,4.571,-0.551,-0.761,-0.591,-2.166",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/decay.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C3",
+  "claim": "Measured in variance points at month-ends, S&P 500 beta explains about 16% of the 30-day variance premium in 1990-2009 and about 87% in 2010-2026, when the remaining alpha is not significant (t about 0.2); measured per unit of premium, the 2010-2026 alpha stays positive (t about 3.2).",
+  "evidence": [
+   {
+    "id": "LEAD-4",
+    "quote": "1990-2009,gap VIX2-RV2,240,139.022,3.973,4412.707,116.52,3.038,1.032,0.162",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_beta_gap.csv"
+   },
+   {
+    "id": "LEAD-5",
+    "quote": "2010-2026,gap VIX2-RV2,203,90.835,2.308,7085.396,12.147,0.197,0.081,0.866",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_beta_gap.csv"
+   },
+   {
+    "id": "LEAD-6",
+    "quote": "2010-2026,payoff 1-RV2/VIX2,203,0.294,5.436,9.98,0.183,3.188,1.009,0.377",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_beta_gap.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C4",
+  "claim": "Delta-hedged S&P 500 option positions held by buyers lose about 1% a day overnight and gain about 0.3% intraday on average, so sellers earned the premium overnight.",
+  "evidence": [
+   {
+    "id": "SQ3-17",
+    "quote": "average close-to-open returns are −1% per day and open-to-close returns are positive, 0.3%. A similar return pattern holds for all maturity and moneyness categories and equity options.",
+    "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:136:y:2020:i:1:p:219-238",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/econpapers.repec.org-bf276781d8.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "For S&P 500 options from 2012 to mid-2023, the annualised same-day variance premium was about five times that of 11-22 day options, yet only about 0.01% a day, which the authors judge hardly profitable after hedging and transaction costs.",
+  "evidence": [
+   {
+    "id": "SQ5-1",
+    "quote": "The average annualized VRP for 0DTEs is roughly five times that of the 11-22 DTE options and is orders of magnitude larger than that of the longer maturity buckets",
+    "url": "https://westernfinance-portal.org/viewpaper?n=950096",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/westernfinance-portal.org-c949c10442.txt"
+   },
+   {
+    "id": "SQ5-2",
+    "quote": "in daily terms, the 0DTE’s VRP is only about 0.01%, which makes it hardly profitable given the required delta-hedging intensity for high-gamma instruments and realistic transaction costs.",
+    "url": "https://westernfinance-portal.org/viewpaper?n=950096",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/westernfinance-portal.org-c949c10442.txt"
+   }
+  ]
+ }
+]

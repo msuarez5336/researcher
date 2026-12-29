@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C16",
+  "verdict": "partial",
+  "reason": "The numbers, sample and 'not significantly different' are on the page, but 'so there was no reliable average premium' overstates certainty. Table 3 gives a p-value of 0.08 for the average 30-day gap, and Table 4 (same paper) shows 410 of 919 stocks individually had implied variance significantly above realised variance (503 not rejected, 6 the other way). The authors say there is 'some evidence against' a zero single-stock premium.",
+  "found": "Although this means that there is some evidence against our assumption of a zero risk premium on individual variance risk, it can still be maintained as a first-order approximation that is a useful starting point for the analysis.",
+  "source": "https://www.netspar.nl/wp-content/uploads/061_Driessen.pdf",
+  "suggested_fix": "For S&P 500 constituents from 1996 to 2012, average 30-day implied volatility (43.38%) was only slightly above realised volatility (41.99%), a gap in variance that was not significant at the 5% level (p = 0.08), although 410 of the 919 stocks individually showed implied variance significantly above realised variance."
+ },
+ {
+  "cid": "C17",
+  "verdict": "partial",
+  "reason": "The gross result holds: Table 2 has 13 of 21 markets significantly negative at 5%. The after-cost part repeats the paper's text ('most commodities'), but its own Table A.8 shows only 7 of 21 markets significantly negative at 5% with the fixed cost and 9 of 21 with the proportional cost (about 10 and 11 at 10%). That is most of the 13 initially significant markets, not most markets. The authors also say the assumed-cost results 'should be interpreted cautiously'. Individual samples start between 1984 and 1992, and two end before 2011.",
+  "found": "Table A.8, Panel A (Fixed), unconditional t-statistics below -1.96: Heating Oil (-3.450), Natural Gas (-4.824), Live Cattle (-6.002), Cocoa (-3.373), Oats (-3.415), Rough Rice (-2.335), Lumber (-3.300)",
+  "source": "https://centaur.reading.ac.uk/70494/1/Variance%20risk%20in%20Commodity%20Markets%20MArch%202017.pdf",
+  "suggested_fix": "Across 21 commodity markets with samples starting between 1984 and 1992 and mostly ending in 2011, synthetic 60-day variance swaps show a premium for sellers that is significant at the 5% level in 13 markets before costs, and in 7 or 9 markets under the authors' two assumed cost levels."
+ },
+ {
+  "cid": "C18",
+  "verdict": "supported",
+  "reason": "The published abstract states every element, and the claim attributes it to the paper. Only the abstract was readable (full text is paywalled), so the sample period, the tenor and whether the Sharpe ratio of almost two is before costs could not be checked; the abstract places the cost and margin statement on the returns' significance, not on the Sharpe ratio.",
+  "found": "Shorting a variance swap produces an annualized Sharpe ratio of almost two and the associated returns cannot be explained by standard risk factors. Finally, the returns remain highly statistically significant even when accounting for transaction costs and margin requirements.",
+  "source": "https://econpapers.repec.org/RePEc:oup:revfin:v:21:y:2017:i:3:p:987-1022.",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C19",
+  "verdict": "supported",
+  "reason": "Table 6 covers January 6 2012 to March 18 2025 and nine half-hourly entry times from 10:00 to 14:00: Sharpe ratios run from -0.016 to 0.017 at the midquote and from -0.042 to -0.010 when selling at the bid. Caveat: the paper does not label these as annualised, so they should not be set beside annualised Sharpe ratios without saying so. The same paper reports positive average gains from shorting 0DTE delta-hedged calls, statistically stronger from 12:00 to 14:00, with right-tail returns winsorised.",
+  "found": "Short ATM Call Delta-Hedge −0.037          −0.042       −0.039       −0.027       −0.023       −0.011      −0.010      −0.012      −0.033",
+  "source": "https://fmai.memberclicks.net/assets/docs/Derivatives2025/Almeida.pdf",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C20",
+  "verdict": "supported",
+  "reason": "Recomputed independently from the downloaded data: mean implied minus next-30-calendar-day realised volatility is 1.469 (TLT, 5,751 days, 2004-01-02 to 2026-11-27), 2.348 (GLD, 4,321 days from 2009-09-18) and 6.099 (USO, 4,321 days from 2009-09-18), matching vrp.csv. Annualising on 252 trading days instead gives 1.45, 2.32 and 6.04, so the rounding is not sensitive to that choice (TLT 1.4 with unadjusted closes).",
+  "found": "TLT 30d (VXTLT),all,2004-01-02,2026-11-27,5751,14.696,13.228,1.469",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VXTLT_History.csv",
+  "suggested_fix": ""
+ }
+]
