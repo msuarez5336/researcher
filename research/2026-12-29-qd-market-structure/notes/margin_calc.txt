@@ -1,0 +1,6 @@
+short put 705              credit    197 regT gross    7636 net    7439  PM maint(model)   3252 init x1.1   3577
+put spread 705/690         credit    130 regT gross    1500 net    1370  PM maint(model)   1305 init x1.1   1435
+condor 690/705/780/795     credit    261 regT gross    1500 net    1239  PM maint(model)   1174 init x1.1   1292
+strangle 705/780           credit    414 regT gross    7853 net    7439  PM maint(model)   3133 init x1.1   3446
+SPX 741897.0
+ES 370948.5 MES 37094.85 XSP 74189.70000000001 ES margin % 0.07644996542646755

@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C11",
+    "verdict": "partial",
+    "reason": "The 24.2 million ADV and 'approximately 36%' are quoted correctly, but the count of 20 exchanges is misdated: Cboe says two exchanges launched 'near quarter-end', and IEX Options opened on 2 October 2026, after Q3 closed, bringing OCC's total to 20 options exchanges. The 36% also conflicts with Cboe's own figures on the same page: 24.2M of a 70.6M market-wide ADV is about 34%, and Cboe gives 56% of index flow and 34% of ETF/single-stock flow.",
+    "found": "IEX Options launched on 2 October 2026 [...] brings the OCC's total participant venues to 20 options exchanges, two futures exchanges, and one stock loan exchange.",
+    "source": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229025",
+    "suggested_fix": "Cboe reported in October 2026 that the US had 20 options exchanges run by six operators, after two launches around the end of Q3 (IEX Options opened on 2 October). It said same-day-expiry (0DTE) options averaged a record 24.2 million contracts a day in Q3 2026, which it put at approximately 36% of US options volume; its own market-wide average of 70.6 million contracts a day implies about 34%."
+  },
+  {
+    "cid": "C12",
+    "verdict": "supported",
+    "reason": "Both percentages, the months, the 1:00 pm timing and the at-the-money scope match the paper, and section 2 adds that spreads narrowed 'significantly'. Context for the writer: 'these results' in the transaction-cost sentence refers to the paper's results on customers' non-marketable limit orders, so the sentence should not be extended to marketable orders. One search found no opposing figure.",
+    "found": "A consistent pattern in these results is a decline in transaction costs over time, indicating growth in competition to provide liquidity to the 0DTE market. [...] in July 2020 the BBO at around 1:00 pm for ATM options is one tick wide just 0.5% of the time and three or more ticks wide 76% of the time. By July 2023 the BBO is one tick wide 64.7% percent of the time, two ticks wide 35.3% of the time",
+    "source": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C13",
+    "verdict": "supported",
+    "reason": "The press summary gives USD 358,000 a day since 16 May 2022 and about 60% from transaction costs, and the later paper names Beckmeyer, Branger and Gayda (2023) as comparing trades with the quote that followed them. Context for the writer: the later paper is a DERA Working Paper co-written by two SEC economists and two academics and does not state SEC views; it does not re-estimate the USD 358,000 or the 60%. The original 2023 study was not read.",
+    "found": "So, when the trade price is compared to the BBO that looks like it came before it, as in Beckmeyer, Branger and Gayda (2023), it is actually being compared to the BBO that came after it.",
+    "source": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C14",
+    "verdict": "partial",
+    "reason": "The three statements appear in the paper, but 'more than half of option trading' is overstated: the paper's Table A3 puts wholesaler purchases at 48.20% of volume in all listed options and 58.58% only for underlyings in its merged OptionMetrics/TAQ data. The claim also omits that the trade sample is single-leg options on S&P 500 stocks, and that the paper defines 'quoted spread' as half the bid-ask difference.",
+    "found": "Contracts Purchased Million / Implied Volume (%) / Implied Volume (%) Merged TAQ: All 309.97 48.20 58.58 [...] Column 2 presents contracts purchased as a percentage of the total trading volume for all options listed on public exchanges in the OptionMetrics database.",
+    "source": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "suggested_fix": "A study of single-leg options on S&P 500 stocks, using August to December 2020 data, estimated that orders bought by wholesalers made up about 48% of volume in all US-listed options (59% for the underlyings in its merged data). It found that auctions gave price improvement of 67% of the quoted (half) spread, and that most auctions did not have multiple bidders offering meaningful improvement."
+  },
+  {
+    "cid": "C15",
+    "verdict": "partial",
+    "reason": "The date, the 24 stocks and five ETFs, the session times and the limit-order rule all match the article, and Cboe's release confirms the date, counts and times. But the claim presents 4:00 to 4:15 pm as new extended hours for the ETF options too, while the cited article says those already traded until 4:15 pm as part of their regular session. The limit-order rule rests on this article alone; the Cboe FAQ and release text I retrieved did not mention order types.",
+    "found": "The afternoon change principally extends single-stock options trading. The eligible ETF options already trade until 4:15 p.m., with that period remaining part of their regular session. The new morning window adds pre-market access for both groups.",
+    "source": "https://www.financemagnates.com/institutional-forex/cboe-and-nyse-roll-out-pre-market-trading-for-key-stock-options/",
+    "suggested_fix": "On 2026-10-19 Cboe launched extended-hours trading in options on 24 stocks and five ETFs: a 7:30 to 9:25 am ET session for both groups, and a 4:00 to 4:15 pm ET session that mainly extends the single-stock options, since the ETF options already traded until 4:15 pm. The new sessions accept only limit orders, according to Finance Magnates."
+  }
+]

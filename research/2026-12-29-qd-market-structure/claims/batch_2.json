@@ -1,0 +1,104 @@
+[
+ {
+  "cid": "C6",
+  "claim": "In a margin account, a short uncovered broad-index option requires the premium plus 15% of index value less the out-of-the-money amount (20% for equity options), with a 10% floor; in a cash account a short put requires cash equal to the full exercise price.",
+  "evidence": [
+   {
+    "id": "SQ2-1",
+    "quote": "100% of option proceeds plus 20% of underlying security/index value less out-of-the-money amount, if any, to a minimum of option proceeds plus 10% of underlying security/index value for calls; 10% of the put exercise price for puts.",
+    "url": "https://www.cboe.com/us/options/strategy_based_margin",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-29dc4acad6.txt"
+   },
+   {
+    "id": "SQ2-2",
+    "quote": "100% of option proceeds plus 15% of underlying index value less out-of-the-money amount, if any, to a minimum of option proceeds plus 10% of underlying index value for calls; 10% of the put exercise price for puts.",
+    "url": "https://www.cboe.com/us/options/strategy_based_margin",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-29dc4acad6.txt"
+   },
+   {
+    "id": "SQ2-4",
+    "quote": "Short put. Deposit cash or cash equivalents equal to aggregate exercise price or escrow agreement.",
+    "url": "https://www.cboe.com/us/options/strategy_based_margin",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-29dc4acad6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "Under FINRA Rule 4210, the margin on a spread's short option is the lesser of the uncovered requirement or the spread's maximum potential loss.",
+  "evidence": [
+   {
+    "id": "SQ2-6",
+    "quote": "b. The maximum potential loss. The maximum potential loss is determined by computing the intrinsic value of the options at price points for the underlying security or instrument that are set to correspond to every exercise price present in the spread.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.finra.org-c2df6d78f6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "Interactive Brokers requires USD 110,000 and tastytrade USD 125,000 to start portfolio margin, and Interactive Brokers says portfolio margin can require more than Regulation T for portfolios of higher-risk positions.",
+  "evidence": [
+   {
+    "id": "SQ2-10",
+    "quote": "An existing account must have at least USD 110,000 (or USD equivalent) in Net Liquidation Value to be eligible to upgrade to a Portfolio Margin account (in addition to being approved for uncovered option trading).",
+    "url": "https://www.interactivebrokers.com/en/trading/marginRequirements/marginPortfolio.php",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.interactivebrokers.com-185e96f5c4.txt"
+   },
+   {
+    "id": "LEAD-11",
+    "quote": "tastytrade requires $125,000 in securities-account equity to activate portfolio margin and at least $100,000 to keep it active.",
+    "url": "https://tastytrade.com/learn/accounts/account-resources/portfolio-margin-risks/",
+    "page": "research/2026-12-29-qd-market-structure/pages/tastytrade.com-8deea5235a.txt"
+   },
+   {
+    "id": "SQ2-9",
+    "quote": "There is also the possibility that, given a specific portfolio composed of positions considered as having higher risk, the requirement under Portfolio Margin may be higher than the requirement under Reg T.",
+    "url": "https://www.interactivebrokers.com/en/trading/marginRequirements/marginPortfolio.php",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.interactivebrokers.com-185e96f5c4.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "As seen on 2026-12-29, one ES contract needs about USD 28,359 overnight initial margin for a long position at TradeStation and Webull, but only about USD 1,418 (TradeStation) or USD 993 (Webull) intraday; one MES needs USD 2,836 overnight at TradeStation.",
+  "evidence": [
+   {
+    "id": "SQ2-15",
+    "quote": "E-MINI S&P 500 FUTURES 1.10 Yes 28359.10 25781.00 992.57",
+    "url": "https://www.webull.com/futures-margin-rates",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.webull.com-d352884005.txt"
+   },
+   {
+    "id": "SQ2-16",
+    "quote": "E-Mini S&P 500 Futures ES 1417.95 1289.05 28359 25449 25781 23135",
+    "url": "https://www.tradestation.com/pricing/futures-margin-requirements/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.tradestation.com-23fcf5d616.txt"
+   },
+   {
+    "id": "LEAD-13",
+    "quote": "MES 141.80 128.90 2836 2545 2578 2314",
+    "url": "https://www.tradestation.com/pricing/futures-margin-requirements/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.tradestation.com-23fcf5d616.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C10",
+  "claim": "FINRA Notice 26-10 replaced the day-trading margin rules from 2026-06-04 with a phase-in to 2027-10-20; firms may make one intraday margin calculation a day rather than monitor in real time, and portfolio margin accounts under USD 5 million must margin intraday risk substantially as they do end-of-day positions.",
+  "evidence": [
+   {
+    "id": "SQ2-13",
+    "quote": "requiring each portfolio margin account that maintains less than $5 million in equity to maintain margin for intraday risk that is substantially similar to the margin the member requires for positions existing at the end of the day.",
+    "url": "https://www.finra.org/rules-guidance/notices/26-10",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.finra.org-90f9200019.txt"
+   },
+   {
+    "id": "SQ2-14",
+    "quote": "real-time monitoring is not a requirement under the rule and, rather than monitoring the account\u2019s IML throughout the day, members are permitted to make a single calculation of an account\u2019s intraday margin deficit",
+    "url": "https://www.finra.org/rules-guidance/notices/26-10",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.finra.org-90f9200019.txt"
+   }
+  ]
+ }
+]

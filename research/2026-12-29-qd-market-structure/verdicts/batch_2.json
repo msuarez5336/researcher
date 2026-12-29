@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C6",
+    "verdict": "partial",
+    "reason": "The 15%/20% rates, the out-of-the-money deduction and the cash-account treatment match the Cboe table. But '10% floor' blurs the base: the floor is premium plus 10% of index value for calls, and premium plus 10% of the put exercise price for puts (FINRA 4210(f)(2)(E) confirms the premium is included). The cash account also accepts cash equivalents or an escrow agreement, not only cash. These are exchange minimums, and brokers can require more.",
+    "found": "100% of option proceeds plus 15% of underlying index value less out-of-the-money amount, if any, to a minimum of option proceeds plus 10% of underlying index value for calls; 10% of the put exercise price for puts.",
+    "source": "https://www.cboe.com/us/options/strategy_based_margin",
+    "suggested_fix": "In a margin account, the exchange-minimum initial margin on a short uncovered broad-index option is the premium plus 15% of index value less any out-of-the-money amount (20% for equity options), but no less than the premium plus 10% of index value for calls or 10% of the exercise price for puts; in a cash account a short put requires cash or cash equivalents equal to the full exercise price, or an escrow agreement."
+  },
+  {
+    "cid": "C7",
+    "verdict": "supported",
+    "reason": "Rule 4210(f)(2)(H)(i) says exactly this, with the first limb being the (f)(2)(E) short-option requirement; Regulatory Notice 12-44 agrees. It applies to spreads as the rule defines them in (f)(2)(A)(xxxii), which includes the condition that the short options expire on or before the long options.",
+    "found": "For spreads as defined in paragraph (f)(2)(A)(xxxii) of this Rule, the margin required on the \"short\" options shall be the lesser of: a. The margin required pursuant to paragraph (f)(2)(E); or b. The maximum potential loss.",
+    "source": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C8",
+    "verdict": "supported",
+    "reason": "All three parts are on the cited pages. The opposing search turned up an undated tastytrade support article giving USD 175,000, but that article now returns 404, and tastytrade's live portfolio margin page also states USD 125,000. Both brokers separately use a USD 100,000 ongoing threshold.",
+    "found": "There is also the possibility that, given a specific portfolio composed of positions considered as having higher risk, the requirement under Portfolio Margin may be higher than the requirement under Reg T.",
+    "source": "https://www.interactivebrokers.com/en/trading/marginRequirements/marginPortfolio.php",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C9",
+    "verdict": "partial",
+    "reason": "Every number matches the pages fetched on 2026-12-29. The MES figure is given without a direction, but USD 2,836 is TradeStation's long overnight margin only; its short overnight margin is USD 2,545. The fix is to add 'long'.",
+    "found": "Micro E-mini S&P 500 futures MES 141.80 128.90 2836 2545 2578 2314 (columns: Intraday Initial, Intraday Maintenance, Long Overnight Margin, Short Overnight Margin, Long Maintenance Margin, Short Maintenance Margin)",
+    "source": "https://www.tradestation.com/pricing/futures-margin-requirements/",
+    "suggested_fix": "As seen on 2026-12-29, one ES contract needs about USD 28,359 overnight initial margin for a long position at TradeStation and Webull, but only about USD 1,418 (TradeStation) or USD 993 (Webull) intraday; one long MES needs USD 2,836 overnight at TradeStation."
+  },
+  {
+    "cid": "C10",
+    "verdict": "supported",
+    "reason": "The notice states the replacement, both dates, the single-calculation option and the under-USD 5 million portfolio margin requirement. The phase-in is for members that need more time, and the single-calculation provision covers margin accounts other than portfolio margin and good faith accounts. Regulatory Notice 26-11 also gives June 4, 2026 and does not say it changes 26-10.",
+    "found": "However, real-time monitoring is not a requirement under the rule and, rather than monitoring the account’s IML throughout the day, members are permitted to make a single calculation of an account’s intraday margin deficit as they currently do for maintenance margin requirements.",
+    "source": "https://www.finra.org/rules-guidance/notices/26-10",
+    "suggested_fix": ""
+  }
+]

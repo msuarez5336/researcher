@@ -1,0 +1,110 @@
+[
+ {
+  "cid": "C11",
+  "claim": "In Q3 2026 the US had 20 options exchanges run by six operators, and same-day-expiry (0DTE) options averaged 24.2 million contracts a day, about 36% of all US options volume, according to Cboe.",
+  "evidence": [
+   {
+    "id": "SQ3-1",
+    "quote": "In other industry news, two new exchanges launched near quarter-end, bringing the industry total to 20, run by six operators.",
+    "url": "https://www.cboe.com/insights/posts/state-of-the-options-industry-q-3-2026-volume-growth-concentrated-in-index-and-etf-options",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-cb7ea29eb6.txt"
+   },
+   {
+    "id": "SQ3-3",
+    "quote": "Market-wide zero days to expiry (0DTE) options volume hit a record ADV of 24.2 million contracts in Q3, making up approximately 36% of overall options volume.",
+    "url": "https://www.cboe.com/insights/posts/state-of-the-options-industry-q-3-2026-volume-growth-concentrated-in-index-and-etf-options",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-cb7ea29eb6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "For at-the-money same-day SPXW options at around 1 pm, the best bid-offer was one tick wide 0.5% of the time in July 2020 and 64.7% of the time in July 2023, and the authors describe a decline in transaction costs over time.",
+  "evidence": [
+   {
+    "id": "LEAD-18",
+    "quote": "is one tick wide just 0.5% of",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.sec.gov-f9190922c6.txt"
+   },
+   {
+    "id": "LEAD-19",
+    "quote": "By July 2023 the BBO is one tick wide 64.7% percent of the time, two ticks wide 35.3% of the time",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.sec.gov-f9190922c6.txt"
+   },
+   {
+    "id": "LEAD-20",
+    "quote": "A consistent pattern in these results is a decline in transaction costs over time",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.sec.gov-f9190922c6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "A 2023 study by Beckmeyer, Branger and Gayda, as summarised in the press, put average daily retail losses in S&P 500 same-day options at USD 358,000 after daily expiries were introduced in May 2022, with about 60% due to transaction costs; a later SEC staff working paper says that study compared trades with the wrong quotes.",
+  "evidence": [
+   {
+    "id": "LEAD-22",
+    "quote": "daily retail losses grew to $358,000. About 60% of daily losses were the result of transaction costs",
+    "url": "https://www.wealthmanagement.com/equities/retail-investors-are-in-love-with-same-day-options",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.wealthmanagement.com-dffaf36185.txt"
+   },
+   {
+    "id": "LEAD-23",
+    "quote": "as in Beckmeyer, Branger and Gayda (2023), it is actually being compared to the BBO that came after it",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.sec.gov-f9190922c6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C14",
+  "claim": "A study of US options auctions using August to December 2020 data found that wholesalers buy the orders behind more than half of option trading, that auctions gave price improvement of 67% of quoted spreads, and that most auctions lacked multiple bidders offering meaningful improvement.",
+  "evidence": [
+   {
+    "id": "SQ3-10",
+    "quote": "More than half of option trading involves orders purchased by wholesalers, such as Citadel or Susquehanna, from brokers like Robinhood and TD Ameritrade.",
+    "url": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/faculty.haas.berkeley.edu-c291a8ae38.txt"
+   },
+   {
+    "id": "SQ3-11",
+    "quote": "improvement of 67% of quoted spreads and significantly lower market maker revenues for auctions than for continuous trades.",
+    "url": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/faculty.haas.berkeley.edu-c291a8ae38.txt"
+   },
+   {
+    "id": "LEAD-26",
+    "quote": "Our sample period is August through December of 2020.",
+    "url": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/faculty.haas.berkeley.edu-c291a8ae38.txt"
+   },
+   {
+    "id": "LEAD-27",
+    "quote": "most do not have multiple bidders offering meaningful price improvement",
+    "url": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/faculty.haas.berkeley.edu-c291a8ae38.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C15",
+  "claim": "On 2026-10-19 Cboe launched extended-hours trading in options on 24 stocks and five ETFs, from 7:30 to 9:25 am and 4:00 to 4:15 pm ET, accepting only limit orders.",
+  "evidence": [
+   {
+    "id": "SQ3-7",
+    "quote": "Cboe Global Markets launched extended trading hours for options on 24 stocks and five exchange-traded funds on Monday, 19 October",
+    "url": "https://www.financemagnates.com/institutional-forex/cboe-and-nyse-roll-out-pre-market-trading-for-key-stock-options/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.financemagnates.com-97e0b3d90f.txt"
+   },
+   {
+    "id": "SQ3-8",
+    "quote": "Only limit orders are accepted in the new sessions; market, stop and stop-limit orders are excluded.",
+    "url": "https://www.financemagnates.com/institutional-forex/cboe-and-nyse-roll-out-pre-market-trading-for-key-stock-options/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.financemagnates.com-97e0b3d90f.txt"
+   }
+  ]
+ }
+]

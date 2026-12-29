@@ -1,0 +1,110 @@
+[
+ {
+  "cid": "C1",
+  "claim": "SPX, SPXW and XSP options are European-style and cash-settled; SPX settles on opening (AM) prices while SPXW and XSP settle PM. SPY options are American-style and deliver ETF shares.",
+  "evidence": [
+   {
+    "id": "SQ1-1",
+    "quote": "Exercise Style European European European European American",
+    "url": "https://cdn.cboe.com/resources/spx/spx-fact-sheet.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/cdn.cboe.com-3cad6a9697.txt"
+   },
+   {
+    "id": "SQ1-2",
+    "quote": "$650,000 $650,000 $65,000 $650 $65,000",
+    "url": "https://cdn.cboe.com/resources/spx/spx-fact-sheet.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/cdn.cboe.com-3cad6a9697.txt"
+   },
+   {
+    "id": "SQ1-5",
+    "quote": "XSP options are European settled at expiration, eliminating the risk of early assignment . SPY options are American style, meaning that the contract can be exercised or assigned prior to expiration.",
+    "url": "https://www.cboe.com/insights/posts/why-trade-xsp-vs-spy-a-breakdown-of-the-benefits",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-d28bb51380.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "Standard SPX options ordinarily stop trading the business day before their settlement value is calculated, while expiring SPXW options trade until 4:00 pm ET on expiration day.",
+  "evidence": [
+   {
+    "id": "SQ1-3",
+    "quote": "Trading in SPX options will ordinarily cease on the business day (usually a Thursday) preceding the day on which the exercise-settlement value (i.e., the expiration date) is calculated, 5:00 pm ET.",
+    "url": "https://www.cboe.com/tradable_products/sp_500/spx_options/specifications/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-24a672abc2.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "At an S&P 500 level of 7,418.97 (2026-12-28 close), one contract represents about USD 742,000 for SPX, 371,000 for ES, 74,000 for XSP and 37,000 for MES.",
+  "evidence": [
+   {
+    "id": "LEAD-1",
+    "quote": "2026-12-28: 7,418.97",
+    "url": "https://fred.stlouisfed.org/series/SP500",
+    "page": "research/2026-12-29-qd-market-structure/pages/fred.stlouisfed.org-a61252f42b.txt"
+   },
+   {
+    "id": "LEAD-2",
+    "quote": "is a cash-settled equity index futures contract traded on CME Globex",
+    "url": "https://ninjatrader.com/futures/futures-contracts/index/e-mini-s-p-500/",
+    "page": "research/2026-12-29-qd-market-structure/pages/ninjatrader.com-29962ad13b.txt"
+   },
+   {
+    "id": "LEAD-3",
+    "quote": "The Micro E-mini S&P 500 (MES) tracks the same index at one-tenth the size",
+    "url": "https://www.ninjatrader.com/futures/futures-contracts/micro-vs-mini-futures-comparison/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.ninjatrader.com-c48c5598f6.txt"
+   },
+   {
+    "id": "SQ1-2",
+    "quote": "$650,000 $650,000 $65,000 $650 $65,000",
+    "url": "https://cdn.cboe.com/resources/spx/spx-fact-sheet.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/cdn.cboe.com-3cad6a9697.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "Quarterly options on E-mini S&P 500 futures are American-style, while weekly options on them are European-style (2023 filing).",
+  "evidence": [
+   {
+    "id": "SQ1-11",
+    "quote": "1. American Style Options in the March Quarterly Cycle (\u201cQuarterly options\u201d)",
+    "url": "https://www.cftc.gov/filings/ptc/ptc012023cmedcm005.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cftc.gov-25e3142093.txt"
+   },
+   {
+    "id": "SQ1-12",
+    "quote": "European Style. Exercisable only on expiration day. Contrarian instructions are",
+    "url": "https://www.cftc.gov/filings/ptc/ptc012023cmedcm005.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cftc.gov-25e3142093.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "VIX options are European-style, cash-settled and AM-settled, and stop trading the day before their settlement value is calculated; one VX future is USD 1,000 per point and a Mini VIX future USD 100.",
+  "evidence": [
+   {
+    "id": "LEAD-8",
+    "quote": "Cash Settled Physical delivery of",
+    "url": "https://cdn.cboe.com/resources/membership/Options_on_VX_Futures_Whitepaper.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/cdn.cboe.com-ed47377557.txt"
+   },
+   {
+    "id": "SQ1-15",
+    "quote": "Last Trading Day for an expiring VIX/VIXW option contract will be the day immediately preceding the day on which the exercise settlement value is calculated, 4:00 pm CT",
+    "url": "https://www.cboe.com/tradable_products/vix/vix_options/specifications/",
+    "page": "research/2026-12-29-qd-market-structure/pages/www.cboe.com-03ca5509f6.txt"
+   },
+   {
+    "id": "SQ1-13",
+    "quote": "The contract multiplier for each VXM futures contract is $100.",
+    "url": "https://cdn.cboe.com/resources/futures/VXM_Contract_Specifications.pdf",
+    "page": "research/2026-12-29-qd-market-structure/pages/cdn.cboe.com-1317ae4578.txt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C1",
+    "verdict": "supported",
+    "reason": "The Cboe fact sheet's comparison table gives every attribute asserted: SPX AM, SPXW and XSP PM; European and cash for all three; American and physical ETF shares for SPY. The XSP-vs-SPY post agrees. The AM-settled S&P 500 weeklies launched in November 2026 use a separate symbol, SPXO, so they do not contradict the claim.",
+    "found": "AM or PM Settlement                  AM                     PM                     PM                     PM                     PM",
+    "source": "https://cdn.cboe.com/resources/spx/spx-fact-sheet.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C2",
+    "verdict": "partial",
+    "reason": "Both halves are stated on the cited spec page and are true on 2026-12-29, but the claim is undated and Cboe has scheduled a change: from 2027-01-25 expiring AM-settled SPX options trade until 9:25 a.m. ET on expiration day. The SPXW half also omits the page's 1:00 pm ET close on half-day holidays.",
+    "found": "Effective 01/25/27, AM-settled index options (except for VIX) will cease trading at 9:25 a.m. ET on their expiration date (usually a Friday). Currently, such options cease trading at the market close on the business day prior to the expiration date (usually a Thursday).",
+    "source": "https://www.cboe.com/document/tech-spec/content/technical-specifications/cboe-options-exchange-245-faq",
+    "suggested_fix": "As of 2026-12-29, standard AM-settled SPX options ordinarily stop trading the business day before their settlement value is calculated, but Cboe says that from 2027-01-25 they will trade until 9:25 am ET on expiration day; expiring SPXW options ordinarily trade until 4:00 pm ET on expiration day (1:00 pm ET on half-days)."
+  },
+  {
+    "cid": "C3",
+    "verdict": "supported",
+    "reason": "FRED shows 7,418.97 for 2026-12-28. The cited pages give multipliers of $100 (SPX), $50 (ES) and $5 (MES), with XSP at 1/10th of SPX, which yields 741,897, 370,949, 37,095 and 74,190, matching the rounded figures. The LEAD-1 to LEAD-3 quotes do not themselves contain the ES and MES multipliers, but the same pages do. The search found no conflicting close.",
+    "found": "The E-mini S&P 500 (ES) uses a $50 multiplier with a $12.50 tick, while the Micro E-mini S&P 500 (MES) uses a $5 multiplier with a $1.25 tick.",
+    "source": "https://www.ninjatrader.com/futures/futures-contracts/micro-vs-mini-futures-comparison/",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C4",
+    "verdict": "unsupported",
+    "reason": "The cited 2023 filing covers options on Micro E-mini S&P 500 and Micro E-mini Nasdaq-100 futures (Chapters 353A and 361A), not E-mini S&P 500 options (Chapter 358A). A July 2022 CME filing does list American options (ES) and European-style weeklies on the E-mini, but also a European-style Quarterly PM option (EYC), so 'quarterly options are American-style' is too broad. Whether EYC is still listed was not confirmed.",
+    "found": "This chapter is limited in application to options on Micro E-mini Standard and Poor’s 500 Stock Price",
+    "source": "https://www.cftc.gov/filings/ptc/ptc012023cmedcm005.pdf",
+    "suggested_fix": "Either change the subject: 'Quarterly options on Micro E-mini S&P 500 futures are American-style, while weekly and end-of-month options on them are European-style (January 2023 CME filing).' Or keep the E-mini and re-cite https://www.cftc.gov/filings/ptc/ptc071922cmedcm002.pdf: 'A July 2022 CME filing lists American-style options on E-mini S&P 500 futures (ES) alongside European-style weekly, end-of-month and Quarterly PM options.'"
+  },
+  {
+    "cid": "C5",
+    "verdict": "partial",
+    "reason": "The cited Cboe pages support European, cash, AM settlement, the $1,000 VX multiplier (contract table in the whitepaper) and the $100 VXM multiplier. The last-trading-day part is true on 2026-12-29 but undated, and Cboe has scheduled a change: from 2027-01-25 expiring VIX options trade until 9:00 a.m. ET on expiration day.",
+    "found": "Effective 01/25/27, VIX AM-settled options will cease trading at 9:00 a.m. ET on their expiration date (usually a Wednesday), coinciding with the close of trading for the expiring VX futures on CFE. Currently, such options cease trading at the market close on the business day prior to the expiration date (usually a Tuesday).",
+    "source": "https://www.cboe.com/document/tech-spec/content/technical-specifications/cboe-options-exchange-245-faq",
+    "suggested_fix": "VIX options are European-style, cash-settled and AM-settled; as of 2026-12-29 they stop trading the business day before their settlement value is calculated, but Cboe says that from 2027-01-25 they will trade until 9:00 am ET on expiration day. One VX future is USD 1,000 per point and a Mini VIX future USD 100."
+  }
+]
