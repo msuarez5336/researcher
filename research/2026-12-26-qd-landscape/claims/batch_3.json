@@ -1,0 +1,80 @@
+[
+ {
+  "cid": "C11",
+  "claim": "The SG Trend Index fell 20.4% from May 2024 through May 2025, its second-largest drawdown since 2000, and then showed a trailing 12-month gain of 24.37% at the end of April 2026.",
+  "evidence": [
+   {
+    "id": "SQ3-5",
+    "quote": "the SG Trend Index experienced its second largest drawdown since inception in 2000, declining 20.4% from May 2024 through May 2025",
+    "url": "https://www.cambridgeassociates.com/insight/does-trend-followings-recent-struggle-signal-that-the-strategy-is-structurally-broken/",
+    "page": "/home/user/researcher/research/2026-12-26-qd-landscape/pages/www.cambridgeassociates.com-8150f71338.txt"
+   },
+   {
+    "id": "LEAD-13",
+    "quote": "SG Trend Index: +2.85 percent for April (trailing 12 months +24.37 percent)",
+    "url": "https://www.toptradersunplugged.com/trend-following-performance-report-april-2026/",
+    "page": "research/2026-12-26-qd-landscape/pages/www.toptradersunplugged.com-ed80397274.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "Under US law, a person who is not an eligible contract participant (for an individual, generally more than USD 10 million invested on a discretionary basis, or more than USD 5 million when managing a risk) may enter a swap only on or subject to the rules of a designated contract market.",
+  "evidence": [
+   {
+    "id": "LEAD-14",
+    "quote": "other than an eligible contract participant, to enter into a swap unless the swap is entered into on, or subject to the rules of, a board of trade designated as a contract market",
+    "url": "https://www.law.cornell.edu/uscode/text/7/2",
+    "page": "research/2026-12-26-qd-landscape/pages/www.law.cornell.edu-056cba2259.txt"
+   },
+   {
+    "id": "SQ1-9",
+    "quote": "an individual who has amounts invested on a discretionary basis, the aggregate of which is in excess of— (I) $10,000,000; or (II) $5,000,000 and who enters into",
+    "url": "https://www.law.cornell.edu/uscode/text/7/1a",
+    "page": "research/2026-12-26-qd-landscape/pages/www.law.cornell.edu-12fde74276.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "A nonlinear machine-learning long-short strategy in US single-stock options (data from 1996 to 2020) kept 0.67% a month after paying the full effective spread, while linear models did not outperform at that cost level.",
+  "evidence": [
+   {
+    "id": "LEAD-12",
+    "quote": "returns of the nonlinear machine learning trading strategy remain sizeable (0.67% per month) even if investors have to pay the",
+    "url": "https://libra.unine.ch/server/api/core/bitstreams/22f02a64-96bf-4bdb-801d-6734fce4f7c7/content",
+    "page": "research/2026-12-26-qd-landscape/pages/libra.unine.ch-966175b7dc.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C14",
+  "claim": "Crypto futures carry has reached up to 60% a year and varies strongly over time, but annualised 90-day bitcoin futures basis on four venues was only 4.1% to 5.1% on 25 November 2026.",
+  "evidence": [
+   {
+    "id": "SQ3-9",
+    "quote": "can become very large (up to 60% p.a.) and varies strongly over time",
+    "url": "https://www.bis.org/publ/work1087.htm",
+    "page": "research/2026-12-26-qd-landscape/pages/www.bis.org-8c85904a6e.txt"
+   },
+   {
+    "id": "SQ3-10",
+    "quote": "90-day contracts on four venues offered annualized returns between 4.1% and 5.1%, down from 5.0% to 6.1% on October 26",
+    "url": "https://www.kucoin.com/blog/us-treasury-yields-surpass-bitcoin-futures-yields-as-btc-basis-trade-loses-appeal-in-november-2026",
+    "page": "research/2026-12-26-qd-landscape/pages/www.kucoin.com-e05debc174.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C15",
+  "claim": "On the event-contract exchange Kalshi, the average return across more than 300,000 contract prices was -22% after fees, and buyers of contracts costing less than 10 cents lost over 60% of their money.",
+  "evidence": [
+   {
+    "id": "LEAD-16",
+    "quote": "Factoring in Kalshi’s fees, the average return across all contracts is minus 22%.",
+    "url": "https://www.ifo.de/DocDL/cesifo1_wp12122.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.ifo.de-c807da5e8a.txt"
+   }
+  ]
+ }
+]

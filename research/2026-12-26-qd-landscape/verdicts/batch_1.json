@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C1",
+    "verdict": "supported",
+    "reason": "SEBI's FY26 profitability study states all four figures for individual traders, and its loss-maker section repeats them (futures as 'about 66%'). These are net-of-cost figures; the gross loss-maker share is 82.1%. The search found no competing figure.",
+    "found": "The share of loss-making individuals declined 3.2 percentage points, to 87.7% in FY26 from 90.9% in FY25. Loss-maker incidence remained substantially higher in options (87.7%) than in futures (66.0%)",
+    "source": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C2",
+    "verdict": "supported",
+    "reason": "Table 5 gives every figure, under the column 'Avg. P&L/Person'. SEBI's prose conflicts with its own table: it calls Rs 51.7 lakh the average loss 'per loss-making trader' and gives the sellers' total as Rs 543 crore. The arithmetic backs the table and the claim: -5,430 lakh / 105 traders = -51.7 lakh, and -5,928 lakh / 4,634 = -1.28 lakh. SEBI also urges caution because the seller group is small.",
+    "found": "Only Options Buyer 4,634 4,167 -5,928 8,842.10 89.9% -1,27,934 ... Majorly Options Seller 105 46 -5,430 4,880.49 43.8% -51,70,985",
+    "source": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C3",
+    "verdict": "partial",
+    "reason": "The count, dates, USD 100-200 and 60th-percentile figures match the paper's introduction, but the claim reads as total losses over the period. Table VII, which gives the percentile figures, reports P&L per trading event (median -95.00 for multiple-event traders, -155.10 for single-event traders). The sample is also accounts at one large futures broker, seen only through end-of-day positions, and the paper does not say the traders are US-based.",
+    "found": "Table VII shows the the distribution of individual event P&Ls. The frst column shows the median event P&L for traders who had multiple distinct trading events.",
+    "source": "https://www.cftc.gov/sites/default/files/2024-02/Retail_Traders_Futures_V2_website_ada.pdf",
+    "suggested_fix": "A CFTC staff paper covering 36,538 retail futures accounts at one large futures broker from February 2021 to November 2022 estimates, from end-of-day positions, that the median trader lost roughly USD 100 to 200 per trading event and that the 60th percentile about broke even."
+  },
+  {
+    "cid": "C4",
+    "verdict": "supported",
+    "reason": "The abstract states the cohort, the 300-day threshold and the 97% figure. It says 'equity futures market'; a search summary of another version of the paper identifies the contract as mini-Ibovespa futures, which is an equity index future. The search found no rebuttal.",
+    "found": "We observe all individuals who began to day trade between 2013 and 2015 in the Brazilian equity futures market, the third in terms of volume in the world, and persisted for at least 300 days: 97% of them lost money",
+    "source": "https://econpapers.repec.org/paper/spawpaper/2019wpecon47.htm",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C5",
+    "verdict": "partial",
+    "reason": "The claim tracks the abstract closely but leaves out the third driver it names (high-implied-volatility options) and the sample period. 'Significantly more profitable' is relative: the paper says retail investors also lost money in aggregate on multi-leg positions, which the claim's contrast with 'losses' obscures.",
+    "found": "However, in the aggregate, retail investors lose in both single- and multi-leg positions.",
+    "source": "https://wp.lancs.ac.uk/fofi2024/files/2024/04/FoFI-2024-146-Leander-Gayda.pdf",
+    "suggested_fix": "In a study of retail S&P 500 same-day option trades from February 2021 to September 2023, losses were attributed to single-leg trades, trades requiring an upfront payment and trades in high-implied-volatility options; multi-leg trades and trades that capture compensation for volatility and jump risks did significantly better, although multi-leg positions still lost money in aggregate."
+  }
+]

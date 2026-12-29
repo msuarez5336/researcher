@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C6",
+    "verdict": "supported",
+    "reason": "Sample period, 74% of days, Sharpe range and 12% of the half-spread all appear in the paper. Note: the paper is a February 2025 working paper covering 43 identified market-maker accounts, and 5.8 to 11.3 are averages under two aggregations (by account and by account-month, options plus futures), not the spread across firms. The 74% is the account-month average; by account it is about 70%.",
+    "found": "OMMs earn positive profits on 74% of days [...] the OMMs in our sample earn 12% of the half-spread on average. Small per-trade profits accumulate over many weakly correlated trades into annualized Sharpe ratios of 5.8 to 11.3",
+    "source": "https://fmai.memberclicks.net/assets/docs/Derivatives2025/Muravyev.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C7",
+    "verdict": "supported",
+    "reason": "The abstract states the median Sharpe ratio, the two-year period and the revenue concentration, and the data section gives August 2010 to August 2012. Note: this is the April 2014 working paper, and it uses 'firm' to mean a trading account.",
+    "found": "This paper studies high frequency trading (HFT) in the E-mini S&P 500 futures contract over a two-year period and finds that revenue is concentrated among a small number of HFT firms [...] the median HFT firm realizes an annualized Sharpe ratio of 4.3 [...] Our data set spans over two years, from the start of August 2010 to the end of August 2012.",
+    "source": "https://www.cftc.gov/idc/groups/public/@economicanalysis/documents/file/oce_riskandreturn0414.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C8",
+    "verdict": "partial",
+    "reason": "The abstract says 'over the past 15 years', but the full paper's traded-option data end in December 2022, so the finding covers roughly 2010 to 2022 and does not show that alphas are still zero up to 2025 or 2026. The paper also says the variance risk premium itself is not zero; only its CAPM alpha has shrunk.",
+    "found": "The dataset for traded options splices together CME futures options for the period 1987–1995 with CBOE SPX options from Optionmetrics for 1996–2022. [...] In the period since 2010, in fact, the alphas of the traded options have converged to zero [...] The results here do not mean that the variance risk premium is zero by the end of the sample.",
+    "source": "https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-17.pdf?sc_lang=en",
+    "suggested_fix": "The CAPM alphas of S&P 500 index options, historically strongly negative for option buyers, became indistinguishable from zero from about 2010 to the end of the sample in December 2022 (Dew-Becker and Giglio, 2025 working paper); the authors stress that a variance risk premium remains, but no larger than its CAPM beta implies."
+  },
+  {
+    "cid": "C9",
+    "verdict": "supported",
+    "reason": "All six figures match the factsheet's metrics table, which runs from January 03, 2007 and is dated as of November 30, 2026. Note: metrics use month-end values, so the drawdowns are month-end drawdowns, and index values before the June 20, 2007 launch may be back-tested.",
+    "found": "Metrics for Indices (From January 03, 2007) [...] Cboe S&P 500 PutWrite Index 7.0% 10.7% -32.7% 0.6 0.5 0.66 [...] S&P 500 Total Return Index 10.6% 15.4% -50.9% 1.0 0.59 0.88 [...] Metrics are calculated using month-end values for total return indices.",
+    "source": "https://cdn.cboe.com/resources/indices/factsheet/CboeGlobalIndices_PUT-Index.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C10",
+    "verdict": "supported",
+    "reason": "The attached quote does not show this, but the same factsheet's calendar-year table does. For 2016 to 2025, PUT returned 7.8, 10.8, -5.9, 13.5, 2.1, 21.8, -7.7, 14.3, 17.8, 9.2 against 12.0, 21.8, -4.4, 31.5, 18.4, 28.7, -18.1, 26.3, 25.0, 17.9 for the S&P 500 TR, so PUT was ahead only in 2022. The cached table layout is scrambled, so years were assigned by sequence; a search excerpt of an earlier edition of the factsheet gives the same order through 2024.",
+    "found": "Calendar Year Returns [...] 6.4% 7.8% 10.8% -5.9% 13.5% 2.1% 21.8% -7.7% 14.3% 17.8% 9.2% [...] 1.4% 12.0% 21.8% -4.4% 31.5% 18.4% 28.7% -18.1% 26.3% 25.0% 17.9%",
+    "source": "https://cdn.cboe.com/resources/indices/factsheet/CboeGlobalIndices_PUT-Index.pdf",
+    "suggested_fix": ""
+  }
+]

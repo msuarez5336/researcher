@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C11",
+    "verdict": "supported",
+    "reason": "Both figures appear in context with the stated periods. The opposing-evidence search found no conflicting drawdown figure. Note that the trailing 12 months to April 2026 begin in May 2025, so they overlap the last month of the drawdown window.",
+    "found": "The SG Trend Index experienced its second largest drawdown since inception in 2000, declining 20.4% from May 2024 through May 2025. | SG Trend Index: +2.85 percent for April (trailing 12 months +24.37 percent)",
+    "source": "https://www.cambridgeassociates.com/insight/does-trend-followings-recent-struggle-signal-that-the-strategy-is-structurally-broken/",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C12",
+    "verdict": "supported",
+    "reason": "7 U.S.C. 2(e) states the restriction, and the individual thresholds match 7 U.S.C. 1a(18)(A)(xi). The $5 million test applies to managing risk on an asset owned or liability incurred (or reasonably likely to be) by the individual, which the claim shortens without changing the meaning.",
+    "found": "It shall be unlawful for any person, other than an eligible contract participant, to enter into a swap unless the swap is entered into on, or subject to the rules of, a board of trade designated as a contract market under section 7 of this title.",
+    "source": "https://www.law.cornell.edu/uscode/text/7/2",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C13",
+    "verdict": "contradicted",
+    "reason": "The paper's introduction does say 0.67% per month at the full effective spread, but its own results table (Table 6, checked on the rendered PDF page) gives 0.591% at 100% of the quoted spread with option costs only and 0.500% with delta-hedging costs added; no 100% row shows 0.67%. With margin requirements added, the 100% return is 0.352% and statistically insignificant (t = 1.29). The part about linear models is supported (0.009%, t = 0.11). Only this working-paper version was checked, not the published RFS article.",
+    "found": "Table 6, Option And Delta-Hedging Costs, 100%: L-En H-L 0.009 (t 0.11); N-En H-L 0.500 (t 2.87). Option Costs, 100%: N-En H-L 0.591 (t 2.79). With Long/Short Margin Requirements, 100%: N-En H-L 0.352 (t 1.29).",
+    "source": "https://libra.unine.ch/server/api/core/bitstreams/22f02a64-96bf-4bdb-801d-6734fce4f7c7/content",
+    "suggested_fix": "In a working-paper version of a study of US single-stock options (data 1996-2020, tested out of sample 2003-2020), a nonlinear machine-learning long-short strategy still returned 0.50% a month after paying 100% of the quoted spread on options and delta-hedges (Table 6; the paper's introduction says 0.67%), while the linear strategy earned about zero; once margin requirements were added, the nonlinear return at that cost level (0.35%) was no longer statistically significant."
+  },
+  {
+    "cid": "C14",
+    "verdict": "supported",
+    "reason": "Both figures appear in context, and the KuCoin post is dated 27 November 2026, which fixes the year. The basis figure is second-hand: KuCoin, a crypto exchange blog, attributes it to OptimistFi, and a search did not find the original. No conflicting figure for that date was found.",
+    "found": "On November 25, 90-day contracts on four venues offered annualized returns between 4.1% and 5.1%, down from 5.0% to 6.1% on October 26, according to OptimistFi.",
+    "source": "https://www.kucoin.com/blog/us-treasury-yields-surpass-bitcoin-futures-yields-as-btc-basis-trade-loses-appeal-in-november-2026",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C15",
+    "verdict": "supported",
+    "reason": "The paper states both figures and the sample (313,972 contract prices). The data run from 2021 through April 2025 and cover only contracts with at least $1,000 volume and a final bid-ask spread of 20c or less, so adding the period would help. A 2026 GWU version of the paper could not be read, so whether its figures differ is unchecked.",
+    "found": "In particular, investors who buy contracts costing less than 10c lose over 60 percent of their money. [...] Factoring in Kalshi's fees, the average return across all contracts is minus 22%.",
+    "source": "https://www.ifo.de/DocDL/cesifo1_wp12122.pdf",
+    "suggested_fix": ""
+  }
+]

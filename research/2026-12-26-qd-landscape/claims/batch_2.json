@@ -1,0 +1,74 @@
+[
+ {
+  "cid": "C6",
+  "claim": "Option market makers on KOSPI 200 options (January 2010 to June 2014) were profitable on 74% of days, with annualised Sharpe ratios of 5.8 to 11.3, while keeping on average 12% of the half-spread.",
+  "evidence": [
+   {
+    "id": "LEAD-6",
+    "quote": "OMMs earn high Sharpe ratios, with positive profits on 74% of days.",
+    "url": "https://fmai.memberclicks.net/assets/docs/Derivatives2025/Muravyev.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/fmai.memberclicks.net-603691af34.txt"
+   },
+   {
+    "id": "LEAD-7",
+    "quote": "Small per-trade profits accumulate over many weakly correlated trades into annualized Sharpe ratios of 5.8 to 11.3",
+    "url": "https://fmai.memberclicks.net/assets/docs/Derivatives2025/Muravyev.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/fmai.memberclicks.net-603691af34.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "The median high-frequency trading firm in E-mini S&P 500 futures had an annualised Sharpe ratio of 4.3 over a two-year sample starting in August 2010, and revenue was concentrated in a small number of firms.",
+  "evidence": [
+   {
+    "id": "LEAD-8",
+    "quote": "While the median HFT firm realizes an annualized Sharpe ratio of 4.3 and a four-factor annualized alpha of 22.02%, revenues persistently and disproportionally accumulate to top performing HFTs",
+    "url": "https://www.cftc.gov/idc/groups/public/@economicanalysis/documents/file/oce_riskandreturn0414.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.cftc.gov-57348467e0.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "The CAPM alphas of S&P 500 index options, historically strongly negative for option buyers, have been indistinguishable from zero over roughly the past 15 years (Dew-Becker and Giglio, 2025 working paper).",
+  "evidence": [
+   {
+    "id": "SQ3-1",
+    "quote": "We document that over the past 15 years, option alphas have become indistinguishable from zero.",
+    "url": "https://ideas.repec.org/p/fip/fedhwp/101806.html",
+    "page": "/home/user/researcher/research/2026-12-26-qd-landscape/pages/ideas.repec.org-77916b9edd.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "From 3 January 2007 to 30 November 2026 the Cboe S&P 500 PutWrite index returned 7.0% a year with a Sharpe ratio of 0.5 and a maximum drawdown of -32.7%, against 10.6%, 0.59 and -50.9% for the S&P 500 total return index.",
+  "evidence": [
+   {
+    "id": "LEAD-9",
+    "quote": "Cboe S&P 500 PutWrite Index 7.0% 10.7% -32.7% 0.6 0.5 0.66",
+    "url": "https://cdn.cboe.com/resources/indices/factsheet/CboeGlobalIndices_PUT-Index.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/cdn.cboe.com-5c63d5a39e.txt"
+   },
+   {
+    "id": "LEAD-10",
+    "quote": "S&P 500 Total Return Index 10.6% 15.4% -50.9% 1.0 0.59 0.88",
+    "url": "https://cdn.cboe.com/resources/indices/factsheet/CboeGlobalIndices_PUT-Index.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/cdn.cboe.com-5c63d5a39e.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C10",
+  "claim": "In the calendar years 2016 to 2025 the Cboe PutWrite index beat the S&P 500 total return index in only one year, 2022.",
+  "evidence": [
+   {
+    "id": "LEAD-9",
+    "quote": "Cboe S&P 500 PutWrite Index 7.0% 10.7% -32.7% 0.6 0.5 0.66",
+    "url": "https://cdn.cboe.com/resources/indices/factsheet/CboeGlobalIndices_PUT-Index.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/cdn.cboe.com-5c63d5a39e.txt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "cid": "C1",
+  "claim": "In India in FY26, 87.7% of individual equity-derivatives traders lost money, against 90.9% in FY25; the loss rate was 87.7% in options and 66.0% in futures.",
+  "evidence": [
+   {
+    "id": "LEAD-1",
+    "quote": "The share of loss-making individuals declined 3.2 percentage points, to 87.7% in FY26 from 90.9% in FY25. Loss-maker incidence remained substantially higher in options (87.7%) than in futures (66.0%)",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.sebi.gov.in-d03f1dc954.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "In SEBI's FY26 sample, 43.8% of 105 mainly-selling option traders lost money against 89.9% of 4,634 pure option buyers, yet the sellers averaged a net result of about -Rs 51.7 lakh per trader against about -Rs 1.28 lakh for the buyers.",
+  "evidence": [
+   {
+    "id": "LEAD-2",
+    "quote": "‘Majorly Options Sellers’ had a relatively lower incidence of losses, but did not make an aggregate profit.",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.sebi.gov.in-86c18aae4c.txt"
+   },
+   {
+    "id": "LEAD-3",
+    "quote": "Majorly Options Seller 105 46 -5,430 4,880.49 43.8% -51,70,985",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.sebi.gov.in-86c18aae4c.txt"
+   },
+   {
+    "id": "LEAD-4",
+    "quote": "Results for the smaller categories, particularly Majorly Options Sellers and Majorly Futures Traders, should be interpreted with caution given the low observation counts",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.sebi.gov.in-86c18aae4c.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "A CFTC staff study of 36,538 US retail futures traders from February 2021 to November 2022 estimates that the median trader lost USD 100 to 200 and that traders at the 60th percentile broke even.",
+  "evidence": [
+   {
+    "id": "LEAD-5",
+    "quote": "The median trader in our sample has estimated losses in the range of $100 - $200 depending on how many events they trade in.",
+    "url": "https://www.cftc.gov/sites/default/files/2024-02/Retail_Traders_Futures_V2_website_ada.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/www.cftc.gov-c4cf433270.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "Among individuals who began day trading Brazilian equity index futures in 2013 to 2015 and persisted for at least 300 days, 97% lost money.",
+  "evidence": [
+   {
+    "id": "SQ2-7",
+    "quote": "persisted for at least 300 days: 97% of them lost money, only 0.4% earned more than a bank teller (US$54 per day), and the top individual earned only US$310 per day with great risk",
+    "url": "https://econpapers.repec.org/paper/spawpaper/2019wpecon47.htm",
+    "page": "research/2026-12-26-qd-landscape/pages/econpapers.repec.org-22bad6dcf6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "Retail investors' losses in S&P 500 same-day options came mainly from single-leg trades and trades paying premium up front, while multi-leg trades and trades collecting volatility and jump premiums were significantly more profitable.",
+  "evidence": [
+   {
+    "id": "LEAD-11",
+    "quote": "In contrast, multi-leg trades and trades that capture the compensation for volatility and jump risks are significantly more profitable.",
+    "url": "https://wp.lancs.ac.uk/fofi2024/files/2024/04/FoFI-2024-146-Leander-Gayda.pdf",
+    "page": "research/2026-12-26-qd-landscape/pages/wp.lancs.ac.uk-ce62b01f3d.txt"
+   }
+  ]
+ }
+]
