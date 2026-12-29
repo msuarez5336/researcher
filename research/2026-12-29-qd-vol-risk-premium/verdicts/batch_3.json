@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C11",
+    "verdict": "supported",
+    "reason": "All four means match Table 3 Panels B1/B2 (bid and ask prices, net margin approach, 109 months, 3 Dec 2010 to 27 Dec 2019). The weekly figures are synthetic monthly returns compounded from weekly ones. No opposing study was found in one search.",
+    "found": "Using the bid-ask spread and the monthly trading scheme, both the at-the-money short straddle and the 5% out-of-the-money short strangle had positive monthly returns, 1.89% and 3.40%, respectively. [...] Using the bid-ask spread and the weekly trading scheme, synthetic monthly returns for both strategies fell—to 0.17% and 2.30%, respectively.",
+    "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C12",
+    "verdict": "supported",
+    "reason": "At midpoints in the monthly scheme the short straddle averaged $8.72 against $4.48 (crash-neutral) and $4.19 (iron butterfly), so about half was lost. Table 3 Panel B2 gives -0.59% and -0.69% a month for the weekly scheme with the full spread. The 'half' figure applies to the monthly scheme.",
+    "found": "On average the insurance feature, however, erodes half of the dollar returns ($4.48 and $4.19) of the (uninsured) short straddle strategy. [...] using the full bid-ask spread, the “crash-neutral” short straddle strategy and the long iron butterfly strategy produce losses on average (-0.59% and -0.69%, respectively).",
+    "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C13",
+    "verdict": "supported",
+    "reason": "The source states the dates, both percentages and the 10-year wording, using the full bid-ask spread. '10-year' is the authors' rounding: the profits accumulated from December 2010, so the span is a little over nine years.",
+    "found": "From February 2020 through May 2020, however, the monthly and weekly trading schemes for the short strangle strategy lost 92% and 81%, respectively, of their past 10-year cumulative profits due to the 2020 Covid-19 Stock Market Crash.",
+    "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C14",
+    "verdict": "supported",
+    "reason": "The text and Table 12 (Strangle N 5%: mean 0.027 without margin calls, -0.010 with them; January 1985 to May 2001) match the claim. The options are on S&P 500 futures, and the figures are before transaction costs. Both cited files are the working paper; the 2009 Journal of Financial Markets version could not be opened, so whether it keeps these numbers is unchecked.",
+    "found": "the portfolio that involves a short position in the near-maturity 5% strangle offers, without margin calls, one of the best risk-return trade-offs with a mean return of 2.7% per month, a Sharpe ratio of 0.474, and a certainty equivalent of 1.8% per month. After adjusting for the margin calls, the portfolio averaged a negative return of -1.0% and a negative CE of -1.6% per month.",
+    "source": "https://www.anderson.ucla.edu/documents/areas/fac/finance/santa_clara_option.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C15",
+    "verdict": "supported",
+    "reason": "Table 10's six put rows show mid-price minus bid-to-ask gaps of 4.0 to 6.9 percentage points a month. The sample for this test is OptionMetrics data from January 1996 to December 2002, not the 1985-2001 futures-option data behind the margin-call result in C14. Both cited files are the working paper; the 2009 journal version could not be opened.",
+    "found": "Mean returns of short-selling positions in puts are 4% to 6.9% lower when transaction costs are considered. For example, in shorting near-maturity 10% OTM puts the difference in average return amounts to 6.9%, which corresponds to a decrease of 0.153 in the Sharpe ratio.",
+    "source": "https://www.anderson.ucla.edu/documents/areas/fac/finance/santa_clara_option.pdf",
+    "suggested_fix": ""
+  }
+]

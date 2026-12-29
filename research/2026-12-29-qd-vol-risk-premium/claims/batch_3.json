@@ -1,0 +1,86 @@
+[
+ {
+  "cid": "C11",
+  "claim": "After the full bid-ask spread and margin, S&P 500 short positions from December 2010 to December 2019 earned less with weekly than with monthly expiries: 0.17% against 1.89% a month for at-the-money straddles and 2.30% against 3.40% for 5% out-of-the-money strangles.",
+  "evidence": [
+   {
+    "id": "LEAD-30",
+    "quote": "the-money short straddle and the 5% out-of-the-money short strangle had positive monthly returns, 1.89% and 3.40%, respectively.",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.efmaefm.org-70b51b282b.txt"
+   },
+   {
+    "id": "LEAD-31",
+    "quote": "both strategies fell—to 0.17% and 2.30%, respectively.",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.efmaefm.org-70b51b282b.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "In the same 2010-2019 study, buying crash insurance took about half of the short straddle's monthly dollar return at mid prices, and in the weekly version the insured straddle and iron butterfly lost money on average after the spread.",
+  "evidence": [
+   {
+    "id": "LEAD-32",
+    "quote": "On average the insurance feature, however, erodes half of the dollar returns ($4.48 and $4.19) of the (uninsured) short straddle strategy.",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.efmaefm.org-70b51b282b.txt"
+   },
+   {
+    "id": "LEAD-33",
+    "quote": "straddle strategy and the long iron butterfly strategy produce losses on average (-0.59% and -0.69%, respectively).",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.efmaefm.org-70b51b282b.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "In the same study, between February and May 2020 the monthly and weekly short strangle strategies lost 92% and 81% of the cumulative profits of the previous ten years.",
+  "evidence": [
+   {
+    "id": "LEAD-34",
+    "quote": "92% and 81%, respectively, of their past 10-year cumulative profits due to the 2020 Covid-19",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2025-Greece/papers/LiandMillerTheta2025.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.efmaefm.org-70b51b282b.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C14",
+  "claim": "Santa-Clara and Saretto find that margin calls turned a portfolio containing a short near-maturity 5% S&P 500 strangle from +2.7% a month to -1.0% a month (1985-2001 data).",
+  "evidence": [
+   {
+    "id": "LEAD-36",
+    "quote": "After adjusting for the margin calls, the portfolio averaged a negative return of -1.0% and a negative CE of -1.6% per month.",
+    "url": "https://www.anderson.ucla.edu/documents/areas/fac/finance/santa_clara_option.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.anderson.ucla.edu-9e9ea749e0.txt"
+   },
+   {
+    "id": "SQ6-4",
+    "quote": "a mean return of 2.7% per month, a Sharpe ratio of 0.474, and a certainty equivalent of 1.8% per month. After adjusting for the margin calls, the portfolio averaged a negative return of -1.0%",
+    "url": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/escholarship.org-f856152cc3.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C15",
+  "claim": "Santa-Clara and Saretto find that paying the bid-ask spread lowered the average monthly return on short S&P 500 puts by 4 to 6.9 percentage points in their sample.",
+  "evidence": [
+   {
+    "id": "SQ2-1",
+    "quote": "Mean returns of short-selling positions in puts are 4% to 6.9% lower when transaction costs are considered.",
+    "url": "https://www.anderson.ucla.edu/documents/areas/fac/finance/santa_clara_option.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.anderson.ucla.edu-9e9ea749e0.txt"
+   },
+   {
+    "id": "SQ6-3",
+    "quote": "For example, in shorting near-maturity 10% OTM puts the diﬀerence in average return amounts to 6.9%, which corresponds to a decrease of 0.153 in the Sharpe ratio.",
+    "url": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/escholarship.org-f856152cc3.txt"
+   }
+  ]
+ }
+]

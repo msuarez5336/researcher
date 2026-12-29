@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C6",
+    "verdict": "supported",
+    "reason": "Recomputed independently from the downloaded PUT, S&P 500 TR and 13-week bill series (204 months, 2010-01 to 2026-12-28): CAGR 8.09%, Sharpe 0.710, equal-volatility mix 9.83%, CAPM alpha -0.44% (HAC t -0.30). Using BIL instead of the bill yield gives 9.79% and -0.40%, so the result does not depend on the cash proxy. Citation note: the benchmark and bill series come from Yahoo (^SP500TR, ^IRX), not from the cited Cboe URL.",
+    "found": "PUT,2010-01 to 2026,2010-01,2026-12,0.0809,0.0952,0.7098,0.1386,0.143,0.879,0.5737,-0.0044,-0.3014",
+    "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PUT_History.csv",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C7",
+    "verdict": "supported",
+    "reason": "Recomputed independently from the downloaded data (204 months, 2010-01 to 2026-12-28): CAGR 4.54%, CAPM alpha -3.20% a year, HAC t -2.35; with BIL as cash, -3.15% and t -2.31. Citation note: the benchmark and bill series come from Yahoo, not from the cited Cboe URL.",
+    "found": "WPUT,2010-01 to 2026,2010-01,2026-12,0.0454,0.0881,0.3796,0.1386,0.143,0.879,0.521,-0.032,-2.3508",
+    "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/WPUT_History.csv",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C8",
+    "verdict": "supported",
+    "reason": "Recomputed independently (204 months, 2010-01 to 2026-12-28): CNDR 0.29% a year, BFLY -3.24% a year, Treasury bills 1.50% (13-week yield) or 1.38% (BIL ETF). The Cboe methodology documents price CNDR and BFLY options at the average of bid and ask, consistent with 'before trading costs'.",
+    "found": "CNDR,2010-01 to 2026,2010-01,2026-12,0.0029,0.0662,-0.1485 ; BFLY,2010-01 to 2026,2010-01,2026-12,-0.0324,0.1146,-0.359",
+    "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/CNDR_History.csv",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C9",
+    "verdict": "supported",
+    "reason": "Recomputed independently from dividend-adjusted fund closes: WTPI 7.84% against 10.89% (130 months from 2016-03), GATEX 5.54% against 7.34% (204 months from 2010-01). An SEC filing confirms WTPI was formerly PUTW. Citation defect to fix: the cited SPX_History.csv holds no fund data; the inputs are Yahoo Finance adjusted closes for WTPI, GATEX and SPY. The same SEC filing says the fund also changed its principal investment strategies in April 2025, so the record spans two put-write strategies.",
+    "found": "WTPI,SPY,2016-03,2026-12,0.0784,0.0993,0.5794,0.1502,0.1492,0.8618,0.6021,-0.0199,-1.0703,0.052,2.5218,0.4365,0.7894,0.6652,0.1089 ; GATEX 2010 on,SPY,2010-01,2026-12,0.0554,0.0668,0.6211,0.1375,0.1428,0.873,0.4475,-0.0144,-2.7235,0.0161,2.304,0.3766,0.5327,0.4675,0.0734",
+    "source": "https://www.sec.gov/Archives/edgar/data/1350487/000121465925005428/z43251497.htm (name change); figures from /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/funds.csv",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C10",
+    "verdict": "partial",
+    "reason": "The numbers, period, sample of 99 and both findings are on the page, and AQR's May 2025 follow-up gives similar results (70% worse on both measures). Two descriptors are not in the source: it never says the funds are US funds (only USD-denominated returns in three Morningstar options categories), and it does not call AQR a competitor (it only recommends 'other alternatives' to these funds). 'That mix' is also a separate beta-matched benchmark for each fund, and 'more risk' means a worse maximum drawdown.",
+    "found": "The universe used is all funds in the Morningstar Equity Hedged (Global Category Options Trading), Defined Outcome, or Derivative Income categories with returns available from January 1, 2020, to January 31, 2025. There are 99 funds meeting these criteria as of January 31, 2025.",
+    "source": "https://www.aqr.com/Insights/Perspectives/Rebuffed-A-Closer-Look-at-Options-Based-Strategies?aqrPDF=1",
+    "suggested_fix": "Of 99 options-based funds in three Morningstar categories with records from January 2020 to January 2025, AQR, an asset manager that argues for other alternatives instead, found that more than two thirds delivered lower returns with more risk (a worse maximum drawdown) than a mix of the S&P 500 and T-bills matched to each fund's equity beta, and 81% had worse drawdowns than that mix."
+  }
+]

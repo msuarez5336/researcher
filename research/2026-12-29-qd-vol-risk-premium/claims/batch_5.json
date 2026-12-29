@@ -1,0 +1,76 @@
+[
+ {
+  "cid": "C21",
+  "claim": "From Cboe index records for 2010-2026, adding a one-month 5% out-of-the-money put to an at-the-money put seller gave up about half of the excess return and cut the worst month-end drawdown from about -21% to about -10%.",
+  "evidence": [
+   {
+    "id": "LEAD-13",
+    "quote": "share_of_excess_given_up,0.5142,0.5205,0.7863,0.8524,0.7146",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PPUT_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/wings.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C22",
+  "claim": "Harvey and co-authors (Man Group) find that continuously holding short-dated S&P 500 puts cost more than 7% a year from 1985 to 2018.",
+  "evidence": [
+   {
+    "id": "SQ4-5",
+    "quote": "than 7% per year. A strategy that passively holds US",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P140_The_best_of.pdf",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/people.duke.edu-5789727d32.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C23",
+  "claim": "AQR's authors find trend following a generally stronger tail hedge than puts, except for investors focused on fast drawdowns, and a separate AQR paper finds puts usually reduce drawdowns less effectively than holding less equity.",
+  "evidence": [
+   {
+    "id": "SQ4-1",
+    "quote": "Unfortunately, in the typical use case, put options are quite ineffective at reducing drawdowns versus the simple alternative of statically reducing exposure to the underlying asset.",
+    "url": "https://www.aqr.com/Insights/Research/White-Papers/Pathetic-Protection-The-Elusive-Benefits-of-Protective-Puts?aqrPDF=1",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/www.aqr.com-98855d7712.txt"
+   },
+   {
+    "id": "SQ4-3",
+    "quote": "In the end, we find a generally stronger case for Trend than for Put, except for investors who focus primarily on fast market drawdowns.",
+    "url": "https://www.Aqr.Com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/www.Aqr.Com-e24b28a3ef.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C24",
+  "claim": "The CFTC alleged that LJM, an option-selling manager, lost over 80% on 5 and 6 February 2018.",
+  "evidence": [
+   {
+    "id": "SQ4-9",
+    "quote": "on February 5 and 6, 2018, LJM’s portfolios suffered large trading losses (over 80%) when the Chicago Board Options Exchange’s Volatility Index (VIX) spiked over 20 points",
+    "url": "https://www.cftc.gov/PressRoom/PressReleases/8392-21",
+    "page": "research/2026-12-29-qd-vol-risk-premium/pages/www.cftc.gov-8e9a185a99.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C25",
+  "claim": "The Cboe PUT index fell 28.9% in February and March 2020 and took 322 days from its peak to recover, and the back-filled 2% out-of-the-money put-write index PUTY fell 29.8% on 19 October 1987 against 20.5% for the S&P 500.",
+  "evidence": [
+   {
+    "id": "LEAD-17",
+    "quote": "Mar 2020,PUT,2020-02-20,2020-03-23,-0.2893,2021-01-07,322.0,2020-03-16,-0.1146",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PUT_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/events.csv"
+   },
+   {
+    "id": "LEAD-18",
+    "quote": "Oct 1987,PUTY,1987-08-25,1987-10-19,-0.4057,1989-09-18,755.0,1987-10-19,-0.2985",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PUTY_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/events.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ }
+]

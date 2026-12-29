@@ -1,0 +1,90 @@
+[
+ {
+  "cid": "C6",
+  "claim": "From January 2010 to December 2026 the Cboe PUT index returned 8.1% a year (Sharpe 0.71, before trading costs) against 9.8% for an S&P 500 and T-bill mix of the same volatility; its CAPM alpha was -0.4% a year and not significant.",
+  "evidence": [
+   {
+    "id": "LEAD-7",
+    "quote": "PUT,2010-01 to 2026,2010-01,2026-12,0.0809,0.0952,0.7098,0.1386,0.143,0.879,0.5737,-0.0044,-0.3014,0.0665,3.7295,0.4088,0.772,0.6661,0.0983,0.087,0.8625,0.1222,-0.2893,2020-02-20,2020-03-23,2021-01-07,-0.3379,-1.178,-0.1342",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/PUT_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/strategies.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C7",
+  "claim": "The weekly Cboe put-write index WPUT returned 4.5% a year from 2010 to 2026 with a CAPM alpha of -3.2% a year (t about -2.4), before trading costs.",
+  "evidence": [
+   {
+    "id": "LEAD-9",
+    "quote": "WPUT,2010-01 to 2026,2010-01,2026-12,0.0454,0.0881,0.3796,0.1386,0.143,0.879,0.521,-0.032,-2.3508,0.0264,1.4919,0.3852,0.6843,0.616,0.0922,0.0805,0.7929,0.1138,-0.2592,2018-01-25,2020-03-23,2021-09-01,-0.3379,-1.2954,-0.1028",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/WPUT_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/strategies.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C8",
+  "claim": "The Cboe iron condor index CNDR returned 0.3% a year from 2010 to 2026 before trading costs, less than Treasury bills, and the iron butterfly index BFLY lost 3.2% a year.",
+  "evidence": [
+   {
+    "id": "LEAD-10",
+    "quote": "CNDR,2010-01 to 2026,2010-01,2026-12,0.0029,0.0662,-0.1485,0.1386,0.143,0.879,0.0759,-0.0194,-1.0458,0.064,2.7151,-0.118,0.3091,0.463,0.0733,0.0247,0.7893,0.1133,-0.1972,2010-03-04,2020-06-26,2026-03-04,-0.3379,-1.473,-0.0794",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/CNDR_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/strategies.csv"
+   },
+   {
+    "id": "LEAD-11",
+    "quote": "BFLY,2010-01 to 2026,2010-01,2026-12,-0.0324,0.1146,-0.359,0.1386,0.143,0.879,0.0374,-0.046,-1.605,0.0843,1.9878,-0.2654,0.4016,0.8018,0.1148,0.0198,2.4661,0.2965,-0.5451,2010-01-04,2024-07-16,None,-0.3379,0.0495,-0.0858",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/BFLY_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/strategies.csv"
+   },
+   {
+    "id": "SQ2-10",
+    "quote": "At the average of the last bid-ask quote of the",
+    "url": "https://cdn.cboe.com/resources/indices/governance/CNDR_Methodology.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/cdn.cboe.com-6bbbd1e87d.txt"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C9",
+  "claim": "Net of fund fees, the WisdomTree put-write fund (WTPI, formerly PUTW) returned 7.8% a year from March 2016 to December 2026 against 10.9% for an equal-volatility SPY and T-bill mix, and the Gateway fund GATEX returned 5.5% against 7.3% from 2010 to 2026.",
+  "evidence": [
+   {
+    "id": "LEAD-15",
+    "quote": "WTPI,SPY,2016-03,2026-12,0.0784,0.0993,0.5794,0.1502,0.1492,0.8618,0.6021,-0.0199,-1.0703,0.052,2.5218,0.4365,0.7894,0.6652,0.1089,0.101,0.8727,0.1346,-0.284,2020-02-21,2020-03-23,2021-01-08,-0.3372,-1.3672,-0.1312",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/funds.csv"
+   },
+   {
+    "id": "LEAD-16",
+    "quote": "GATEX 2010 on,SPY,2010-01,2026-12,0.0554,0.0668,0.6211,0.1375,0.1428,0.873,0.4475,-0.0144,-2.7235,0.0161,2.304,0.3766,0.5327,0.4675,0.0734,0.0709,0.6632,0.0973,-0.1639,2022-01-03,2022-09-30,2023-12-26,-0.3372,-0.58,-0.0588",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/funds.csv"
+   }
+  ],
+  "note": "The evidence is a row of a calculation output. Check it against the CSV header, the code in /home/user/researcher/research/2026-12-29-qd-vol-risk-premium/calc/vrp_calc.py (method) and the downloaded data in /tmp/claude-0/s/860148502544/scratchpad/d2. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently; do not modify any file in calc/."
+ },
+ {
+  "cid": "C10",
+  "claim": "Of 99 US options-based funds with records from January 2020 to January 2025, AQR (a competitor) found that more than two thirds delivered lower returns with more risk than a mix of passive equities and T-bills, and 81% had worse drawdowns than that mix.",
+  "evidence": [
+   {
+    "id": "SQ2-13",
+    "quote": "more than two thirds of all funds deliver lower returns with more risk than a simple combination of passive equities and T-Bills",
+    "url": "https://www.aqr.com/Insights/Perspectives/Rebuffed-A-Closer-Look-at-Options-Based-Strategies?aqrPDF=1",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.aqr.com-5483729341.txt"
+   },
+   {
+    "id": "SQ2-14",
+    "quote": "81% have worse drawdowns than the simple “passive equity plus cash” combination",
+    "url": "https://www.aqr.com/Insights/Perspectives/Rebuffed-A-Closer-Look-at-Options-Based-Strategies?aqrPDF=1",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-risk-premium/pages/www.aqr.com-5483729341.txt"
+   }
+  ]
+ }
+]
