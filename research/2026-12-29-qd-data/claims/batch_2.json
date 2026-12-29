@@ -1,0 +1,104 @@
+[
+ {
+  "cid": "C6",
+  "claim": "Databento covers all CME Globex futures and options on futures from June 2010, and sells their settlement prices and open interest (its statistics schema) at USD 1 per GB of historical data.",
+  "evidence": [
+   {
+    "id": "LEAD-4",
+    "quote": "statistics: historical 1 USD per GB",
+    "url": "https://databento.com/datasets/GLBX.MDP3",
+    "page": "research/2026-12-29-qd-data/pages/extract-db-prices.txt"
+   },
+   {
+    "id": "LEAD-5",
+    "quote": "statistics: start 2010-06-06",
+    "url": "https://databento.com/datasets/GLBX.MDP3",
+    "page": "research/2026-12-29-qd-data/pages/extract-db-prices.txt"
+   },
+   {
+    "id": "LEAD-35",
+    "quote": "Databento provides full coverage of all futures and options on futures beginning in June 2010.",
+    "url": "https://databento.com/docs/venues-and-datasets/glbx-mdp3",
+    "page": "research/2026-12-29-qd-data/pages/databento.com-0991f617ce.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "Norgate Data's futures package costs USD 270 for 12 months and supplies individual contracts plus continuous series that are either unadjusted or arithmetically back-adjusted, with history to about 1980.",
+  "evidence": [
+   {
+    "id": "LEAD-1",
+    "quote": "12 months = USD 270",
+    "url": "https://norgatedata.com/futurespackage.php",
+    "page": "research/2026-12-29-qd-data/pages/norgatedata.com-37aa3562fc.txt"
+   },
+   {
+    "id": "SQ2-8",
+    "quote": "Along with individual futures contracts, the service provides spot-month continuous contracts in 2 forms - unadjusted and back-adjusted. Back-adjustment is calculated arithmetically.",
+    "url": "https://norgatedata.com/futurespackage.php",
+    "page": "research/2026-12-29-qd-data/pages/norgatedata.com-37aa3562fc.txt"
+   },
+   {
+    "id": "SQ2-9",
+    "quote": "Historical data extends back to around 1980 or to the first day of trading in a market (with a few exceptions).",
+    "url": "https://norgatedata.com/futurespackage.php",
+    "page": "research/2026-12-29-qd-data/pages/norgatedata.com-37aa3562fc.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "Cboe publishes free VIX futures price files for individual contracts back to 2004, and prices in those files fall by a factor of ten between 23 and 26 March 2007 because of a change in quoting scale.",
+  "evidence": [
+   {
+    "id": "LEAD-18",
+    "quote": "3/26/2004,K (May 04),212.4,212.5,202.7,202.7,203.2,0,216,0,144",
+    "url": "https://cdn.cboe.com/resources/futures/archive/volume-and-price/CFE_K04_VX.csv",
+    "page": "research/2026-12-29-qd-data/pages/cdn.cboe.com-315b161cd4.txt"
+   },
+   {
+    "id": "LEAD-19",
+    "quote": "03/26/2007,K (May 07),13.80,14.30,13.70,13.80,13.79,-0.80,490,0,20141",
+    "url": "https://www.cboe.com/us/futures/market_statistics/historical_data/",
+    "page": "research/2026-12-29-qd-data/pages/extract-vx-check.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "Databento's CME Standard plan costs new customers USD 199 a month since 22 June 2026, up from USD 179.",
+  "evidence": [
+   {
+    "id": "LEAD-2",
+    "quote": "On Monday, June 22, 2026, we're updating pricing for some of our subscription plans.",
+    "url": "https://databento.com/blog/updates-to-subscription-pricing",
+    "page": "research/2026-12-29-qd-data/pages/databento.com-e3b0f364b0.txt"
+   },
+   {
+    "id": "LEAD-3",
+    "quote": "CME Globex MDP 3.0: $199",
+    "url": "https://databento.com/blog/updates-to-subscription-pricing",
+    "page": "research/2026-12-29-qd-data/pages/databento.com-e3b0f364b0.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C10",
+  "claim": "Databento's one-minute OPRA option quotes (cbbo-1m) start on 2013-04-01 and cost USD 2 per GB of historical data.",
+  "evidence": [
+   {
+    "id": "LEAD-6",
+    "quote": "cbbo-1m: historical 2 USD per GB",
+    "url": "https://databento.com/datasets/OPRA.PILLAR",
+    "page": "research/2026-12-29-qd-data/pages/extract-dbo-prices.txt"
+   },
+   {
+    "id": "LEAD-7",
+    "quote": "cbbo-1m: start 2013-04-01",
+    "url": "https://databento.com/datasets/OPRA.PILLAR",
+    "page": "research/2026-12-29-qd-data/pages/extract-dbo-prices.txt"
+   }
+  ]
+ }
+]
