@@ -1,0 +1,88 @@
+[
+ {
+  "cid": "C11",
+  "claim": "For US equity options in 2005-2018, average daily delta-hedged and straddle returns computed from mid-quotes at 10am, 11am or 12pm are more than 100, 90 or 70 basis points lower than those computed from 4pm closing mid-quotes.",
+  "evidence": [
+   {
+    "id": "SQ3-4",
+    "quote": "computed for example using 10am, 11am or 12 pm mid-quotes are more than 100 bps, 90 bps, or 70 bps respectively lower compared to those obtained with conventionally used 4pm closing mid-quotes",
+    "url": "https://ruslangoyenko.com/wp-content/uploads/2020/05/Option-Returns-MAY-24-2020.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/ruslangoyenko.com-23bae23808.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "Filtering option trades on prices known only at the exit date inflated reported Sharpe ratios of published stock-option strategies from about 0.5 to above 5, according to a later paper citing Duarte et al.; another paper cites the same authors as finding the bias negligible for liquid at-the-money options.",
+  "evidence": [
+   {
+    "id": "SQ5-3",
+    "quote": "where ex-post sample filters selectively remove the worst-performing observations and inflate reported Sharpe ratios from 0.5 to above 5.",
+    "url": "https://arxiv.org/pdf/2604.07880",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/arxiv.org-ec432aa44b.txt"
+   },
+   {
+    "id": "SQ5-4",
+    "quote": "In essence, the filters applied to option prices at the date of the strategy exit are correlated with strategy returns.",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2024-Lisbon/papers/OptionTC_Names.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/www.efmaefm.org-00208561cc.txt"
+   },
+   {
+    "id": "SQ5-10",
+    "quote": "et al. (2024) demonstrate that this bias is negligible when examining liquid at-the-money (ATM) options.",
+    "url": "https://www.fma.org/assets/docs/Derivatives2025/Molnar.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/www.fma.org-9f8db36547.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "Pricing a monthly at-the-money S&P 500 put-write with Black-Scholes at the VIX, instead of using the Cboe PUT index's real option prices, raised the return from 7.0% to 11.2% a year in February 2007 to December 2026 and turned an alpha of -0.2% a year into 3.7% (t 2.4).",
+  "evidence": [
+   {
+    "id": "LEAD-21",
+    "quote": "\"Cboe PUT, real quotes\",2007-02,239,0.07,0.484,-0.002,-0.155,-0.328,1.0",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/modelled_put.csv"
+   },
+   {
+    "id": "LEAD-22",
+    "quote": "Model: at-the-money volatility = VIX,2007-02,239,0.112,0.796,0.037,2.412,-0.299,0.98",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/modelled_put.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/backtest_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C14",
+  "claim": "For US stock options bought at the money and closed after one month (September 2003 to December 2021), the average quoted spread was 24% at entry and 57% at exit.",
+  "evidence": [
+   {
+    "id": "SQ5-8",
+    "quote": "average spread at entry is 24% while the average spread at exit is 57%. This is because at",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2024-Lisbon/papers/OptionTC_Names.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/www.efmaefm.org-00208561cc.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C15",
+  "claim": "Running the Cboe PUT index strategy at five times capital instead of fully collateralised in 2010-2026, rebalanced daily and without costs, raised the return from 8.1% to 18.8% a year, lowered the Sharpe ratio from 0.71 to 0.62 and deepened the worst drawdown from -29% to -93%.",
+  "evidence": [
+   {
+    "id": "LEAD-17",
+    "quote": "Cboe PUT,2010-01,1,0.0811,0.7098,-0.2893,-0.1146,0.0069",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/leverage.csv"
+   },
+   {
+    "id": "LEAD-20",
+    "quote": "Cboe PUT,2010-01,5,0.1876,0.6225,-0.9281,-0.5732,0.0273",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/leverage.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/backtest_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ }
+]

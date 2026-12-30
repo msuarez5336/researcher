@@ -1,0 +1,187 @@
+[
+ {
+  "cid": "C16",
+  "claim": "In simulation, with 10 independent rules and 10 years of daily data, requiring a deflated Sharpe ratio above 0.95 passes a rule with a true Sharpe ratio of 1 only about 17% of the time, against about 72% for a threshold set to an exact 5% error rate; it passes no-edge rules in under 0.1% of cases.",
+  "evidence": [
+   {
+    "id": "LEAD-69",
+    "quote": "10,10,0.0,0.0,0.052",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/dsr_power.csv"
+   },
+   {
+    "id": "LEAD-70",
+    "quote": "10,10,1.0,0.171,0.717",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/dsr_power.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/dsr_power.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C17",
+  "claim": "The best of 288 filter variants for shorting the front VIX future had a Sharpe ratio of 1.05 in 2012-2017 and 0.07 in 2018-2026, and its probabilistic Sharpe ratio for 2012-2017, computed as if it were the only variant tried, was 99%.",
+  "evidence": [
+   {
+    "id": "LEAD-36",
+    "quote": "2012-01-01 to 2017-12-31,2018-01-01 to 2026-12-31,288,1.048,0.067,0.649,-0.199,0.903,0.632,0.592,0.993,0.706,0.79,\"(0.02, 99, 0, 1)\",0.272,0.648,0.235",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/trials.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/backtest_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C18",
+  "claim": "Eight walk-forward tests over those 288 variants (retrained yearly on 1, 2, 3 or 5 years, picking by Sharpe ratio or mean) all had positive Sharpe ratios in 2013-2017, between 0.30 and 0.77, and all had negative ones in 2018-2026.",
+  "evidence": [
+   {
+    "id": "LEAD-39",
+    "quote": "1,sharpe,2013-2017,0.534,1.271,0.059,-0.148",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-40",
+    "quote": "1,sharpe,2018-2026,-0.231,0.632,-0.037,-0.543",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-41",
+    "quote": "1,mean,2013-2017,0.613,1.271,0.081,-0.208",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-42",
+    "quote": "1,mean,2018-2026,-0.173,0.632,-0.03,-0.494",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-43",
+    "quote": "2,sharpe,2013-2017,0.651,1.271,0.072,-0.139",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-44",
+    "quote": "2,sharpe,2018-2026,-0.176,0.632,-0.031,-0.442",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-45",
+    "quote": "2,mean,2013-2017,0.295,1.271,0.042,-0.251",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-46",
+    "quote": "2,mean,2018-2026,-0.064,0.632,-0.012,-0.447",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-47",
+    "quote": "3,sharpe,2013-2017,0.342,1.271,0.04,-0.225",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-48",
+    "quote": "3,sharpe,2018-2026,-0.103,0.632,-0.011,-0.23",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-49",
+    "quote": "3,mean,2013-2017,0.539,1.271,0.076,-0.176",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-50",
+    "quote": "3,mean,2018-2026,-0.014,0.632,-0.003,-0.5",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-51",
+    "quote": "5,sharpe,2013-2017,0.527,1.271,0.082,-0.245",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-52",
+    "quote": "5,sharpe,2018-2026,-0.179,0.632,-0.024,-0.383",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-53",
+    "quote": "5,mean,2013-2017,0.767,1.271,0.135,-0.256",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   },
+   {
+    "id": "LEAD-54",
+    "quote": "5,mean,2018-2026,-0.143,0.632,-0.026,-0.459",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/walkforward.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/backtest_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C19",
+  "claim": "Cboe's covered-call index BXM had a Sharpe ratio of 1.19 in 2003-2007 and 0.02 in 2003-2008. In 2007-2026, 44% of rolling five-year windows of the Cboe PUT index contained no month worse than half its worst month.",
+  "evidence": [
+   {
+    "id": "LEAD-6",
+    "quote": "Cboe BXM,2003-01,2007-12,60,1.188,1.108,2.656,0.018,1.532,0.83,-0.025,0.998",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/crash_free.csv"
+   },
+   {
+    "id": "LEAD-7",
+    "quote": "Cboe BXM,2003-01,2008-12,72,0.024,0.043,0.06,-0.001,-0.085,-2.421,-0.151,0.523",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/crash_free.csv"
+   },
+   {
+    "id": "LEAD-9",
+    "quote": "Cboe PUT,2007-01,240,5,181,-0.177,0.442,0.575,0.325,1.287",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/windows.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/backtest_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C20",
+  "claim": "A strategy with a true yearly Sharpe ratio of 0.27 needs about 55 years of data for its expected t-statistic to reach 2, one with 0.40 needs 25 years, and one with 1.0 needs 4 years.",
+  "evidence": [
+   {
+    "id": "LEAD-31",
+    "quote": "0.27,Commodity carry since 2010 (R10),54.9,123.5,110.8,202.4",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/power.csv"
+   },
+   {
+    "id": "LEAD-32",
+    "quote": "0.4,Trend since 2010 (R10),25.0,56.2,50.5,92.2",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/power.csv"
+   },
+   {
+    "id": "LEAD-34",
+    "quote": "1.0,,4.0,9.0,8.1,14.8",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/power.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/backtest_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ }
+]

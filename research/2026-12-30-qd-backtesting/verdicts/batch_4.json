@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C16",
+  "verdict": "supported",
+  "reason": "Rows match dsr_power.csv, and an independent simulation (100,000-200,000 draws) gives 17.0% for the deflated Sharpe ratio, 71.7-72.1% for the exact 5% threshold and 0.05% for no-edge rules. Setup the sentence leaves unstated: exactly one of the ten rules has the edge (the other nine have zero), returns are Normal, the 5% is a family-wise rate for the best of ten, and a pass requires the true rule to rank first.",
+  "found": "10,10,1.0,0.171,0.717 ; 10,10,0.0,0.0,0.052",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C17",
+  "verdict": "supported",
+  "reason": "An independently written VIX-futures loader and backtest gives 1.048 in 2012-2017, 0.067 in 2018-2026 and a single-trial probabilistic Sharpe ratio of 0.993. Setup: 25% of capital, 0.03 points cost per side, data to 2026-12-28; 275 of the 288 variants have distinct return series, and a few settings apply no filter.",
+  "found": "2012-01-01 to 2017-12-31,2018-01-01 to 2026-12-31,288,1.048,0.067,0.649,-0.199,0.903,0.632,0.592,0.993,0.706,0.79,\"(0.02, 99, 0, 1)\",0.272,0.648,0.235",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C18",
+  "verdict": "supported",
+  "reason": "All 16 Sharpe ratios were reproduced by an independent implementation: 2013-2017 runs from 0.2955 (2 years, mean) to 0.767 (5 years, mean), and 2018-2026 from -0.231 to -0.014, all negative. The 2018-2026 value for 3 years, mean is close to zero (-0.014).",
+  "found": "2,mean,2013-2017,0.295,1.271,0.042,-0.251 ; 5,mean,2013-2017,0.767,1.271,0.135,-0.256 ; 3,mean,2018-2026,-0.014,0.632,-0.003,-0.5",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C19",
+  "verdict": "supported",
+  "reason": "Recomputed from the Cboe index files and T-bill yields: BXM 1.188 and 0.024; PUT share 44% (80 of 181 windows in the CSV; 44.4% of 180 windows in the recomputation, which drops January 2007 because PUT.csv has no December 2006 values). Sharpe ratios and months are monthly returns above T-bills, and 'its worst month' is October 2008 (-17.7%).",
+  "found": "Cboe BXM,2003-01,2007-12,60,1.188 ; Cboe BXM,2003-01,2008-12,72,0.024 ; Cboe PUT,2007-01,240,5,181,-0.177,0.442",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C20",
+  "verdict": "supported",
+  "reason": "The arithmetic holds: expected t is about Sharpe times the square root of years, so years = (2/Sharpe)^2 = 54.9, 25.0 and 4.0. This is a formula result, not derived from the cited Cboe data URL.",
+  "found": "0.27,Commodity carry since 2010 (R10),54.9 ; 0.4,Trend since 2010 (R10),25.0 ; 1.0,,4.0",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ }
+]

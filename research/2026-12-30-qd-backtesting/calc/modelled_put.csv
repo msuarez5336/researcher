@@ -1,0 +1,9 @@
+series,start,months,cagr,sharpe,alpha,t_alpha,maxdd,corr_with_put
+"Cboe PUT, real quotes",2007-02,239,0.07,0.484,-0.002,-0.155,-0.328,1.0
+Model: at-the-money volatility = VIX,2007-02,239,0.112,0.796,0.037,2.412,-0.299,0.98
+Model: at-the-money volatility = VIX-2,2007-02,239,0.082,0.575,0.01,0.631,-0.31,0.98
+Model: at-the-money volatility = VIX-4,2007-02,239,0.052,0.354,-0.018,-1.151,-0.326,0.98
+"Cboe PUT, real quotes",2010-01,204,0.081,0.616,-0.007,-0.448,-0.278,1.0
+Model: at-the-money volatility = VIX,2010-01,204,0.122,0.952,0.032,1.736,-0.289,0.981
+Model: at-the-money volatility = VIX-2,2010-01,204,0.092,0.708,0.004,0.23,-0.291,0.981
+Model: at-the-money volatility = VIX-4,2010-01,204,0.062,0.465,-0.023,-1.277,-0.294,0.981

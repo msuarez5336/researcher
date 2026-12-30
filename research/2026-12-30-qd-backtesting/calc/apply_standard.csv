@@ -1,0 +1,10 @@
+trade,start,end,months,sharpe,skew,kurtosis,psr_above_zero,trials,trials_counted,sharpe_expected_by_luck,deflated_sharpe,psr_above_spx,min_track_record_years
+"Short SPX, long NDX",2010-01,2026-10,202,0.959,-0.217,11.029,1.0,12,without the long-only single-stock leg,0.622,0.891,0.559,29.867
+"Short SPX, long NDX",2010-01,2026-10,202,0.959,-0.217,11.029,1.0,13,all trades tried,0.873,0.624,0.559,450.709
+"Short SPX, long NDX",2010-01,2026-10,202,0.959,-0.217,11.029,1.0,26,both directions counted,1.032,0.396,0.559,inf
+"Short SPX, long NDX",2010-01,2019-12,120,0.812,1.055,8.711,0.997,12,without the long-only single-stock leg,0.622,0.741,,64.365
+"Short SPX, long NDX",2010-01,2019-12,120,0.812,1.055,8.711,0.997,13,all trades tried,0.873,0.419,,inf
+"Short SPX, long NDX",2010-01,2019-12,120,0.812,1.055,8.711,0.997,26,both directions counted,1.032,0.228,,inf
+"Short SPX, long NDX",2020-01,2026-10,82,1.157,-0.82,9.66,0.993,12,without the long-only single-stock leg,0.622,0.871,0.854,14.397
+"Short SPX, long NDX",2020-01,2026-10,82,1.157,-0.82,9.66,0.993,13,all trades tried,0.873,0.726,0.854,50.696
+"Short SPX, long NDX",2020-01,2026-10,82,1.157,-0.82,9.66,0.993,26,both directions counted,1.032,0.605,0.854,259.98

@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C6",
+  "verdict": "partial",
+  "reason": "The figures, period and nine-of-twelve count match Table 12, but +2.7% and -1.0% are returns of an in-sample-optimised portfolio (5.6% of wealth short the strangle, 6.8% in the market, the rest risk-free), not of the short strangle itself, which averaged 39.8% a month in Table 3. The result also assumes the investor cannot borrow to meet margin calls, and it comes from a November 2004 draft; the published 2009 version could not be read.",
+  "found": "For example, the portfolio that involves a short position in the near-maturity 5% strangle offers, without margin calls, one of the best risk-return trade-offs with a mean return of 2.7% per month, a Sharpe ratio of 0.474 ... After adjusting for the margin calls, the portfolio averaged a negative return of -1.0%",
+  "source": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+  "suggested_fix": "In a 2004 working paper on S&P 500 futures options from January 1985 to May 2001, taking margin calls into account turned a portfolio with about 6% of wealth short a near-maturity 5% strangle from +2.7% to -1.0% a month; across the twelve optimised portfolios with short puts, straddles or strangles, it made nine Sharpe ratios negative and cut the other three by more than half."
+ },
+ {
+  "cid": "C7",
+  "verdict": "supported",
+  "reason": "Recomputed independently from the price data: 0.0185%, 0.149% and 0.0% over 68 dividends, with premiums of 3.06% and 6.26%. Two caveats that do not move the rounded gaps much: letting the holder exercise only when it pays gives 0.023% and 0.159%, and the premiums leave out the coming dividend (with it, about 2.8% and 5.9%).",
+  "found": "\"Short SPY call, at the money, held across the ex-dividend date: false gain when assignment is ignored, % of notional a trade\",0.019,0.204,0.348,68,0.191,3.062,,, | \"Short SPY call, 5% in the money, held across the ex-dividend date: false gain when assignment is ignored, % of notional a trade\",0.149,0.485,0.603,68,0.588,6.256,,, | \"Short SPY call, 5% out of the money, held across the ex-dividend date: false gain when assignment is ignored, % of notional a trade\",0.0,0.0,0.0,68,0.0,1.25,,,",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C8",
+  "verdict": "supported",
+  "reason": "Recomputed independently on 199 third Fridays: mean absolute gap 0.558% to the same day's close, maximum 6.001% (2020-03-20), and 0.426% to the previous close. Third Fridays when the market was shut are not in the sample.",
+  "found": "\"Friday open against Friday close, monthly expiry days\",0.558,1.598,6.001,199,,,,, | \"Friday open against Thursday close, monthly expiry days\",0.426,1.154,2.688,199,,,,,",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C9",
+  "verdict": "partial",
+  "reason": "The 21.6% and 35.6% reproduce exactly, but only for a series that rolls while the contract still has at least six weekdays to expiry, which the claim does not say. Holding the front contract until the last weekday before expiry gives 24.3% and 42.0% on the same data, so the numbers depend on the unstated roll rule.",
+  "found": "VIX futures 60-day trend: share of days the spliced and held series give opposite signals,21.648,,,4915,,,-0.603,0.282,0.427 | VIX futures 250-day trend: share of days the spliced and held series give opposite signals,35.64,,,4725,,,-0.571,-0.028,0.069",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": "On VIX futures in 2007-2026, rolling out of the front contract once fewer than six weekdays remained to expiry, a trend signal computed on unadjusted spliced prices disagreed with the signal computed on the return of the contract actually held on 22% of days for a 60-day lookback and 36% for a 250-day lookback; the shares change with the roll date."
+ },
+ {
+  "cid": "C10",
+  "verdict": "partial",
+  "reason": "The abstract says its results 'strongly suggest' that unrealisable roll yield created the illusion of profit in previous research; the claim states this as an established cause measured in the 22 markets. What the authors report for those markets is that the strategy did no better than a long-only benchmark, and they also cite other empirical and statistical issues in earlier work. Only the abstract was readable (Wiley returned 403).",
+  "found": "STSM does not generate returns statistically different from the benchmark trading strategy, with both strategies generating very low or negative returns. ... Our results strongly suggest that inclusion of unrealisable roll yield generates the illusion of profitable STSM trading strategies in previous research.",
+  "source": "https://ideas.repec.org/a/bla/jageco/v74y2023i1p24-47.html",
+  "suggested_fix": "In 22 US commodity futures markets over more than 30 years, calendar-spread momentum earned very low or negative returns, no better than a long-only benchmark, and the authors conclude that their results strongly suggest earlier studies found it profitable because they counted roll yield that could not be realised (abstract only)."
+ }
+]

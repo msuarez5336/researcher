@@ -1,0 +1,7 @@
+trade,start,end,months,trials,block_months,directions,sharpe,best_by_luck_95pct,chance_luck_beats_it
+"Short SPX, long NDX",2011-04,2026-10,187,13,1,one direction each,0.982,0.924,0.039
+"Short SPX, long NDX",2011-04,2026-10,187,13,1,both directions,0.982,0.938,0.04
+"Short SPX, long NDX",2011-04,2026-10,187,13,6,one direction each,0.982,0.932,0.041
+"Short SPX, long NDX",2011-04,2026-10,187,13,6,both directions,0.982,0.936,0.042
+"Short SPX, long NDX",2011-04,2026-10,187,13,12,one direction each,0.982,0.925,0.038
+"Short SPX, long NDX",2011-04,2026-10,187,13,12,both directions,0.982,0.927,0.038

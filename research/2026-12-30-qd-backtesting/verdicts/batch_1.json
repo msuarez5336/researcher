@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C1",
+    "verdict": "contradicted",
+    "reason": "The first sentence (53% of quoted, 67% of conventional) matches the cited working paper, but the second sentence is the draft's own inference and the paper contradicts it. The 53% uses the all-day average quoted spread (8.1 cents), not the quote at the time of the trade, and the adjusted spread is measured from a model-predicted future price, not the midpoint, so neither the 77% nor the 90% is a position within the live quote. The paper's Table 5 (equal-weighted across stocks) gives an effective spread of 6.4 cents against 6.6 cents quoted at the time of trade, i.e. about 97% of the spread or roughly bid plus 98%, with over 80% of trades at the NBBO quotes. Also, the sample is 39 stocks and ETFs from April 2003 to October 2006, and the published 2020 RFS abstract gives a smaller overall reduction (one-quarter, not one-third).",
+    "found": "the average quoted spread at the time of a trade is 6.6 cents per share. The average effective spread in the next column is the doubled difference between the trade price and the quote midpoint. It is just a bit smaller, 6.4 cents per share, reflecting the fact that occasionally trades occur inside the quoted spread, though this is not frequent as more than 80% of option trades are executed at the NBBO quotes.",
+    "source": "https://c.mql5.com/forextsd/forum/209/Option%20Trading%20Costs%20Are%20Lower%20than%20You%20Think.pdf",
+    "suggested_fix": "In a working-paper version covering 39 US stocks and ETFs (April 2003 to October 2006), Muravyev and Pearson find that, averaged over all trades, the timing-adjusted effective spread is 67% of the conventional effective spread and 53% of the average quoted spread; the adjustment is measured against a predicted option price, so it is not a fill position within the quote, and more than 80% of trades executed at the NBBO quotes. The published 2020 abstract puts the overall average effective spread one-quarter below conventional estimates."
+  },
+  {
+    "cid": "C2",
+    "verdict": "supported",
+    "reason": "The page states all three Sharpe ratios, the 360 designs on SPY, QQQ and IWM, the 2018-2026 period and both fill definitions. These are the lower of the monthly and weekly Sharpe figures (monthly: 0.14, -0.22, -0.34), and the fills are pricing scenarios, not observed executions; no outside replication was found.",
+    "found": "On SPY, QQQ and IWM the average design's Sharpe ratio fell from 0.10 at mid to −0.25 at halfway fills (a quarter of the quoted spread away from mid, plus one cent per share) and −0.37 at bid/ask plus one cent.",
+    "source": "https://flashalpha.com/articles/what-fills-do-to-an-options-backtest-mid-halfway-bid-ask-study",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C3",
+    "verdict": "supported",
+    "reason": "The text and both tables give 0.09, 0.82, 0.16 and 0.62. The figures cover only the SPY, QQQ and IWM designs, which is the scope set by 'the same vendor study' in C2, and 'halfway' includes the one-cent slip.",
+    "found": "A 1-month trade lost 0.09 of Sharpe ratio between mid and halfway; a 0DTE trade lost 0.82. A short put lost 0.16; an iron condor, with four legs and a smaller credit, lost 0.62.",
+    "source": "https://flashalpha.com/articles/what-fills-do-to-an-options-backtest-mid-halfway-bid-ask-study",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C4",
+    "verdict": "supported",
+    "reason": "The text and Table 10 agree. The near-maturity ATM straddle falls from 0.533 to 0.351 (a drop of 0.182), and the far-maturity straddle (-0.137) and both far-maturity strangles (-0.153, -0.149) turn negative, on OptionMetrics S&P 500 index options from January 1996 to December 2002. The cited PDF is a working paper; the 2009 journal version was not checked.",
+    "found": "For example, the bid-ask spread accounts for a loss of 4.9% in the near-maturity staddle, which corresponds to a decrease in Sharpe ratio of 0.182. In fact, the Sharpe ratio of the far-maturity straddles and strangles actually becomes negative.",
+    "source": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C5",
+    "verdict": "contradicted",
+    "reason": "The 75% one-leg default holds, but the 56% four-leg figure comes from a March 2021 blog post. ORATS's current intraday backtester API docs give 0.56 for three legs and 0.53 for four or more, and its backtesting methodology page also says 53% for four-leg spreads, so the present-tense four-leg claim is wrong.",
+    "found": "Fills pay a fixed fraction of the bid-ask spread that depends on the leg count: 0.75 for one leg, 0.66 for two, 0.56 for three, and 0.53 for four or more.",
+    "source": "https://orats.com/docs/intraday-backtester-api.md",
+    "suggested_fix": "ORATS's intraday backtester fills a one-leg option trade at 75% of the way across the bid-ask spread, falling to 66% for two legs, 56% for three and 53% for four or more (a 2021 ORATS post gave 56% for four legs)."
+  }
+]

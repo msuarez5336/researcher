@@ -1,0 +1,3 @@
+test,mean_best_sharpe,p95
+"best of 100 strategies with zero true edge, 5 years of daily data",1.107,1.398
+"best of 100 strategies with zero true edge, 10 years of daily data",0.8,1.05

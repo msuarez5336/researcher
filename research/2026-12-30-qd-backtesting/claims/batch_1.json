@@ -1,0 +1,74 @@
+[
+ {
+  "cid": "C1",
+  "claim": "Muravyev and Pearson find that, averaged over all trades in their US stock-option sample, the timing-adjusted effective spread is 53% of the quoted spread (67% of the conventional effective spread). Because an effective spread is twice the distance from the midpoint, that average trade paid about the bid plus 77% of the quoted spread when buying, and the conventional measure implies about 90%.",
+  "evidence": [
+   {
+    "id": "SQ1-6",
+    "quote": "Averaging over all trades, the effective spread measure that takes account of high- frequency trade timing ability is just 67% of the average conventionally measured effective spread and 53% of the average quoted spread.",
+    "url": "https://c.mql5.com/forextsd/forum/209/Option%20Trading%20Costs%20Are%20Lower%20than%20You%20Think.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/c.mql5.com-6b5b43c8e7.txt"
+   },
+   {
+    "id": "SQ1-18",
+    "quote": "At most only a few retail investors have the resources and ability to time their option trades based on high-frequency changes in stock prices and other market information.",
+    "url": "https://c.mql5.com/forextsd/forum/209/Option%20Trading%20Costs%20Are%20Lower%20than%20You%20Think.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/c.mql5.com-6b5b43c8e7.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "In a self-reported vendor study of 360 short-premium designs on SPY, QQQ and IWM (2018-2026), the average Sharpe ratio was 0.10 at mid fills, -0.25 a quarter of the quoted spread away from mid plus one cent a share, and -0.37 at bid and ask plus one cent.",
+  "evidence": [
+   {
+    "id": "SQ1-3",
+    "quote": "On SPY, QQQ and IWM the average design had a Sharpe ratio of 0.10 at mid, \u22120.25 at halfway (a quarter of the spread plus one cent per share) and \u22120.37 at bid/ask plus one cent.",
+    "url": "https://flashalpha.com/articles/what-fills-do-to-an-options-backtest-mid-halfway-bid-ask-study",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/flashalpha.com-59d42bed69.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "In the same vendor study, moving from mid to halfway fills cost 0.09 of Sharpe ratio for one-month trades and 0.82 for same-day trades, and 0.16 for a short put against 0.62 for a four-leg iron condor.",
+  "evidence": [
+   {
+    "id": "SQ1-4",
+    "quote": "A 1-month trade lost 0.09 of Sharpe ratio between mid and halfway; a 0DTE trade lost 0.82. A short put lost 0.16; an iron condor, with four legs and a smaller credit, lost 0.62.",
+    "url": "https://flashalpha.com/articles/what-fills-do-to-an-options-backtest-mid-halfway-bid-ask-study",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/flashalpha.com-59d42bed69.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "On S&P 500 options in 1996-2002, trading at bid and ask instead of mid cut the Sharpe ratio of a near-maturity short straddle by 0.182 and turned those of far-maturity short straddles and strangles negative.",
+  "evidence": [
+   {
+    "id": "SQ1-1",
+    "quote": "accounts for a loss of 4.9% in the near-maturity staddle, which corresponds to a decrease in Sharpe ratio of 0.182. In fact, the Sharpe ratio of the far-maturity straddles and strangles actually becomes negative.",
+    "url": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/escholarship.org-f856152cc3.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "ORATS's backtester by default fills a one-leg option trade at 75% of the way across the bid-ask spread, and 56% for a four-leg spread.",
+  "evidence": [
+   {
+    "id": "SQ1-12",
+    "quote": "we use bid-ask prices to simulate the backtest buys and sells at the mid-point plus or minus slippage at our one-leg default of 75%.",
+    "url": "https://orats.com/blog/answers-to-common-questions-backtesting",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/orats.com-778dddfd8a.txt"
+   },
+   {
+    "id": "SQ1-13",
+    "quote": "a setting of 75% travel to trade the bid-ask spread for a one-leg option translates to 56% for a four-leg spread.",
+    "url": "https://orats.com/blog/answers-to-common-questions-backtesting",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/orats.com-778dddfd8a.txt"
+   }
+  ]
+ }
+]

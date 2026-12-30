@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C21",
+  "verdict": "partial",
+  "reason": "Sample size, 73% and 18 of 215 are all on the page, but 73% is the median of the per-strategy deteriorations, not the fall in the median Sharpe ratio (a CXO Advisory summary gives medians of 1.20 and 0.31, which is a 74% fall). The 18 had a live Sharpe ratio equal to or greater than the backtest, so 'matched' should be 'matched or beat'. Read via a summary that reproduces the abstract, not the paper itself.",
+  "found": "The authors report a median 73% deterioration in Sharpe ratios between backtested and live performance periods for the strategies [...] Only 18 of 215 strategies ( or 8.4% of the sample) had a live SR equal to or greater than the backtested one.",
+  "source": "https://alphaarchitect.com/looking-at-alternatives-avoid-complexity-and-magical-backtests/",
+  "suggested_fix": "Across 215 alternative-beta indices offered by banks, the median drop in Sharpe ratio from backtest to live trading was 73%, and only 18 of the 215 matched or beat their backtest."
+ },
+ {
+  "cid": "C22",
+  "verdict": "supported",
+  "reason": "Abstract states it, and the results give R² of 0.02 for the Sharpe and Sortino ratios, 0.015 for annual returns and below 0.005 for the other performance metrics. Context: it applies to return-based performance metrics over the full backtest; volatility (0.67) and maximum drawdown (0.34) persisted far better, and last-year-only Sharpe reached 0.05.",
+  "found": "we find that commonly reported backtest evaluation metrics like the Sharpe ratio offer little value in predicting out of sample performance (R² < 0.025).",
+  "source": "https://c.mql5.com/forextsd/forum/208/All%20that%20Glitters%20Is%20Not%20Gold%20-%20Comparing%20Backtest%20and%20Out-of-Sample%20Performance%20on%20a%20Large%20Cohort%20o.pdf",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C23",
+  "verdict": "supported",
+  "reason": "The paper states it for independent trials with zero true Sharpe ratio. Recomputing its expected-maximum formula for 45 trials over 5 years gives 1.00.",
+  "found": "if only 5 years of data are available, no more than 45 independent model configurations should be tried. For that number of trials, the expected maximum SR IS is 1, whereas the expected SR OOS is 0.",
+  "source": "https://carmamaths.org/jon/backtest.pdf",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C24",
+  "verdict": "partial",
+  "reason": "Every number reproduces (independent recomputation: 202 months, Sharpe 0.959, deflated 0.891/0.624/0.395; rerunning the script gives identical CSVs, including 0.559 and 0.042). But the claim attributes the bootstrap to the 2010 to October 2026 sample, while reality_check.csv ran it on April 2011 to October 2026 (187 months, Sharpe 0.98), where all 13 trades have data. The 56% also treats the S&P 500's own Sharpe ratio as known without error.",
+  "found": "\"Short SPX, long NDX\",2011-04,2026-10,187,13,6,both directions,0.982,0.936,0.042",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": "Short S&P 500 against long Nasdaq-100 30-day variance (2010 to October 2026, before costs, at Cboe index levels, Sharpe ratio 0.96) fails a deflated Sharpe ratio test at 0.95 whether 12, 13 or 26 trials are counted (0.89, 0.62, 0.40). On the shorter April 2011 to October 2026 sample shared by all 13 trades tried (Sharpe ratio 0.98), it passes a joint block bootstrap, with about a 4% chance that luck does as well. Over 2010 to October 2026, the estimated probability that its true Sharpe ratio exceeds the S&P 500's measured one is 56%."
+ },
+ {
+  "cid": "C25",
+  "verdict": "supported",
+  "reason": "Matches overlap.csv (11.423, 2.878). An independent recomputation from the downloaded VIX, VXN, S&P 500 and Nasdaq-100 data gives 4,251 daily trades, 11.45 naive and 2.88 with 42-lag Newey-West. The 21 days are trading days, and the last trade opens 25 November 2026.",
+  "found": "\"Short S&P 500, long Nasdaq-100 variance\",4251,0.605,11.423,2.878,2.785",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ }
+]

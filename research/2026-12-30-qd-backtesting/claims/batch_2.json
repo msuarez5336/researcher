@@ -1,0 +1,95 @@
+[
+ {
+  "cid": "C6",
+  "claim": "In S&P 500 futures options from January 1985 to May 2001, taking margin calls into account turned a short near-maturity 5% strangle from +2.7% to -1.0% a month, and across the twelve short put, straddle and strangle portfolios it made nine Sharpe ratios negative and cut the others by more than half.",
+  "evidence": [
+   {
+    "id": "SQ2-5",
+    "quote": "a mean return of 2.7% per month, a Sharpe ratio of 0.474, and a certainty equivalent of 1.8% per month. After adjusting for the margin calls, the portfolio averaged a negative return of -1.0%",
+    "url": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/escholarship.org-f856152cc3.txt"
+   },
+   {
+    "id": "SQ2-6",
+    "quote": "Even in the cases where the Sharpe ratio does not turn negative, it decreases by more than 50%.",
+    "url": "https://escholarship.org/content/qt0499w44p/qt0499w44p_noSplash_a53c67820225e4ebff79454eb60c5447.pdf",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/escholarship.org-f856152cc3.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C7",
+  "claim": "For 60-day SPY calls sold 30 days before each ex-dividend date in 2010-2026, priced with Black-Scholes at the VIX, a backtest that ignores early assignment overstates the seller's result by about 0.02% of notional a trade at the money and 0.15% for calls sold 5% in the money, against premiums of about 3.1% and 6.3%, and by nothing for calls sold 5% out of the money.",
+  "evidence": [
+   {
+    "id": "LEAD-59",
+    "quote": "\"Short SPY call, at the money, held across the ex-dividend date: false gain when assignment is ignored, % of notional a trade\",0.019,0.204,0.348,68,0.191,3.062,,,",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   },
+   {
+    "id": "LEAD-60",
+    "quote": "\"Short SPY call, 5% in the money, held across the ex-dividend date: false gain when assignment is ignored, % of notional a trade\",0.149,0.485,0.603,68,0.588,6.256,,,",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   },
+   {
+    "id": "LEAD-61",
+    "quote": "\"Short SPY call, 5% out of the money, held across the ex-dividend date: false gain when assignment is ignored, % of notional a trade\",0.0,0.0,0.0,68,0.0,1.25,,,",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C8",
+  "claim": "On monthly option expiry Fridays in 2010-2026, SPY's opening price differed from the same day's close by 0.56% on average and by 6.0% at most, and from the previous day's close by 0.43% on average.",
+  "evidence": [
+   {
+    "id": "LEAD-57",
+    "quote": "\"Friday open against Friday close, monthly expiry days\",0.558,1.598,6.001,199,,,,,",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   },
+   {
+    "id": "LEAD-58",
+    "quote": "\"Friday open against Thursday close, monthly expiry days\",0.426,1.154,2.688,199,,,,,",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C9",
+  "claim": "On VIX futures in 2007-2026, a trend signal computed on unadjusted spliced front-contract prices disagreed with the signal computed on the return of the contract actually held on 22% of days for a 60-day lookback and 36% for a 250-day lookback.",
+  "evidence": [
+   {
+    "id": "LEAD-62",
+    "quote": "VIX futures 60-day trend: share of days the spliced and held series give opposite signals,21.648,,,4915,,,-0.603,0.282,0.427",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   },
+   {
+    "id": "LEAD-64",
+    "quote": "VIX futures 250-day trend: share of days the spliced and held series give opposite signals,35.64,,,4725,,,-0.571,-0.028,0.069",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-30-qd-backtesting/calc/mechanics_calc.py and (R09's loaders are in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py) and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C10",
+  "claim": "In 22 US commodity futures markets over more than 30 years, counting roll yield that could not be realised made calendar-spread momentum strategies look profitable when they were not.",
+  "evidence": [
+   {
+    "id": "SQ2-7",
+    "quote": "Our results strongly suggest that inclusion of unrealisable roll yield generates the illusion of profitable STSM trading strategies in previous research.",
+    "url": "https://ideas.repec.org/a/bla/jageco/v74y2023i1p24-47.html",
+    "page": "/home/user/researcher/research/2026-12-30-qd-backtesting/pages/ideas.repec.org-653905880f.txt"
+   }
+  ]
+ }
+]

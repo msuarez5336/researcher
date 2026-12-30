@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C11",
+  "verdict": "partial",
+  "reason": "The introduction says this, but the paper's own Table 2 supports only the 10am figure. All-days gaps to the 4pm close are 102-134 bps at 10am, 71-94 bps at 11am (above 90 only for 2011-2018 puts) and 52-70 bps at 12pm (straddles 58 and 52). The sample is also S&P 500 component stocks only, not US equity options generally.",
+  "found": "Panel C. Straddle, 2005-2010, All: 10:00 -0.01334; 11:00 -0.01034; 12:00 -0.00842; 16:00 -0.00267. Panel A. Call Options, 2005-2010, ALL: 10:00 -0.0125; 11:00 -0.0095; 12:00 -0.0074; 16:00 -0.0008",
+  "source": "https://ruslangoyenko.com/wp-content/uploads/2020/05/Option-Returns-MAY-24-2020.pdf",
+  "suggested_fix": "For options on S&P 500 stocks in 2005-2018, average daily delta-hedged and straddle returns computed from 10am mid-quotes are more than 100 basis points lower than those computed from 4pm closing mid-quotes; the gap is about 70-95 basis points at 11am and 50-70 at 12pm (Table 2)."
+ },
+ {
+  "cid": "C12",
+  "verdict": "partial",
+  "reason": "The 0.5-to-above-5 figure and the exit-date filter mechanism are supported second-hand. But the 'negligible' finding is cited to a different paper by a different author team: Duarte, Jones and Wang (2024), 'Very Noisy Option Prices', not Duarte, Jones, Khorram, Mo and Wang (2025), so 'the same authors' is wrong. The source also does not say the figure holds for published strategies in general; the original paper was not read.",
+  "found": "errors (such as spurious no-arbitrage violations of mid-prices) encountered during data filtering. Duarte et al. (2024) demonstrate that this bias is negligible when examining liquid at-the-money (ATM) options.",
+  "source": "https://www.fma.org/assets/docs/Derivatives2025/Molnar.pdf",
+  "suggested_fix": "According to a later paper citing Duarte, Jones, Khorram, Mo and Wang (2025), ex-post sample filters inflated reported Sharpe ratios in stock-option research from 0.5 to above 5; another paper cites a separate study, Duarte, Jones and Wang (2024), as finding sample-selection bias from data filters negligible for liquid at-the-money options."
+ },
+ {
+  "cid": "C13",
+  "verdict": "supported",
+  "reason": "Matches the CSV rows and header, and an independent recomputation from the downloaded data gives 7.0% vs 11.2% a year, alpha -0.2% vs 3.7%, t 2.41, over 239 monthly rolls. Setting the strike at the 5-point level below spot or the dividend yield at 1.5% gives 10.9-11.0% and t 2.2-2.3, so the result is not sensitive to those choices.",
+  "found": "Model: at-the-money volatility = VIX,2007-02,239,0.112,0.796,0.037,2.412,-0.299,0.98",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C14",
+  "verdict": "partial",
+  "reason": "The spreads, dates and one-month holding period match (Table 1: 23.90% and 57.07%), but the options were sold, not bought: the position is delta-neutral call writing, and 'buy-and-hold' only describes the holding style. The options had about 50 days to maturity at entry.",
+  "found": "The ‘Buy-and-hold’ returns in each panel refer to a delta-neutral call writing position, which involves selling one contract of an equity call and taking a long position of delta shares of the underlying stock.",
+  "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2024-Lisbon/papers/OptionTC_Names.pdf",
+  "suggested_fix": "For at-the-money US stock options sold with about 50 days to expiry and closed after one month (September 2003 to December 2021), the average quoted spread was 24% at entry and 57% at exit."
+ },
+ {
+  "cid": "C15",
+  "verdict": "partial",
+  "reason": "All six numbers reproduce from the PUT and T-bill data (8.1%, 18.8%, 0.71, 0.62, -29%, -93%). But the Sharpe decline exists only on monthly compounded returns; with daily rebalancing and T-bill financing the daily-return Sharpe is identical at 1x and 5x (0.58 by recomputation). The claim states neither the monthly basis nor the T-bill financing.",
+  "found": "Cboe PUT,2010-01,5,0.1876,0.6225,-0.9281,-0.5732,0.0273",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": "Running the Cboe PUT index strategy at five times capital instead of fully collateralised in 2010-2026, rebalanced daily, financed at the T-bill rate and without costs, raised the return from 8.1% to 18.8% a year, lowered the Sharpe ratio of monthly returns from 0.71 to 0.62 and deepened the worst drawdown from -29% to -93%."
+ }
+]
