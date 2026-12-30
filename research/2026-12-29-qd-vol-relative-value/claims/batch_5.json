@@ -1,0 +1,100 @@
+[
+ {
+  "cid": "C21",
+  "claim": "Van Tassel's weekly VIX futures relative-value strategy, hedged with the stock market and net of the VIX futures bid-ask spread, had an annualised Sharpe ratio of 0.73 in 2004-2018; commissions are not included.",
+  "evidence": [
+   {
+    "id": "SQ5-3",
+    "quote": "strategy with transaction costs and a stock market hedge earns an annualized SR of .73 with\na CAPM alpha-to-margin of 2.6% per week.",
+    "url": "https://aeaweb.org/conference/2020/preliminary/paper/BNtnQeRe",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/aeaweb.org-9172eb7b31.txt"
+   },
+   {
+    "id": "SQ5-5",
+    "quote": "bid-ask spread from closing quote data for VIX futures. For example, when selling VIX",
+    "url": "https://aeaweb.org/conference/2020/preliminary/paper/BNtnQeRe",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/aeaweb.org-9172eb7b31.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C22",
+  "claim": "At 2026-12-28 prices, a five-stock dispersion trade in AAPL, AMZN, GOOGL, GS and IBM with equal vega per stock and at least one straddle in each needs about $409,000 of short S&P 500 straddle notional, and one straddle in each of 50 large stocks needs about $1.3 million.",
+  "evidence": [
+   {
+    "id": "LEAD-46",
+    "quote": "5-stock dispersion: short index notional $,408685.0",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/sizing.csv"
+   },
+   {
+    "id": "LEAD-47",
+    "quote": "50-stock dispersion: short index notional needed $ (one lot each),1310817.0",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/sizing.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/sizing.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C23",
+  "claim": "The Cboe one-month implied correlation index exceeded the average pairwise correlation realised by 59 large US stocks over the next month by 10.9 points in 2006-2011, 3.1 points in 2012-2019 and -1.1 points in 2020-2026 (the last not significant).",
+  "evidence": [
+   {
+    "id": "LEAD-30",
+    "quote": "COR1M,2006-2011,72,59.0,52.405,41.481,10.925,4.271,1.646,10.401,5.11,0.722,-29.334,41.215,11.19,4.769,1.592,10.684,5.558,0.764,-30.54",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/correlation.csv"
+   },
+   {
+    "id": "LEAD-31",
+    "quote": "COR1M,2012-2019,96,59.0,37.482,34.347,3.135,1.816,3.014,-0.801,-0.486,0.604,-51.639,32.935,4.547,2.637,3.186,0.385,0.247,0.625,-46.786",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/correlation.csv"
+   },
+   {
+    "id": "LEAD-32",
+    "quote": "COR1M,2020-2026,82,59.0,26.205,27.284,-1.079,-0.869,1.524,-3.129,-2.99,0.439,-35.89,32.483,-6.277,-3.213,2.032,-9.01,-5.798,0.305,-57.418",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/correlation.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C24",
+  "claim": "SVXY's daily target changed from -1x to -0.5x at the close on 27 February 2018, and its expense ratio is 0.95%.",
+  "evidence": [
+   {
+    "id": "SQ5-14",
+    "quote": "This fund's daily objective multiple changed from -1x to -0.5x effective as of the close of business on 2/27/2018.",
+    "url": "https://www.proshares.com/our-etfs/strategic/svxy",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.proshares.com-db1cad84f7.txt"
+   },
+   {
+    "id": "SQ5-15",
+    "quote": "Expense Ratio\n0.95%",
+    "url": "https://www.proshares.com/our-etfs/strategic/svxy",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.proshares.com-db1cad84f7.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C25",
+  "claim": "Cboe's schedule effective 15 April 2026 set customer maintenance margin for the May 2026 contract at $8,880 for the VIX future (VX) and $888 for the Mini VIX future (VXM).",
+  "evidence": [
+   {
+    "id": "SQ1-18",
+    "quote": "May.2026 $9,768 $8,880",
+    "url": "https://cdn.cboe.com/resources/margin_updates/2026/CFEMargins20260415.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/cdn.cboe.com-c92629d9b3.txt"
+   },
+   {
+    "id": "SQ1-19",
+    "quote": "May.2026 $977 $888",
+    "url": "https://cdn.cboe.com/resources/margin_updates/2026/CFEMargins20260415.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/cdn.cboe.com-c92629d9b3.txt"
+   }
+  ]
+ }
+]

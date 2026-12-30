@@ -1,0 +1,88 @@
+[
+ {
+  "cid": "C6",
+  "claim": "Cboe's S&P 500 risk-reversal index RXM, which sells a 25-delta put and buys a 25-delta call each month, returned 8.5% a year from January 2010 to December 2026 before trading costs against 8.9% for an equal-volatility S&P 500 and T-bill mix; its alpha was 0.4% a year (t 0.3).",
+  "evidence": [
+   {
+    "id": "LEAD-26",
+    "quote": "\"RXM risk reversal (sell 25-delta put, buy 25-delta call)\",2010-01,2026-12,204,0.0845,0.0888,0.0842,0.8326,0.879,0.5231,0.0043,0.3459,0.0394,2.541,0.6213,-0.4598,-0.2651,-0.1416,-0.1121",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/skew.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C7",
+  "claim": "Kozhan, Neuberger and Schneider (S&P 500 options, 1996 to January 2012) find that the skew premium survives bid-ask costs on its own, but that once variance risk is hedged the skew swap earns only 0.216%, which is statistically insignificant.",
+  "evidence": [
+   {
+    "id": "SQ2-2",
+    "quote": "risk is also hedged, most of the premium is lost, and the buyer of the skew swap earns a\nreturn of 0.216% that is both economically small and statistically insignificant.",
+    "url": "https://openaccess.city.ac.uk/id/eprint/15209/1/RFS%20Skew%20Risk%20Premium%20with%20Kozhan%20and%20Schneider.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/openaccess.city.ac.uk-f447dc0114.txt"
+   },
+   {
+    "id": "SQ2-3",
+    "quote": "The results suggest that the skew risk premium is a real phenomenon that remains\neven after accounting for transaction costs.",
+    "url": "https://openaccess.city.ac.uk/id/eprint/15209/1/RFS%20Skew%20Risk%20Premium%20with%20Kozhan%20and%20Schneider.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/openaccess.city.ac.uk-f447dc0114.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C8",
+  "claim": "A secondary summary of Vasquez's working paper reports that a long-short stock straddle strategy sorted on implied-volatility term-structure slope earned 19.6% a month before costs and 5.5% after quoted spreads (1996 to June 2007), and was no longer significant at 1.25 times the quoted spread.",
+  "evidence": [
+   {
+    "id": "SQ6-5",
+    "quote": "Use data for all US equity options and their underlying prices from Jan 4, 1996 to June 30, 2007 (OptionMetrics Ivy database).",
+    "url": "https://alphaarchitect.com/2014/01/equity-term-structure-and-option-returns/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/alphaarchitect.com-8fbf0f6ef3.txt"
+   },
+   {
+    "id": "SQ6-6",
+    "quote": "earns an average monthly return of 19.6% before transaction costs",
+    "url": "https://alphaarchitect.com/2014/01/equity-term-structure-and-option-returns/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/alphaarchitect.com-8fbf0f6ef3.txt"
+   },
+   {
+    "id": "SQ6-7",
+    "quote": "After transaction costs (bid-ask spread), straddle L/S strategy yields significant 5.5% monthly return",
+    "url": "https://alphaarchitect.com/2014/01/equity-term-structure-and-option-returns/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/alphaarchitect.com-8fbf0f6ef3.txt"
+   },
+   {
+    "id": "SQ2-12",
+    "quote": "This return becomes insignificant if bid-ask spread is higher than what is quoted (1.25 times quoted spread).",
+    "url": "https://alphaarchitect.com/2014/01/equity-term-structure-and-option-returns/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/alphaarchitect.com-8fbf0f6ef3.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "Shorting the first VIX future and buying the fourth in equal notional, at 0.03 points of cost a side, returned 4.4% a year from January 2010 to December 2026 against 11.1% for an equal-volatility S&P 500 and T-bill mix.",
+  "evidence": [
+   {
+    "id": "LEAD-11",
+    "quote": "\"Calendar: short 1st, long 4th, equal notional\",0.03 pt a side,2010-01,2026-12,204,0.0442,0.1109,0.1099,0.3139,0.879,0.5311,-0.0322,-1.407,-0.0235,-0.8993,0.5555,-3.04,-0.3171,-0.1707,-0.1891",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/vx_trades.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C10",
+  "claim": "In a self-published study of 36 US large caps and 2,290 earnings announcements from 2010 to 2025, buying every earnings straddle lost 5.3% of premium after the bid-ask spread and selling every one lost 2.0%; a signal fitted on 2010-2017 made 2.8% at mid-prices but lost 0.8% after costs in 2018-2025.",
+  "evidence": [
+   {
+    "id": "SQ6-10",
+    "quote": "bid-ask spread; selling every straddle loses 2.0%; a cheap/rich signal fitted on 2010-2017",
+    "url": "https://raw.githubusercontent.com/ridders77/earnings-move-checker/main/README.md",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/raw.githubusercontent.com-e14fb71856.txt"
+   }
+  ]
+ }
+]

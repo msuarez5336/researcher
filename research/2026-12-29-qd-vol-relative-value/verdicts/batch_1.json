@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C1",
+  "verdict": "partial",
+  "reason": "All figures reproduce independently from the Cboe files ($555.6, t 3.86; $246.8, t 3.24; -$7.5, t -0.10) and the $539 and $60 are in the paper, but the first period is overstated: the calculation's first trade is 27 September 2007 (contract data start 26 March 2007, then a 126-day beta warm-up), while the paper's $539 covers January 2007-December 2011 and 82 trades (rebuild: 95). The rebuild also uses a simplified hedge beta without the paper's time-to-settlement term. Variants with holiday-adjusted day counts and the paper's next-day re-entry give $543-$564, $229-$245 and -$30 to -$48, so the conclusion holds.",
+  "found": "same close,2007-2011,short,hedged,95,615.614,555.614,3.861 [basis_rule.py: 'i = 126'; recomputed first trade 2007-09-27]; paper Table 4: 'The sample period is from January 2007 through December 2011.'",
+  "source": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2013-Reading/papers/EFMA2013_0164_fullpaper.pdf",
+  "suggested_fix": "Simon and Campasano's published VIX futures basis rule, rebuilt on Cboe settlement prices with $60 of costs a trade and a simplified S&P 500 hedge, made about $556 per hedged short trade from late September 2007 to 2011 (the paper reports $539 for January 2007 to December 2011), about $247 in 2012-2017 (t 3.2), and about nothing in 2018-2026 (-$8, t -0.1)."
+ },
+ {
+  "cid": "C2",
+  "verdict": "supported",
+  "reason": "Independently recomputed: 62 long trades, mean -$197.7, t -0.38. The figure is hedged and after $60 costs (unhedged is -$614, t -0.87), and entry needs a daily roll below -0.10, not just any backwardation; the claim inherits this through 'the same rule', so it should stay next to C1.",
+  "found": "same close,2012-2026,long,hedged,62,-137.703,-197.703,-0.379,0.371,-3687.091,-14033.745,2020-03-16,-0.098,-0.527",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C3",
+  "verdict": "supported",
+  "reason": "Independently recomputed: 7.7% against 13.5%, alpha -0.5% a year, t -0.18. Unstated setup: the 7.7% includes T-bill interest on the capital, data end 28 December 2026, and the signal is applied one close later; trading on the same close gives 4.8% a year and alpha -3.7% (t -1.3), which does not weaken the conclusion.",
+  "found": "\"Short front if futures above VIX, else cash\",0.03 pt a side,2010-01,2026-12,204,0.077,0.1347,0.1383,0.4986,0.879,0.589,-0.0051,-0.1829",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C4",
+  "verdict": "partial",
+  "reason": "All four returns reproduce independently (10.2%/22.6%; 9.2%/23.0%), but 'S&P 500 and T-bill mix' misdescribes the benchmark: matching the funds' volatility needs about 2.0x (SVXY) and 3.6x (SVIX) S&P 500 exposure, i.e. borrowing at the T-bill rate with no costs, not a mix of the two. The cited Cboe URL is also the wrong source: fetch_data.py takes SVXY, SVIX and the S&P 500 total return from Yahoo Finance. The SVIX figures are start-date sensitive (from May 2022: 16.3% against 34.1%).",
+  "found": "SVXY,\"fund, after fund costs\",2018-03,2026-12,106,0.1018,0.2263,0.3187 ... SVIX,\"fund, after fund costs\",2022-04,2026-12,57,0.0924,0.2298,0.5524 [recomputed S&P 500 weights 1.97 and 3.60]",
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/SVXY",
+  "suggested_fix": "After fund costs, SVXY returned 10.2% a year from March 2018 to December 2026 against 22.6% for an S&P 500 position leveraged to the same volatility (about 2.0 times, financed at the T-bill rate with no costs), and SVIX returned 9.2% a year from April 2022 against 23.0% (about 3.6 times)."
+ },
+ {
+  "cid": "C5",
+  "verdict": "partial",
+  "reason": "The futures part is verified: the February 2018 contract settled at 15.625 on 2 February and 33.225 on 5 February, a $17,600 loss per short contract. The 'more than 90%' matches the cited CFA Institute summary, but that study covers XIV and SVXY, not all short-volatility products; the BIS puts XIV's fall at 84%, and SVXY's closing market price fell 32% on 5 February and 83% on 6 February, so the claim needs its scope and attribution.",
+  "found": "The value of one of the inverse volatility ETPs, XIV, fell 84% and the product was subsequently terminated.",
+  "source": "https://www.bis.org/publ/qtrpdf/r_qt1803t.htm",
+  "suggested_fix": "On 5 February 2018 the front VIX future settled at 33.23 against 15.62 on the previous trading day, a loss of about $17,600 on one short contract. A CFA Institute summary of a study of the short-volatility products XIV and SVXY puts their one-day loss of value at more than 90%; the BIS puts XIV's fall at 84%."
+ }
+]

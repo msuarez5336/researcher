@@ -1,0 +1,103 @@
+[
+ {
+  "cid": "C1",
+  "claim": "Simon and Campasano's published VIX futures basis rule, rebuilt on Cboe settlement prices with $60 of costs a trade, made about $556 per hedged short trade in 2007-2011 (the paper reports $539), about $247 in 2012-2017 (t 3.2), and about nothing in 2018-2026 (-$8, t -0.1).",
+  "evidence": [
+   {
+    "id": "LEAD-1",
+    "quote": "same close,2007-2011,short,hedged,95,615.614,555.614,3.861,0.684,-1007.816,-3615.273,2011-10-28,1.771,1.841",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/basis_rule.csv"
+   },
+   {
+    "id": "LEAD-2",
+    "quote": "same close,2012-2017,short,hedged,140,306.778,246.778,3.242,0.629,-593.734,-3432.081,2016-06-06,1.323,1.283",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/basis_rule.csv"
+   },
+   {
+    "id": "LEAD-3",
+    "quote": "same close,2018-2026,short,hedged,181,52.468,-7.532,-0.096,0.508,-1067.33,-4991.773,2021-01-20,-0.032,-0.171",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/basis_rule.csv"
+   },
+   {
+    "id": "SQ1-1",
+    "quote": "Mean profits after transaction costs are a highly statistically significant $539 with a win to loss ratio of roughly 2:1 for the 82 trades.",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2013-Reading/papers/EFMA2013_0164_fullpaper.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.efmaefm.org-0fc736a6c6.txt"
+   },
+   {
+    "id": "SQ1-3",
+    "quote": "Total round trip transaction costs associated with both bid-ask spreads and brokerage fees average roughly $60 per trade.",
+    "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2013-Reading/papers/EFMA2013_0164_fullpaper.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.efmaefm.org-0fc736a6c6.txt"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/basis_rule.py and /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C2",
+  "claim": "The long side of the same rule, buying VIX futures in backwardation, averaged -$198 a trade over 62 trades in 2012-2026, not significantly different from zero.",
+  "evidence": [
+   {
+    "id": "LEAD-5",
+    "quote": "same close,2012-2026,long,hedged,62,-137.703,-197.703,-0.379,0.371,-3687.091,-14033.745,2020-03-16,-0.098,-0.527",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/basis_rule.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/basis_rule.py and /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C3",
+  "claim": "Shorting the front VIX future only when it is above the VIX, at 25% of capital and 0.03 points of cost a side, returned 7.7% a year from January 2010 to December 2026 against 13.5% for an S&P 500 and T-bill mix of the same volatility, with an alpha of -0.5% a year that is not significant.",
+  "evidence": [
+   {
+    "id": "LEAD-9",
+    "quote": "\"Short front if futures above VIX, else cash\",0.03 pt a side,2010-01,2026-12,204,0.077,0.1347,0.1383,0.4986,0.879,0.589,-0.0051,-0.1829,-0.0403,-0.9246,0.4907,-1.8381,-0.3307,-0.0876,-0.0918",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/vx_trades.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C4",
+  "claim": "After fund costs, SVXY returned 10.2% a year from March 2018 to December 2026 against 22.6% for an equal-volatility S&P 500 and T-bill mix, and SVIX returned 9.2% a year from April 2022 against 23.0%.",
+  "evidence": [
+   {
+    "id": "LEAD-18",
+    "quote": "SVXY,\"fund, after fund costs\",2018-03,2026-12,106,0.1018,0.2263,0.3187,0.3899,0.7209,1.5533,-0.0567,-0.6745,0.0231,0.1722,1.7393,-1.3515,-0.6219,-0.3888,-0.2143",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/products.csv"
+   },
+   {
+    "id": "LEAD-19",
+    "quote": "SVIX,\"fund, after fund costs\",2022-04,2026-12,57,0.0924,0.2298,0.5524,0.366,0.5814,2.5613,-0.0263,-0.1251,-0.3726,-1.0111,1.6782,-0.5547,-0.793,-0.3909,-0.3891",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/products.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C5",
+  "claim": "On 5 February 2018 the front VIX future settled at 33.23 against 15.62 on the previous trading day, a loss of about $17,600 on one short contract, and short-volatility exchange-traded products lost more than 90% of their value.",
+  "evidence": [
+   {
+    "id": "LEAD-45",
+    "quote": "loss per short VX that day $,17600.0",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/sizing.csv"
+   },
+   {
+    "id": "SQ1-10",
+    "quote": "A sudden rise in market volatility on 5 February 2018 led to a one-day loss of more than 90% in the value of short volatility exchange-traded products (ETPs).",
+    "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2021/volmageddon-failure-short-volatility-products",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/rpc.cfainstitute.org-ea77361d02.txt"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/sizing.py and /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ }
+]
