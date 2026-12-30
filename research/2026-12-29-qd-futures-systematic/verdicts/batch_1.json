@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C1",
+  "verdict": "supported",
+  "reason": "Independent recomputation matches on both periods. The file labels the series as excess returns, and AQR's embedded factor formula has no cost term, though neither the file nor the dataset page says 'gross of costs' in words. The search found no conflicting figure for this split.",
+  "found": "Recomputed: 1985-01 to 2009-12 (n=300) mean x12 = 16.84%, vol 11.93%, Sharpe 1.41; 2010-01 to 2026-05 (n=197) mean x12 = 5.25%, vol 13.06%, Sharpe 0.40, mean t (NW3) = 1.67. Arithmetic means; compounded returns are 17.4% and 4.5%.",
+  "source": "https://www.aqr.com/Insights/Datasets/Time-Series-Momentum-Factors-Monthly",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C2",
+  "verdict": "supported",
+  "reason": "Correlation, alpha and t-value all reproduce with a regression on Mkt-RF. The search found no conflicting estimate for this series and period.",
+  "found": "Recomputed, n=197: correlation -0.171, beta -0.149, alpha 7.23% a year, t = 2.14 (Newey-West, 3 lags) or 2.20 (OLS). The raw mean over the same period is 5.25% with t = 1.67, so the significance depends on the market adjustment.",
+  "source": "https://www.aqr.com/Insights/Datasets/Time-Series-Momentum-Factors-Monthly",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C3",
+  "verdict": "supported",
+  "reason": "All four Sharpe ratios reproduce. The search found no per-asset-class figures since 2010 that conflict.",
+  "found": "Recomputed, 2010-01 to 2026-05, n=197: TSMOM^FI 0.454, TSMOM^FX 0.190, TSMOM^CM 0.182, TSMOM^EQ 0.089. Mean t-values (NW3): 1.73, 0.77, 0.73, 0.35, so none is significant at 5%.",
+  "source": "https://www.aqr.com/Insights/Datasets/Time-Series-Momentum-Factors-Monthly",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C4",
+  "verdict": "supported",
+  "reason": "All figures reproduce, the workbook states returns are gross of trading costs and fees, and the claim discloses the May 2025 exclusion. The exclusion matters: with May 2025 included the later All Macro Carry Sharpe is 0.02 (0.1% a year), which the report should mention nearby. The search found no conflicting post-2010 figure.",
+  "found": "Recomputed: All Macro Carry 1985-01 to 2009-12 3.25%, Sharpe 0.904; 2010-01 to 2026-02 without May 2025 (n=193) 0.47%, Sharpe 0.142; with May 2025 (n=194) 0.07%, Sharpe 0.020 (May 2025 = -6.43%). Commodities Carry, all months: 10.63% then 4.57%, later t = 1.09 (NW3), Sharpe 0.67 then 0.27.",
+  "source": "AQR data library: Century-of-Factor-Premia-Monthly.xlsx (local copy in pages/raw)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C5",
+  "verdict": "supported",
+  "reason": "Both figures reproduce, and independent index data for May 2025 show no major 7-10 year government bond market near -13%. 'Probably a data error' is an inference, worded as one; I found no AQR statement confirming or correcting it.",
+  "found": "Recomputed: Fixed income Market May 2025 = -13.44%, against a next-worst month since 1926 of -4.42% (2022-08); IEF adjusted close = -1.24%. A regression of the series on IEF excess returns (282 other months, correlation 0.86) predicts -1.0% for the month. FTSE Russell 1M local returns, 7-10yr, to 30 May 2025: US -1.21, UK -1.18, Japan -1.41, Germany -0.23, Canada -0.68, Australia -0.11.",
+  "source": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/market-insights/fixed-income/fixed-income-insight-report-june-2025-us.pdf",
+  "suggested_fix": ""
+ }
+]

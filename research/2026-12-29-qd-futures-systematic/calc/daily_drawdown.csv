@@ -1,0 +1,5 @@
+fund,mix,start,ret_pct,maxdd_daily_pct,maxdd_monthend_pct,fall_2020_pct,fall_2022_pct,year_2022_pct
+Seven-fund mix,80% stocks 20% T-bills,2015-01-02,11.14,-27.59,-19.18,-27.59,-19.69,-14.07
+Seven-fund mix,80% stocks 20% trend,2015-01-02,11.47,-27.06,-15.17,-27.06,-15.26,-10.43
+DBMF,80% stocks 20% T-bills,2019-05-09,12.69,-27.59,-19.18,-27.59,-19.69,-14.07
+DBMF,80% stocks 20% trend,2019-05-09,14.20,-28.60,-15.95,-28.60,-14.91,-10.41

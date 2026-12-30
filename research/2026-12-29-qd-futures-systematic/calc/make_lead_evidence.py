@@ -30,4 +30,10 @@ own(27, "Trend, 2008 crisis (Nov 2007 to Feb 2009), gross excess return.", "even
 own(29, "Commodity carry, first quarter of 2020, gross.", "events", ["2020 Q1,Commodities Carry"], CE, q)
 own(30, "DBMF with 80% stocks since May 2019.", "blend", ["DBMF,all", "20% fund"], Y % "DBMF", y)
 for i, a in ((31, "100000.00"), (32, "500000.00"), (33, "25000.00")): own(i, f"Micro markets that fit USD {a[:-3]} at a 20% volatility target.", "sizing", ["20.00," + a], Z, z)
+JFE = "https://research-api.cbs.dk/ws/files/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf"
+def src(i, claim, quote):
+    out.append(dict(id=f"LEAD-{i}", sq="LEAD", claim=claim, quote=quote, url=JFE, title="Koijen, Moskowitz, Pedersen, Vrugt: Carry (accepted manuscript, JFE 2018)", date="2018", grade="A", kind="evidence", stance="neutral", verified=True))
+src(34, "Published version: carry diversified across asset classes had a Sharpe ratio of 1.20 before costs (replaces the 1.49 of the 2012 draft).", "the diversified carry trade portfolio has a Sharpe ratio of 1.20 per annum")
+src(35, "Published version: the three biggest carry drawdowns were 1972-1975, 1980-1982 and 2008-2009.", "The three biggest global carry drawdowns are August 1972 to September 1975, March 1980 to June 1982, and August 2008 to February 2009.")
+src(36, "Published version: with estimated trading costs, carry returns stayed positive and significant in equities, bonds, Treasuries, commodities and currencies.", "show that our carry strategy net returns are still positive and significant for global equities, global fixed income")
 open(f"{R}/evidence/LEAD.jsonl", "w").write("\n".join(map(json.dumps, out)) + "\n")

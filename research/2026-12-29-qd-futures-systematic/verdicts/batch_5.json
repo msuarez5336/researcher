@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C21",
+  "verdict": "supported",
+  "reason": "Recomputed independently; all six figures match after rounding. Caveats, not errors: the falls are measured between the S&P 500's peak and trough dates, and the 2022 figures assume monthly rebalancing, which the claim does not say (without rebalancing: -13.7% with funds, -19.4% with T-bills, -13.3% with DBMF). The seven funds were chosen from those still trading, and their own 2022 returns ranged from -2% (WTMF) to +62% (MFTFX). The opposing-evidence search found nothing contrary; AQR and others also describe trend as roughly flat in March 2020 and strong in 2022.",
+  "found": "Own calculation, monthly rebalancing. 2020-02-19 to 2020-03-23: funds mix -27.1%, T-bill mix -27.6%, DBMF mix -28.6%. 2022-01-03 to 2022-10-12: -15.3%, -19.7%, -14.9%. S&P 500 TR: -33.8% and -24.5%. Fund sleeve alone: +2.1% and +29.6%; DBMF alone: -6.6% and +31.5%.",
+  "source": "Yahoo Finance chart API (cached raw files RUN/pages/raw/y_*.json)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C22",
+  "verdict": "supported",
+  "reason": "Recomputed independently; matches after rounding (the KMLM mix is 12.8% on calendar years, 12.9% on 252-day years). Context the claim leaves out: CTA's -25% is measured at the last data date, so the drawdown was still running and the 4.4% depends heavily on the end date (Simplify reported 11%+ a year to February 2026). CTA's equal-volatility mix needs about 106% in the S&P 500, so it is slightly leveraged. The mixes also had drawdowns of about -22% and -23%. 'Worst daily drawdowns' means peak-to-trough on daily closes, not the worst single day (-5.2% and -11.7%).",
+  "found": "Own calculation. KMLM 2020-12-02 to 2026-12-28: 5.28% a year, mix 12.84% (S&P weight 0.889), max drawdown -31.0% (2022-10-14 to 2025-06-20). CTA 2022-03-08 to 2026-12-28: 4.41% a year, mix 14.87% (S&P weight 1.061), max drawdown -24.7% (2026-05-04 to 2026-12-28). Mix drawdowns: -21.8% and -23.4%.",
+  "source": "Yahoo Finance chart API (cached raw files RUN/pages/raw/y_*.json)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C23",
+  "verdict": "supported",
+  "reason": "Recomputed independently; matches. The gap is small next to its sampling error (bootstrap standard error of the difference about 0.19), so it shows no benefit from adding carry in this sample, not that carry reliably hurts. Leaving out May 2025 favours the combination: with it included the combination falls to 0.21. The search found literature reporting gains from combining carry and trend, but for other periods or constructions, none testing this one.",
+  "found": "Own calculation, 2010-01 to 2026-02. Combination 0.331 (193 months), trend alone 0.409 (194 months) or 0.412 on the same 193 months, scaled carry alone 0.055, correlation -0.02. With May 2025 included: combination 0.209, trend 0.409.",
+  "source": "AQR data library (cached RUN/pages/raw/Century-of-Factor-Premia-Monthly.xlsx, Time-Series-Momentum-Factors-Monthly.xlsx)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C24",
+  "verdict": "supported",
+  "reason": "Recomputed independently; all figures match, and the May 2025 exclusion is disclosed. That exclusion decides the sign for fixed-income carry: with May 2025 (-18.0% in one month) included, its Sharpe ratio is -0.06. None of the five means is statistically different from zero (|t| at most 1.74). Published carry studies report higher per-asset-class Sharpe ratios, but on samples ending around 2012.",
+  "found": "Own calculation, 2010-01 to 2026-02. Equity-index carry -0.433; fixed-income carry 0.169 without May 2025 (-0.064 with it); currency carry 0.233; commodity carry 0.267, max drawdown -50.7%; commodity momentum 0.004, max drawdown -72.1%.",
+  "source": "AQR data library (cached RUN/pages/raw/Century-of-Factor-Premia-Monthly.xlsx, Time-Series-Momentum-Factors-Monthly.xlsx)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C25",
+  "verdict": "supported",
+  "reason": "Quotes are on the page and the context states every element: 4.08% (t = 6.43), August 1960 to February 2014, 21 commodities, a cost estimate of 211.2 basis points and a 4.4 basis point half-spread. The return is for the long-short High4-minus-Low4 portfolio before costs, and the authors call the cost estimate conservative. A later draft (2017) repeats the same figures. This is a working paper; the published 2019 Journal of Finance text was not checked.",
+  "found": "consider the estimated average effective half-spread of 4.4 basis points in Marshall et al. (2012) for large commodity futures trades. [...] the total transaction cost would add up to 12×2×2×4.4 = 211.2 basis points, which is well below average nearby returns of over 18%. Even spreading returns of around 4% survive this conservative estimate",
+  "source": "https://conference.nber.org/conf_papers/f89296/f89296.pdf",
+  "suggested_fix": ""
+ }
+]

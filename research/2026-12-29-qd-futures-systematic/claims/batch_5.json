@@ -1,0 +1,69 @@
+[
+ {
+  "cid": "C21",
+  "claim": "A mix of 80% S&P 500 and 20% trend funds (equal mix of AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX) fell about 27% from 2020-02-19 to 2020-03-23, about the same as 80% S&P 500 and 20% T-bills (about 28%), but fell about 15% against about 20% from 2022-01-03 to 2022-10-12. With DBMF as the 20% (mix started May 2019) the falls were about 29% and 15%.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_TICKER.json for AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX, DBMF, KMLM, CTA (adjclose)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5ESP500TR.json (S&P 500 total return)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5EIRX.json (13-week T-bill yield, percent)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Daily adjusted closes to 2026-12-28. T-bill return = previous day yield/100 x calendar days/360. Fund mix = equal weight, rebalanced daily. Equal-volatility mix = w in the S&P 500 and 1-w in T-bills, w = fund volatility / S&P volatility over the period, rebalanced daily. 80/20 mixes are rebalanced monthly, drawdowns for them use month-ends."
+ },
+ {
+  "cid": "C22",
+  "claim": "From launch to 2026-12-28, KMLM (from December 2020) returned about 5.3% a year against about 12.9% for an S&P 500 and T-bill mix of equal volatility, and CTA (from March 2022) about 4.4% against about 14.9%. Their worst daily drawdowns were about -31% and -25%.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_TICKER.json for AQMIX, ASFYX, WTMF, ABYIX, PQTAX, RYMFX, MFTFX, DBMF, KMLM, CTA (adjclose)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5ESP500TR.json (S&P 500 total return)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_%5EIRX.json (13-week T-bill yield, percent)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Daily adjusted closes to 2026-12-28. T-bill return = previous day yield/100 x calendar days/360. Fund mix = equal weight, rebalanced daily. Equal-volatility mix = w in the S&P 500 and 1-w in T-bills, w = fund volatility / S&P volatility over the period, rebalanced daily. 80/20 mixes are rebalanced monthly, drawdowns for them use month-ends."
+ },
+ {
+  "cid": "C23",
+  "claim": "From January 2010 to February 2026, before costs and leaving May 2025 out of the carry series, combining AQR's trend factor and its all-macro carry factor 50/50 at equal risk gave a Sharpe ratio of about 0.33, lower than about 0.41 for trend alone. (Method: each series is scaled each month to 10% volatility using its trailing 36-month standard deviation, lagged one month, at least 30 months required.)",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Century-of-Factor-Premia-Monthly.xlsx (first sheet, header row starts with Date)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_IEF.json (Yahoo chart API, adjclose)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Time-Series-Momentum-Factors-Monthly.xlsx (first sheet; headers in the row starting with TSMOM, dates in column 1)"
+  ],
+  "source": "AQR data library; Yahoo",
+  "method": "As stated in the claim. Monthly excess returns, no costs, mean x 12, Sharpe = mean / sd x sqrt(12)."
+ },
+ {
+  "cid": "C24",
+  "claim": "From January 2010 to February 2026, before costs, AQR's Century of Factor Premia series show Sharpe ratios of about -0.43 for equity-index carry, 0.17 for fixed-income carry (May 2025 left out), 0.23 for currency carry, 0.27 for commodity carry with a worst drawdown of about -51%, and 0.00 for commodity momentum with a worst drawdown of about -72%.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/Century-of-Factor-Premia-Monthly.xlsx (first sheet, header row starts with Date)",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/F-F_Research_Data_Factors.csv",
+   "/home/user/researcher/research/2026-12-29-qd-futures-systematic/pages/raw/y_IEF.json (Yahoo chart API, adjclose)"
+  ],
+  "source": "AQR data library; Yahoo",
+  "method": "As stated in the claim. Monthly excess returns, no costs, mean x 12, Sharpe = mean / sd x sqrt(12)."
+ },
+ {
+  "cid": "C25",
+  "claim": "Boons and Porras Prado report that calendar-spread (spreading) returns from basis-momentum were about 4% a year in 1960-2014 for 21 commodities, above their rough estimate of 2.1% a year for trading costs, which assumes a 4.4 basis point half-spread.",
+  "evidence": [
+   {
+    "id": "SQ3-7",
+    "quote": "Even spreading returns of around 4% survive this conservative estimate, noting that spreading positions can be rebalanced with one trade",
+    "url": "https://conference.nber.org/conf_papers/f89296/f89296.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/conference.nber.org-a027d5e0a9.txt"
+   },
+   {
+    "id": "SQ3-20",
+    "quote": "These returns survive estimates of transaction costs based on the evidence in Marshall et al. (2012).",
+    "url": "https://conference.nber.org/conf_papers/f89296/f89296.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/conference.nber.org-a027d5e0a9.txt"
+   }
+  ]
+ }
+]
