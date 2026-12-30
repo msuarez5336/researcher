@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C1",
+  "verdict": "supported",
+  "reason": "All figures reproduce from the raw files. Context, not an error: early windows have only 2 qualifying SPY quotes a day, so the normal median leans on 2025-26 dates (the median of daily medians is still 0.062 points, 4.5 cents). No page I could reach states DoltHub's capture time; put-call parity on 24 Dec 2026 implies a forward near 742 against a reported SPY close of 740.23, so these look like same-day quotes near the close, not stale ones. The Nov-Dec 2026 widening is unexplained: at-the-money volatility in December (0.133) was about normal, Apple widened too, and 19% of SPY quotes were over 50 cents wide (2% in the normal period), often one side of a strike USD 1-2 wide while the other side was 10-20 cents. That may be poor quotes at the close, so it should not be presented as a trading-hours spread.",
+  "found": "SPY normal n=282, 82 dates: 0.0644 points, 5.0 cents. SPY 2-11 Apr 2025 n=31, 8 dates: 0.4705 points, 27 cents. SPY 16 Nov-28 Dec 2026 n=121, 16 dates: 0.1858 points, 15.0 cents (at or out of the money only: 0.146 points, 12 cents). AAPL normal n=356, 84 dates: 0.6626 points.",
+  "source": "DoltHub post-no-preference/options, RUN/pages/raw/dolt_*.json (own recomputation)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C2",
+  "verdict": "partial",
+  "reason": "The arithmetic reproduces, but the claim presents the totals as the result of the share of spread paid and does not say they include assumed fees of USD 0.70 a contract per side, which are 0.035 points: about a fifth of the 0.16 and a third of the 0.11. It also omits that both trades are priced at 30-day vega and that delta-hedging costs are excluded. The Nov-Dec 2026 input is an end-of-day spread that may overstate trading-hours spreads (see C1). The equal QQQ width is disclosed as an assumption; no measured QQQ figure was found.",
+  "found": "Vega per straddle: SPY USD 168.40, QQQ USD 154.32. Fees 0.0348 points. Normal, half: 0.1635 points, USD 27.5. Normal, 28%: 0.1069 points, USD 18.0. Nov-Dec 2026, half: 0.4063 points, USD 68.4. Spread only, without fees: 0.129, 0.072 and 0.372 points.",
+  "source": "DoltHub post-no-preference/options, RUN/pages/raw/dolt_*.json (own recomputation)",
+  "suggested_fix": "If QQQ options are assumed to be as wide as SPY options in volatility points, and commissions and fees are assumed to be USD 0.70 a contract per side, one monthly round trip in a short SPY, long QQQ at-the-money 30-day straddle pair costs about 0.16 volatility points per unit of vega (about USD 28 per SPY straddle, both legs) at the normal-period median end-of-day spread when half the spread is paid on each trade, about 0.11 (USD 18) when 28% is paid, and about 0.41 (USD 68) at the November to December 2026 end-of-day spread paying half. Fees are about 0.035 points of each figure; delta-hedging costs are excluded, and end-of-day spreads may be wider than those in trading hours."
+ },
+ {
+  "cid": "C3",
+  "verdict": "supported",
+  "reason": "Both numbers reproduce, and the USD 0.70 fee is stated in the claim. The break-even takes the earlier run's rounded inputs (0.701 points, Sharpe 0.959 and 0.919) as given and assumes costs leave volatility unchanged; I did not check those inputs.",
+  "found": "Monthly standard deviation 2.532 points; break-even cost 0.0292 points a month. Fees: 4 contract-sides x USD 0.70 / USD 168.40 + 4 x 0.70 / USD 154.32 = 0.0348 points.",
+  "source": "Own recomputation from the method's stated inputs",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C4",
+  "verdict": "partial",
+  "reason": "The 0.23 threshold reproduces. The 10-cent QQQ figure holds only after deducting the assumed USD 0.70 a contract in fees, which the claim does not mention; on spreads alone the point is about 13 cents. It also assumes costs are constant and leave the standard error unchanged.",
+  "found": "Standard error 0.75/2.9 = 0.2586; cost at t=2 is 0.2328 points. Less fees 0.0348 and SPY 0.0644 leaves a QQQ spread of 0.1336 points = 10.3 cents (13.0 cents without fees).",
+  "source": "DoltHub post-no-preference/options, RUN/pages/raw/dolt_*.json (own recomputation)",
+  "suggested_fix": "For the same pair, monthly costs above about 0.23 volatility points bring the t-value of its alpha below 2, if costs are constant from month to month. With SPY at its normal-period end-of-day spread, half the spread paid on each trade and assumed fees of USD 0.70 a contract per side, that point is reached when the QQQ spread is about 10 cents (about 13 cents before fees)."
+ },
+ {
+  "cid": "C5",
+  "verdict": "partial",
+  "reason": "The arithmetic is right for one option per unit of notional, but the claim does not say so; a straddle on the same notional costs twice as much (about 0.4% and 0.8%). The 0.29 is also not a figure the paper prints for one-month at-the-money options: it is the average of 0.30 (calls) and 0.28 (puts) for 10-30 day options within one standardized-moneyness unit of the money, a mean over contracts and so weighted to recent years.",
+  "found": "10-30 days / ATM 760.2 15.7 0.30 837.4 19.3 0.28; 'ATM, OTM and deep OTM for |k| in [0, 1), [1, 2) and [2, 6]'. Contract-weighted average 0.2895. Cost per single option: 0.145 x 0.11436% x 12 = 0.199% a year; both sides 0.398%.",
+  "source": "https://arxiv.org/pdf/2509.08096",
+  "suggested_fix": "A quoted spread of 0.29 volatility points (the average of the 0.30 for calls and 0.28 for puts that arXiv 2509.08096 reports for near-the-money S&P 500 options with 10 to 30 days left, 1996-2025), with half of it paid once a month on one 30-day at-the-money option, costs about 0.2% of notional a year; paying it on both entry and exit costs about 0.4%. A straddle costs twice as much."
+ }
+]

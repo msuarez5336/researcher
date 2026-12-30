@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C6",
+  "verdict": "partial",
+  "reason": "All five numbers reproduce, but the claim does not say that this was the Christmas week (24 December is a short day with 211 one-minute bars), so the result describes a holiday week only. 'Close to one tick' does not fit crude oil at 0.66 ticks, which is below the smallest possible quoted spread and shows the estimator's noise: single-day signed estimates are negative for ES on 22 December and MGC on 21 December, and full-size gold comes out at zero by the same method.",
+  "found": "Own recomputation (ticks): ES 0.95, ZN 1.16, CL 0.66, MCL 1.11, MGC 1.28 (0.01 difference is rounding); GC 0.00. Daily range: ES -0.73 to 1.46, ZN 1.10 to 1.22, CL 0.51 to 1.00, MCL 0.79 to 1.44, MGC -1.53 to 1.91. Six trading days, 21-24, 28 and 29 December. One search found no measured competing figure.",
+  "source": "Yahoo Finance chart API (raw files pages/raw/fut_TICKER_1m.json)",
+  "suggested_fix": "By the EDGE estimator, effective spreads in the holiday week of 21 to 29 December 2026 came out at about one tick or less in E-mini S&P 500 (0.95), 10-year Treasury (1.16), crude oil (0.66), micro crude (1.11) and micro gold (1.27) futures; these are noisy estimates from one-minute bars, not measured quotes, and a value below one tick is best read as one tick."
+ },
+ {
+  "cid": "C7",
+  "verdict": "partial",
+  "reason": "The shares of minutes traded and the micro crude and micro gold result reproduce (Sunday's empty bars excluded). The 70 to 280 contracts, however, are main-session volume only, not 'a day': the same files show about 110 to 470 a day over all hours. The claim also does not say it was a holiday week, when volume is likely to be lower than usual.",
+  "found": "Own recomputation, six trading days. Minutes traded: MZC 12.0%, MZW 15.2%, MZS 17.2%, MZL 14.5%, MZM 9.3%; MCL and MGC 100%. Main-session contracts a day: MZC 100, MZW 126, MZS 276, MZL 145, MZM 72. All hours: MZC 266, MZW 235, MZS 466, MZL 322, MZM 112. MZS main-session volume ranged from 56 to 864 a day. Contract shown: March 2027. One search found no competing volume figure for the micros.",
+  "source": "Yahoo Finance chart API (raw files pages/raw/fut_TICKER_1m.json)",
+  "suggested_fix": "In that holiday week, CBOT micro grain and oilseed futures (MZC, MZW, MZS, MZL, MZM) traded in only about 9% to 17% of the minutes of the main session, with about 70 to 280 contracts per main session (roughly 110 to 470 over the whole day) in the March 2027 contract Yahoo shows, while micro crude oil and micro gold traded in every minute of the main session."
+ },
+ {
+  "cid": "C8",
+  "verdict": "supported",
+  "reason": "Exchange fees match the cited pages, and the arithmetic holds. The commission part (USD 0.85 standard, USD 0.25 for the micro list that includes MCL and VXM, up to 1,000 contracts a month) is not in the cited evidence but is on IBKR's futures commission page in the cache, which should be cited too. The per-barrel ratio covers fees only, not the spread.",
+  "found": "CL 1.50+0.85+0.01 = 2.36; MCL 0.60+0.25+0.01 = 0.86; ratio 3.64. VIX 1.51+0.85+0.01 = 2.37; VXM 0.20+0.25+0.01 = 0.46; ratio 1.94. Commission page: '≤ 1,000 USD 0.85 /contract' and, for the list '... MCL, MRB, MGC, MWN, MTN, SIL, VXM ...', '≤ 1,000 USD 0.25 /contract'.",
+  "source": "https://www.interactivebrokers.com/en/pricing/commissions-futures.php",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C9",
+  "verdict": "partial",
+  "reason": "The arithmetic reproduces for all six figures, but the claim leaves out assumptions that matter. Only 7 of 21 markets fit at USD 25,000, 10 at USD 100,000 and 16 at USD 500,000, so the three figures describe different and, for small accounts, much less diversified programs. The other spreads are EDGE estimates from one holiday week, floored at one tick, and the 7.2 trades a year of signal turnover come from a published figure, not from this program.",
+  "found": "Own recomputation from contract_costs.csv: 3.03%, 2.56%, 1.23%; spreads doubled 5.07%, 4.26%, 2.01%. Fees alone: 1.00%, 0.86%, 0.45%. Markets held: 7, 10, 16. Half spreads for the contracts used were also re-estimated from the raw one-minute files and agree closely (MNG 0.52 against 0.56 dollars, SB 5.60 against 5.75). Using micros only where they exist, instead of full-size contracts where they fit, gives 1.71% at USD 500,000. One search found no directly comparable published cost.",
+  "source": "research/2026-12-30-qd-execution-costs/calc/carry_cost.py and contract_costs.csv; raw Yahoo files",
+  "suggested_fix": "Under stated assumptions (gross exposure of twice capital, published turnover for a one-month carry signal, assumed roll counts, spreads estimated from one holiday week with a one-tick minimum, and an assumed two-tick spread in micro grains), a long-short commodity futures carry program costs about 3.0% of capital a year at USD 25,000, 2.6% at USD 100,000 and 1.2% at USD 500,000, where only 7, 10 and 16 of the 21 markets fit; doubling the spreads raises this to about 5.1%, 4.3% and 2.0%."
+ },
+ {
+  "cid": "C10",
+  "verdict": "supported",
+  "reason": "The tick, the multiplier and the fee are on the cited pages and the arithmetic holds. The claim is conditional on a one-tick quote and does not say how often the spread is one tick. The USD 0.85 commission comes from IBKR's futures commission page, which should be cited too.",
+  "found": "'0.05 points, equal to $50.00 per contract'; 'The contract multiplier for each VX futures contract is $1000.' 0.025 + 2.37/1000 = 0.02737 points.",
+  "source": "https://www.cboe.com/tradable_products/vix/vix_futures/specifications",
+  "suggested_fix": ""
+ }
+]
