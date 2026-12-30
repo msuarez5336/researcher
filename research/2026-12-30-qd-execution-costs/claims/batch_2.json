@@ -1,0 +1,82 @@
+[
+ {
+  "cid": "C6",
+  "claim": "By the EDGE estimator, effective spreads from 21 to 29 December 2026 were close to one tick in E-mini S&P 500 (0.95), 10-year Treasury (1.16), crude oil (0.66), micro crude (1.11) and micro gold (1.27) futures.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/fut_TICKER_1m.json (Yahoo chart API, one-minute bars, 21 to 29 December 2026)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Main session, New York time: energy 09:00-14:30, metals 08:20-13:30, grains 09:30-14:20, S&P 500 09:30-16:00, Treasuries 08:20-15:00. Bars with volume only. Spread by the EDGE estimator of Ardia, Guidotti and Kroencke (Python package bidask, function edge(open, high, low, close, sign=True), installed), per day, then the root of the mean signed squared daily estimate. Tick sizes: ES 0.25, ZN 1/64, CL and MCL 0.01, MGC 0.10, MZC/MZW/MZS 0.5 cent, MZL 0.02, MZM 0.2. Traded minutes = bars with volume / all bars in the session."
+ },
+ {
+  "cid": "C7",
+  "claim": "In that week, CBOT micro grain and oilseed futures (MZC, MZW, MZS, MZL, MZM) traded in only about 9% to 17% of the minutes of the main session, with about 70 to 280 contracts a day in the front contract Yahoo shows, while micro crude oil and micro gold traded in every minute.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/fut_TICKER_1m.json (Yahoo chart API, one-minute bars, 21 to 29 December 2026)"
+  ],
+  "source": "Yahoo Finance chart API",
+  "method": "Main session, New York time: energy 09:00-14:30, metals 08:20-13:30, grains 09:30-14:20, S&P 500 09:30-16:00, Treasuries 08:20-15:00. Bars with volume only. Spread by the EDGE estimator of Ardia, Guidotti and Kroencke (Python package bidask, function edge(open, high, low, close, sign=True), installed), per day, then the root of the mean signed squared daily estimate. Tick sizes: ES 0.25, ZN 1/64, CL and MCL 0.01, MGC 0.10, MZC/MZW/MZS 0.5 cent, MZL 0.02, MZM 0.2. Traded minutes = bars with volume / all bars in the session."
+ },
+ {
+  "cid": "C8",
+  "claim": "At Interactive Brokers (fees seen 2026-12-30), commission plus exchange and regulatory fees are about USD 2.36 a side for a crude oil future and 0.86 for the micro, which is one tenth the size, so the micro costs about 3.6 times as much per barrel; for VIX futures they are 2.37 and 0.46 for a tenth of the size, about 1.9 times.",
+  "evidence": [
+   {
+    "id": "SQ3-1",
+    "quote": "CL, HO, RB USD 1.50 USD 1.50 USD 0.75",
+    "url": "https://investors.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+    "page": "research/2026-12-30-qd-execution-costs/pages/investors.interactivebrokers.com-e35c91527f.txt"
+   },
+   {
+    "id": "SQ3-2",
+    "quote": "MCL USD 0.60 USD 0.60 USD 0.30",
+    "url": "https://investors.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+    "page": "research/2026-12-30-qd-execution-costs/pages/investors.interactivebrokers.com-e35c91527f.txt"
+   },
+   {
+    "id": "SQ3-8",
+    "quote": "VIX USD 1.51 USD 1.51",
+    "url": "https://interactivebrokers.ie/en/accounts/fees/CBOE.php",
+    "page": "research/2026-12-30-qd-execution-costs/pages/interactivebrokers.ie-dbb98448a9.txt"
+   },
+   {
+    "id": "SQ3-9",
+    "quote": "GVZ, OVX, VM, VXEEM, VXM USD 0.20 USD 0.20",
+    "url": "https://interactivebrokers.ie/en/accounts/fees/CBOE.php",
+    "page": "research/2026-12-30-qd-execution-costs/pages/interactivebrokers.ie-dbb98448a9.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C9",
+  "claim": "Under stated assumptions (gross exposure of twice capital, a one-month carry signal, assumed roll counts and an assumed two-tick spread in micro grains), a long-short commodity futures carry program costs about 3.0% of capital a year at USD 25,000, 2.6% at USD 100,000 and 1.2% at USD 500,000, and doubling the spreads raises this to about 5.1%, 4.3% and 2.0%.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/fut_TICKER_1m.json",
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/calc/contract_costs.csv (cost per contract per trade used as input: half spread and fee)",
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/calc/carry_cost.py (states every assumption)"
+  ],
+  "source": "Yahoo; Interactive Brokers fee pages",
+  "method": "Independently redo the arithmetic: gross exposure 2 x capital spread equally over the markets that fit (smallest contracts first; the largest one may be up to 1.5 times the equal share); yearly trades per dollar of position = 7.2 (published turnover 3.6 x 2) + 2 x rolls a year (assumed, listed in the script); cost per trade = half spread + commission + exchange fee; rescaled to exactly 2 x capital. Judge whether the claim states its assumptions fairly."
+ },
+ {
+  "cid": "C10",
+  "claim": "A standard VIX future quoted at its minimum tick of 0.05 points costs about 0.027 points a side at Interactive Brokers: 0.025 for half the spread and about 0.0024 for USD 2.37 of commission and fees on a USD 1,000 multiplier.",
+  "evidence": [
+   {
+    "id": "SQ3-8",
+    "quote": "VIX USD 1.51 USD 1.51",
+    "url": "https://interactivebrokers.ie/en/accounts/fees/CBOE.php",
+    "page": "research/2026-12-30-qd-execution-costs/pages/interactivebrokers.ie-dbb98448a9.txt"
+   },
+   {
+    "id": "SQ3-10",
+    "quote": "0.05 points, equal to $50.00 per contract",
+    "url": "https://www.cboe.com/tradable_products/vix/vix_futures/specifications",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.cboe.com-96f49c9e73.txt"
+   }
+  ]
+ }
+]
