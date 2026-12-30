@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C6",
+  "verdict": "supported",
+  "reason": "Recomputed from the raw files; both figures reproduce within rounding, and fund adjusted closes are net of fund expenses. Data caveat: MFTFX's adjusted close falls 8.9% on the last day (2026-12-28) while its peers are flat, probably a distribution Yahoo has not yet recorded; neutralising that day lifts the fund mix to 3.4%, which does not change the conclusion.",
+  "found": "My figures: fund mix 3.26%/yr counted from the 2014-12-31 close (3.20% from the 2015-01-02 close), daily volatility 9.6%; equal-volatility mix 8.40%/yr with w = 0.539; S&P 500 TR 13.2%/yr, T-bills 2.17%/yr.",
+  "source": "RUN/pages/raw/y_*.json (Yahoo Finance chart API)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C7",
+  "verdict": "partial",
+  "reason": "All the stated numbers reproduce, but the description is not fair on two points. The 11.9% volatility is computed from monthly returns and is not labelled so (daily-return volatility is 14.3% against 14.1%). The 4-point drawdown advantage exists only at month-ends: on daily data the worst drawdowns are almost identical, -27.1% against -27.6%.",
+  "found": "My figures: 80/20 funds 11.44%/yr, month-end drawdown -15.2%, daily drawdown -27.1%, volatility 11.9% monthly / 14.3% daily. 80/20 T-bills 11.11%/yr, month-end drawdown -19.2%, daily drawdown -27.6%, volatility 11.8-11.9% monthly / 14.1% daily.",
+  "source": "RUN/pages/raw/y_*.json (Yahoo Finance chart API)",
+  "suggested_fix": "Over the same period, a portfolio of 80% S&P 500 and 20% of that seven-fund mix returned about 11.4% a year, against 11.1% for 80% S&P 500 and 20% T-bills, with about the same volatility (11.9% on monthly returns). Its worst drawdown was smaller at month-ends (about -15% against -19%) but almost the same on daily data (about -27% against -28%)."
+ },
+ {
+  "cid": "C8",
+  "verdict": "supported",
+  "reason": "Recomputed from the raw files; all four figures reproduce within 0.1 point, the residual depending on the start day and on whether years are counted as calendar days or 252 trading days.",
+  "found": "My figures: 2019-05-08 to 2026-12-28 DBMF 9.23%/yr, equal-volatility mix 10.74%/yr. From the 2022-12-30 close 6.48% against 15.60%; from the 2023-01-03 close 6.56% against 15.73%.",
+  "source": "RUN/pages/raw/y_DBMF.json, y_%5ESP500TR.json, y_%5EIRX.json (Yahoo Finance chart API)",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C9",
+  "verdict": "partial",
+  "reason": "3, 5 and 11 reproduce only under the method's selection rule (one market from each group before a second from any), which the claim does not state. As a plain statement of how many markets the account can hold it is too low: choosing the lowest-risk contracts gives about 5-6, 8 and 13. The USD 500,000 figure also moves between 10 and 12 with the volatility window.",
+  "found": "My figures with the group-first rule, two-year volatility: 25K = 3 (MZC, M6B, MTN), 100K = 5 (adds MNG, M2K), 500K = 11 (10 with one-year volatility, 12 with six-month). Best of all 65,535 combinations, two-year volatility: 25K = 6 (MTN, M6A, M6B, MJY, MZC, MZW; minimum account 24,993), 100K = 8, 500K = 13. With one-year volatility: 5, 8, 13.",
+  "source": "RUN/pages/raw/f_*.json (Yahoo); RUN/pages/www.ampfutures.com-321f6b0167.txt (all contract sizes confirmed)",
+  "suggested_fix": "At a 10% volatility target, and spreading across asset groups before adding a second market from any group, an account of USD 25,000 can hold about 3 micro futures markets with at least one contract each at an average signal, USD 100,000 about 5, and USD 500,000 about 10 to 12; picking only the lowest-risk contracts allows more (about 5-6, 8 and 13), mostly currencies and grains at the small sizes."
+ },
+ {
+  "cid": "C10",
+  "verdict": "supported",
+  "reason": "All quotes are on the cached pages and mean what the claim says; the post covers the UK tax year 6 April to 5 April and was published 15 April 2026. Two notes: CTA's 0.86% is after a fee waiver (0.91% gross), and Carver's table lists a separate 0.04% for fees outside the 0.88%. ETF expense ratios also exclude the funds' own trading costs, so the two sets of figures should not be presented as like for like.",
+  "found": "My total slippage [...] was 0.55% of my starting capital; and commissions were 0.33% . That's an all in cost of 0.88%, very much in line with last year and previous years. | CTA: Net Expense Ratio 0.86% | KMLM: Total Annual Fund Operating Expense 0.90% | DBMF: Expense Ratio 0.85%",
+  "source": "https://qoppac.blogspot.com/2026/04/annual-performance-update-year-12.html",
+  "suggested_fix": ""
+ }
+]

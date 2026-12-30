@@ -1,0 +1,122 @@
+[
+ {
+  "cid": "C16",
+  "claim": "Koijen, Moskowitz, Pedersen and Vrugt report a Sharpe ratio of 1.49 for carry diversified across asset classes in their original sample, before costs, with its three worst drawdowns in 1992, 1997-1998 and 2007-2009.",
+  "evidence": [
+   {
+    "id": "SQ2-1",
+    "quote": "earns an annualized Sharpe ratio between 0.6 to 0.9, and a portfolio of carry strategies\nacross all asset classes earns a Sharpe ratio of 1.5.",
+    "url": "https://pages.stern.nyu.edu/~lpederse/papers/Carry.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/pages.stern.nyu.edu-ee986bb669.txt"
+   },
+   {
+    "id": "SQ2-2",
+    "quote": "Average         7.3%             4.8%             4.0%\n                   St.dev.        4.9%             5.1%             5.4%\n                   Skewness       -0.22            -0.53            -1.07",
+    "url": "https://pages.stern.nyu.edu/~lpederse/papers/Carry.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/pages.stern.nyu.edu-ee986bb669.txt"
+   },
+   {
+    "id": "SQ2-4",
+    "quote": "(September 1992 to December 1992, May 1997 to September 1998, and November 2007\nto January 2009) coincide with major global business cycle and macroeconomic events",
+    "url": "https://pages.stern.nyu.edu/~lpederse/papers/Carry.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/pages.stern.nyu.edu-ee986bb669.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C17",
+  "claim": "A December 2026 conference draft finds that a long-short commodity carry strategy earned 5.98% a year in 2005-2025 (t 2.86) before trading costs, with a stock-market beta near zero over 1871-2025.",
+  "evidence": [
+   {
+    "id": "SQ3-1",
+    "quote": "the long-short spread is 5.20% (t=5.75) with a Sharpe ratio of 0.46.",
+    "url": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.aeaweb.org-8cd39d315a.txt"
+   },
+   {
+    "id": "SQ3-2",
+    "quote": "The long-short carry strategy earns a significant premium in every era: 5.13% (t=4.06) in 1871-1959, 4.96% (t=3.14) in 1960-2004, and 5.98% (t=2.86) in 2005-2025",
+    "url": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.aeaweb.org-8cd39d315a.txt"
+   },
+   {
+    "id": "SQ3-3",
+    "quote": "The cross-sectional carry strategy therefore earns a premium that is largely orthogonal to equity market risk.",
+    "url": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.aeaweb.org-8cd39d315a.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C18",
+  "claim": "An EDHEC study covering January 1970 to August 2018 reports Sharpe ratios after transaction costs of about 0.69 for commodity basis, 0.62 for momentum, 0.81 for basis-momentum and 0.14 for hedging pressure, all in-sample.",
+  "evidence": [
+   {
+    "id": "SQ3-8",
+    "quote": "Long Short (Low-High) 584 13.76% 16.98% 0.029 3.097 0.811 0.686",
+    "url": "https://climateinstitute.edhec.edu/system/files/publications/factor_based_commodity_investing_1.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/climateinstitute.edhec.edu-624a01a48e.txt"
+   },
+   {
+    "id": "SQ3-9",
+    "quote": "Long Short (High-Low) 584 14.93% 20.80% 0.076 3.144 0.718 0.616",
+    "url": "https://climateinstitute.edhec.edu/system/files/publications/factor_based_commodity_investing_1.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/climateinstitute.edhec.edu-624a01a48e.txt"
+   },
+   {
+    "id": "SQ3-10",
+    "quote": "Long Short (High - Low) 584 16.36% 17.60% 0.064 3.371 0.930 0.810",
+    "url": "https://climateinstitute.edhec.edu/system/files/publications/factor_based_commodity_investing_1.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/climateinstitute.edhec.edu-624a01a48e.txt"
+   },
+   {
+    "id": "SQ3-11",
+    "quote": "Long Short (High - Low) 584 4.95% 20.37% \u22120.335 3.608 0.243 0.139",
+    "url": "https://climateinstitute.edhec.edu/system/files/publications/factor_based_commodity_investing_1.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/climateinstitute.edhec.edu-624a01a48e.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C19",
+  "claim": "Trading ahead of the S&P GSCI index roll earned no abnormal profit after costs once the period after 2004 is considered (sample to 2010), and seasonal commodity strategies tested out of sample in 2016-2024 did not robustly beat a long-only benchmark.",
+  "evidence": [
+   {
+    "id": "SQ3-17",
+    "quote": "not generate abnormal profits after transaction costs.",
+    "url": "https://business.ucdenver.edu/jpmorgancenter/content/poster-loic-marechal",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/business.ucdenver.edu-b9807d9768.txt"
+   },
+   {
+    "id": "SQ3-19",
+    "quote": "The evidence does not establish robust benchmark outperformance and shows that model performance varies materially across market subperiods.",
+    "url": "https://arxiv.org/pdf/2609.12227",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/arxiv.org-c8a5df8768.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C20",
+  "claim": "In one practitioner's simulation with a 25% volatility target, accounts of USD 25,000, 100,000 and 500,000 held about 5, 12 and 30 markets on average, and Carver estimates that rounding 45 markets to whole contracts costs about 0.1 Sharpe ratio units at USD 100,000 and 0.3 at USD 50,000.",
+  "evidence": [
+   {
+    "id": "SQ4-4",
+    "quote": "This gives us a SR penalty of around 0.1 SR versus what we could do with unrounded positions. The penalty would be larger (in expectation) with less capital and / or more instruments (eg it's 0.3SR with 50k).",
+    "url": "https://qoppac.blogspot.com/2021/10/mr-greedy-and-tale-of-minimum-tracking.html",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/qoppac.blogspot.com-c03fdede33.txt"
+   },
+   {
+    "id": "SQ4-7",
+    "quote": "At $25k the account holds about 5 instruments on an average day, at $50k about 8, at $100k about 12, at $500k about 30.",
+    "url": "https://plaintape.substack.com/p/how-much-does-it-really-cost-to-hold",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/plaintape.substack.com-554adbfda3.txt"
+   },
+   {
+    "id": "SQ4-8",
+    "quote": "At $25k the held count falls to 5 on an average day, half the $50k book. The realised volatility drops to 19%, below the 25% target.",
+    "url": "https://plaintape.substack.com/p/how-much-does-it-really-cost-to-hold",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/plaintape.substack.com-554adbfda3.txt"
+   }
+  ]
+ }
+]

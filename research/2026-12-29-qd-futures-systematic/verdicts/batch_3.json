@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C11",
+    "verdict": "supported",
+    "reason": "Exhibits 2 and 6 give all the figures: excess return over three-month T-bills of 4.2% (SG Trend, net of management and incentive fees) and 7.0% (S&P 500, also an excess return), Sharpe 0.31 and 0.46, and 0.53 for the 80/20 mix. Notes: the Exhibit 2 footnote says December 2000 to December 2025 while Exhibit 6 gives the same figures for January 2000 to December 2025; the 80/20 mix is hypothetical; and its printed 6.2% return divided by 12.2% volatility gives about 0.51, not 0.53, so avoid quoting the 6.2%.",
+    "found": "Annualized excess return 4.2% 4.2% 7.0% 6.5% ... Sharpe ratio 0.31 0.33 0.46 0.56 [Exhibit 6]; Sharpe ratio 0.46 0.31 0.53 [Exhibit 2]; \"The stand-alone performance of SG Trend Index since 2000, which is presented net of management and incentive fees, is weaker than stocks.\"",
+    "source": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2F9922231.PDF",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C12",
+    "verdict": "supported",
+    "reason": "Endnote 6 of the paper states both Sharpe ratios and both periods. Evidence SQ1-12 (0.3% return) is about a static 12-month multi-asset strategy in 2009-2019, not the SG Trend Index, so it should not be cited for this claim. A search summary attributes a lower figure (about 0.05 for 2010-2018) to AQR, but I could not confirm it on AQR's page, and it covers a different window.",
+    "found": "launched at the beginning of 2000, experienced an annualized Sharpe ratio of approximately 0.41 over its first decade (2000–2009). In its second decade (2010–2019), its annualized Sharpe ratio fell by nearly half (0.21)",
+    "source": "https://people.duke.edu/~charvey/Research/Published_Papers/P167_Breaking_bad_trends.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C13",
+    "verdict": "partial",
+    "reason": "The numbers, periods and universe match Table 1, but they belong to the single fastest (EWM-5-20) and single slowest (EWM-50-200) signals, not to fast and slow signals in general; the next-fastest signal fell to 0.22. The table's errors are about 0.24-0.27 per estimate, so the slow signal's drop from 0.70 to 0.40 is within the noise and should not be stated as a firm finding. Competing evidence: arXiv 2507.15876 (24 futures, 2010-2025) reports a short-term trend Sharpe of 0.37 in its appendix, also below its long-term factor (0.70).",
+    "found": "5 0.84 ± 0.27 0.12 ± 0.24 | 10 0.83 ± 0.27 0.22 ± 0.24 | 20 0.79 ± 0.27 0.27 ± 0.26 | 50 0.70 ± 0.27 0.40 ± 0.26; \"with the fastest signal collapsing to 0.12 and the slowest still delivering 0.40\"",
+    "source": "https://arxiv.org/pdf/2607.01550",
+    "suggested_fix": "A 2026 preprint covering about 100 futures finds that the Sharpe ratio of its fastest trend signal fell from 0.84 (±0.27) in 1995-2009 to 0.12 (±0.24) in 2009-2025, while its slowest signal went from 0.70 (±0.27) to 0.40 (±0.26), a drop within the margin of error."
+  },
+  {
+    "cid": "C14",
+    "verdict": "supported",
+    "reason": "Both abstracts state the findings; only the abstracts were read, not the full papers. The asset-by-asset finding is in the abstract but not in the quote attached as SQ1-5, so that quote should be replaced. A critique of Huang et al. (buttondown.com/mdickens) disputes their conclusions about the strategy, not the asset-by-asset result.",
+    "found": "This paper shows that asset-by-asset time series regressions reveal little evidence of TSM, both in- and out-of-sample. [Huang et al.]; Without scaling by volatility, time series momentum and a buy-and-hold strategy offer similar cumulative returns, and their alphas are not significantly different. [Kim et al., https://econpapers.repec.org/RePEc:eee:finmar:v:30:y:2016:i:c:p:103-124]",
+    "source": "https://econpapers.repec.org/article/eeejfinec/v_3a135_3ay_3a2020_3ai_3a3_3ap_3a774-794.htm",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C15",
+    "verdict": "supported",
+    "reason": "Exhibits 1 and 5 give 11.2% net of simulated costs and 2/20 fees, Sharpe 0.77 and a -26.3% worst drawdown, all labelled hypothetical. That AQR sells the strategy is only implied in the paper (\"products offering this strategy\") but is confirmed by its Managed Futures fund page, https://funds.aqr.com/funds/aqr-managed-futures-strategy-fund, which should be cited. Note: 11.2% is not an excess return, so it is not comparable with the 4.2% in C11; a secondary summary of the later 1880-2016 version gives 7.3% net excess return (https://alphaarchitect.com/2018/02/08/time-series-momentum-aka-trend-following-the-historical-evidence/).",
+    "found": "Jan 1880-Dec 2013 14.9% 11.2% 9.7% 0.77 0.00 -0.04; \"Strategy performance after simulated transaction costs both gross and net of hypothetical 2-and-20 fees.\"; 1 Aug 1947 Dec 1948 May 1951 -26.3% 16 29 45",
+    "source": "https://www.TrendFollowing.com/whitepaper/Century_Evidence_Trend_Following.pdf",
+    "suggested_fix": ""
+  }
+]

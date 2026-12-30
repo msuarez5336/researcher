@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C16",
+    "verdict": "contradicted",
+    "reason": "The cited PDF is a July 2012 draft marked 'Preliminary and Incomplete'. The authors' final version (JFE 2018) reports a diversified Sharpe ratio of 1.20, not 1.49, and different worst drawdowns: 1972-1975, 1980-1982 and 2008-2009. Even within the draft the claim mixes two strategies: 1.49 is the current-carry portfolio, while the 1992, 1997-1998 and 2007-2009 downturns are measured on the carry1-12 factor (Sharpe 0.95). The draft contains no discussion of trading costs, so 'before costs' is an inference from it.",
+    "found": "The three biggest global carry drawdowns are August 1972 to September 1975, March 1980 to June 1982, and August 2008 to February 2009.",
+    "source": "https://research-api.cbs.dk/ws/files/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf",
+    "suggested_fix": "Koijen, Moskowitz, Pedersen and Vrugt (JFE 2018; data to September 2012) report a Sharpe ratio of 1.20, before trading costs, for carry diversified across asset classes, with its three biggest drawdowns in August 1972-September 1975, March 1980-June 1982 and August 2008-February 2009."
+  },
+  {
+    "cid": "C17",
+    "verdict": "supported",
+    "reason": "The draft (version dated December 2026, AEA 2027 preliminary programme) gives 5.98% (t=2.86) for 2005-2025 and a full-sample market beta of -0.03 (t=-1.58). 'Before trading costs' is not stated in the paper, but a full-text search shows no cost deduction or cost discussion for the strategy, so the returns are gross by construction. The one opposing search found no conflicting figure.",
+    "found": "A CAPM regression for the long-short strategy yields an intercept of 5.36% (t=5.90) and a market beta of −0.03 (t=−1.58).",
+    "source": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C18",
+    "verdict": "supported",
+    "reason": "Table 3's 'SR adjusted' column gives 0.686, 0.616, 0.810 and 0.139 for the long-short basis, momentum, basis-momentum and hedging pressure portfolios over 1970:01-2018:08. The adjustment assumes a 4.4 basis point half-spread and covers monthly roll-over only. 'In-sample' is the claim's own wording for these full-sample statistics; the paper does not use the term for Table 3. The opposing search found no conflicting figure.",
+    "found": "Adjusted Sharpe Ratio (SR Adjusted, assuming half spread of 4.4 basis points) are annualized.",
+    "source": "https://climateinstitute.edhec.edu/system/files/publications/factor_based_commodity_investing_1.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C19",
+    "verdict": "partial",
+    "reason": "The seasonal half is supported (15 commodities, 2016-2024, after costs). The roll half misstates the poster: it finds no net profit either before or after financialization, not only 'once the period after 2004 is considered'. It is also stated as settled, although Mou (2010) reports front-running Sharpe ratios as high as 4.39 for 2000 to March 2010. Mou was seen only through a search summary of the SSRN abstract (SSRN returned 403), and whether that figure is net of costs was not established.",
+    "found": "CAPCs net of transaction costs do not show trivial arbitrage opportunities, neither before, nor after the financialization.",
+    "source": "https://business.ucdenver.edu/jpmorgancenter/content/poster-loic-marechal",
+    "suggested_fix": "A conference poster by Dubois and Maréchal (data to 2010) finds that trading ahead of the S&P GSCI roll earned no abnormal profit after transaction costs, either before or after the December 2003 surge in index investment, although Mou (2010) reported Sharpe ratios as high as 4.39 for such strategies over 2000 to March 2010 (read only via a search summary of the abstract). Seasonal strategies on 15 commodity futures tested out of sample in 2016-2024 did not robustly beat an equal-weight long benchmark after costs."
+  },
+  {
+    "cid": "C20",
+    "verdict": "partial",
+    "reason": "The numbers match both sources: Carver's 0.1 comes from a 45-instrument, USD 100K backtest, and 0.3 is his figure for 50K. But the first source counts instruments, not markets, and says its count includes micro and mini duplicates, so 'markets' overstates breadth. The claim also omits that the holdings come from a dynamic optimiser over 224 instruments applying today's contract menu back to 2006, including contracts that did not yet exist. The same post notes that Carver's own USD 100,000 portfolio averaged seven instruments, not 12.",
+    "found": "Each run applies today’s contract menu to the whole window from 2006 to mid-2026, so some simulated positions use contracts that did not trade on the dates shown.",
+    "source": "https://plaintape.substack.com/p/how-much-does-it-really-cost-to-hold",
+    "suggested_fix": "In one practitioner's simulation (2006 to mid-2026, 25% volatility target, dynamic optimiser over 224 instruments, using today's contract menu throughout), accounts of USD 25,000, 100,000 and 500,000 held about 5, 12 and 30 instruments on average, counting micro and mini variants separately; Carver's own USD 100,000 portfolio averaged seven. Separately, Carver estimates from a backtest that simply rounding positions in 45 markets to whole contracts costs about 0.1 Sharpe ratio units at USD 100,000 and 0.3 at USD 50,000."
+  }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "cid": "C11",
+  "claim": "From 2000 to 2025 the SG Trend Index earned 4.2% a year above T-bills after manager fees, against 7.0% for the S&P 500, with Sharpe ratios of 0.31 and 0.46; an 80/20 stock and trend mix had 0.53.",
+  "evidence": [
+   {
+    "id": "SQ1-8",
+    "quote": "Annualized excess return 7.0% 4.2% 6.2%",
+    "url": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2F9922231.PDF",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/institutional.fidelity.com-94111f5b2d.txt"
+   },
+   {
+    "id": "SQ1-9",
+    "quote": "Sharpe ratio 0.46 0.31 0.53",
+    "url": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2F9922231.PDF",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/institutional.fidelity.com-94111f5b2d.txt"
+   },
+   {
+    "id": "SQ1-10",
+    "quote": "the S&P 500, \u20130.11, and conditional correlation when stocks are down, \u20130.31, during the same",
+    "url": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2F9922231.PDF",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/institutional.fidelity.com-94111f5b2d.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "Goulding, Harvey and Mazzoleni report that the SG Trend Index's Sharpe ratio fell from about 0.41 in 2000-2009 to about 0.21 in 2010-2019.",
+  "evidence": [
+   {
+    "id": "SQ1-12",
+    "quote": "only 0.3% in the post-GFC expansion period",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P167_Breaking_bad_trends.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/people.duke.edu-330c0df806.txt"
+   },
+   {
+    "id": "SQ1-13",
+    "quote": "annualized Sharpe ratio fell by nearly half (0.21)",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P167_Breaking_bad_trends.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/people.duke.edu-330c0df806.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "A 2026 preprint covering about 100 futures finds that the Sharpe ratio of fast trend signals fell from 0.84 in 1995-2009 to 0.12 in 2009-2025, while slow signals fell from 0.70 to 0.40.",
+  "evidence": [
+   {
+    "id": "SQ1-14",
+    "quote": "yet since approximately 2009, short-term trends have ceased to deliver reliable returns.",
+    "url": "https://arxiv.org/abs/2607.01550",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/arxiv.org-19eaefa285.txt"
+   },
+   {
+    "id": "SQ1-15",
+    "quote": "with the fastest signal collapsing to 0.12 and the slowest still",
+    "url": "https://arxiv.org/pdf/2607.01550",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/arxiv.org-9393ac000e.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C14",
+  "claim": "Huang, Li, Wang and Zhou (2020) find little evidence of time-series momentum asset by asset, and Kim, Tse and Wald (2016) find that without volatility scaling it does not beat buy-and-hold significantly.",
+  "evidence": [
+   {
+    "id": "SQ1-5",
+    "quote": "From an investment perspective, the TSM strategy is profitable, but its performance is virtually the same as that of a similar strategy that is based on historical sample mean and does not require predictability.",
+    "url": "https://econpapers.repec.org/article/eeejfinec/v_3a135_3ay_3a2020_3ai_3a3_3ap_3a774-794.htm",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/econpapers.repec.org-a40c479a35.txt"
+   },
+   {
+    "id": "SQ1-6",
+    "quote": "Without scaling by volatility, time series momentum and a buy-and-hold strategy offer similar cumulative returns, and their alphas are not significantly different.",
+    "url": "https://econpapers.repec.org/RePEc:eee:finmar:v:30:y:2016:i:c:p:103-124",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/econpapers.repec.org-4eb346bc75.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C15",
+  "claim": "AQR's simulation of trend following from 1880 to 2013 shows 11.2% a year after simulated trading costs and fund fees, a Sharpe ratio of 0.77 and a worst drawdown of -26.3%; it is hypothetical and published by a firm that sells the strategy.",
+  "evidence": [
+   {
+    "id": "SQ1-2",
+    "quote": "Jan 1880-Dec 2013 14.9% 11.2% 9.7% 0.77 0.00 -0.04",
+    "url": "https://www.TrendFollowing.com/whitepaper/Century_Evidence_Trend_Following.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.TrendFollowing.com-fa6e7906a3.txt"
+   },
+   {
+    "id": "SQ1-4",
+    "quote": "1 Aug 1947 Dec 1948 May 1951 -26.3% 16 29 45",
+    "url": "https://www.TrendFollowing.com/whitepaper/Century_Evidence_Trend_Following.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/www.TrendFollowing.com-fa6e7906a3.txt"
+   }
+  ]
+ }
+]

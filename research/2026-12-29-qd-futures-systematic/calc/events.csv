@@ -1,0 +1,36 @@
+event,series,months,excess_return_pct
+2008 crisis,mkt,16,-51.4
+2008 crisis,Trend all,16,29.6
+2008 crisis,All Macro Carry,16,-4.7
+2008 crisis,Commodities Carry,16,7.1
+2008 crisis,Commodities Momentum,16,0.3
+2020 Q1,mkt,3,-20.5
+2020 Q1,Trend all,3,12.3
+2020 Q1,All Macro Carry,3,-4.8
+2020 Q1,Commodities Carry,3,-18.6
+2020 Q1,Commodities Momentum,3,-17.8
+2022,mkt,12,-21.0
+2022,Trend all,12,24.7
+2022,All Macro Carry,12,-1.5
+2022,Commodities Carry,12,39.9
+2022,Commodities Momentum,12,29.5
+2023,mkt,12,20.8
+2023,Trend all,12,-8.1
+2023,All Macro Carry,12,4.8
+2023,Commodities Carry,12,-2.4
+2023,Commodities Momentum,12,-5.8
+2024,mkt,12,18.9
+2024,Trend all,12,3.5
+2024,All Macro Carry,12,2.7
+2024,Commodities Carry,12,22.8
+2024,Commodities Momentum,12,26.2
+2025,mkt,12,12.8
+2025,Trend all,12,1.8
+2025,All Macro Carry,11,2.9
+2025,Commodities Carry,12,12.7
+2025,Commodities Momentum,12,9.3
+2026 to May,mkt,5,9.6
+2026 to May,Trend all,5,15.4
+2026 to May,All Macro Carry,2,2.4
+2026 to May,Commodities Carry,2,0.6
+2026 to May,Commodities Momentum,2,21.7
