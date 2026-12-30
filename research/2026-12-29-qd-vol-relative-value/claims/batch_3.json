@@ -1,0 +1,93 @@
+[
+ {
+  "cid": "C11",
+  "claim": "An open-code replication on the 50 largest S&P 500 stocks, 1996 to 2024, finds that vega-neutral dispersion earned 1.385 volatility points a month before costs and 0.030 after quoted half-spreads, and lost after costs in both 2015-2019 (-0.758) and 2020-2024 (-0.940); commissions and hedging costs are not included.",
+  "evidence": [
+   {
+    "id": "SQ3-4",
+    "quote": "and the quoted half-spread costs 1.354, leaving 0.030 (t = 0.14, Sharpe 0.04). Net of",
+    "url": "https://raw.githubusercontent.com/petersifter/correlation-risk-premium/main/README.md",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/raw.githubusercontent.com-e5649b0413.txt"
+   },
+   {
+    "id": "SQ3-5",
+    "quote": "| 2015-19 | 0.255 | 1.013 | -0.758 |",
+    "url": "https://raw.githubusercontent.com/petersifter/correlation-risk-premium/main/README.md",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/raw.githubusercontent.com-e5649b0413.txt"
+   },
+   {
+    "id": "SQ3-6",
+    "quote": "| 2020-24 | 0.329 | 1.268 | -0.940 |",
+    "url": "https://raw.githubusercontent.com/petersifter/correlation-risk-premium/main/README.md",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/raw.githubusercontent.com-e5649b0413.txt"
+   },
+   {
+    "id": "SQ3-8",
+    "quote": "Commissions, exchange fees, and delta-hedging costs aren't modeled. The P&L formula assumes",
+    "url": "https://raw.githubusercontent.com/petersifter/correlation-risk-premium/main/README.md",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/raw.githubusercontent.com-e5649b0413.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "Driessen, Maenhout and Vilkov (Journal of Finance 2009) conclude that the correlation risk premium cannot be exploited with realistic trading frictions.",
+  "evidence": [
+   {
+    "id": "SQ3-2",
+    "quote": "The correlation risk premium cannot be exploited with realistic trading frictions",
+    "url": "https://econpapers.repec.org/RePEc:bla:jfinan:v:64:y:2009:i:3:p:1377-1406",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/econpapers.repec.org-fe45d7bfee.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "The implied-minus-realised correlation premium has shrunk: the open-code replication puts it at 0.169 in the 1990s and 0.027 since 2020, with a 95% interval for the 2020s that includes zero, while a 2026 preprint finds a fall from 3.7 to 0.6 points that is not statistically significant.",
+  "evidence": [
+   {
+    "id": "SQ3-3",
+    "quote": "The gap has shrunk from 0.169 in the 1990s to 0.027 since 2020, and the 2020s confidence",
+    "url": "https://raw.githubusercontent.com/petersifter/correlation-risk-premium/main/README.md",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/raw.githubusercontent.com-e5649b0413.txt"
+   },
+   {
+    "id": "SQ6-13",
+    "quote": "premium falls from 3.7 to 0.6 correlation points per month. The decline is not statistically significant",
+    "url": "https://mail.scholarbro.com/p/338120-one-premium-in-four-disguises-volatility-arbitrage-implied-correlati",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/mail.scholarbro.com-e001f167e7.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C14",
+  "claim": "A simplified dispersion trade, short S&P 500 30-day variance and long equal vega in AAPL, AMZN, GOOGL, GS and IBM at Cboe volatility-index levels, earned 0.47 volatility points a month before costs from January 2011 to October 2026 (t 1.5), with a Sharpe ratio of 0.35 against 0.87 for the S&P 500.",
+  "evidence": [
+   {
+    "id": "LEAD-35",
+    "quote": "\"Mini dispersion, equal vega\",2011-01,2011-01,2026-10,190,0.468,1.453,0.165,0.353,0.869,0.246,0.206,0.509,-28.56,2020-02,-0.683",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/mini_dispersion.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C15",
+  "claim": "Schneider and Stubinger's S&P 500 dispersion backtest (2000 to 2017) reports 14.52% and 26.51% a year after costs, but assumes costs of only 10 basis points per straddle.",
+  "evidence": [
+   {
+    "id": "SQ3-10",
+    "quote": "returns of 14.52 and 26.51 percent p.a. after transaction costs, as well as a Sharpe ratio of 0.40 and 0.34, respectively.",
+    "url": "https://www.mdpi.com/2227-7390/8/9/1627",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.mdpi.com-558a6226ca.txt"
+   },
+   {
+    "id": "SQ3-11",
+    "quote": "our back-testing study supposes transaction costs of 10 bps per straddle and 2.5 bps per stock for delta hedging.",
+    "url": "https://www.mdpi.com/2227-7390/8/9/1627",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.mdpi.com-558a6226ca.txt"
+   }
+  ]
+ }
+]

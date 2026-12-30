@@ -1,0 +1,29 @@
+item,value
+XSP level,741.9
+XSP notional $,74189.7
+XSP straddle vega $ per vol point,169.69
+SPX straddle vega $ per vol point,1696.88
+AAPL price,343.76
+AMZN price,274.04
+GOOGL price,290.16
+GS price,817.37
+IBM price,281.79
+5-stock dispersion: vega per stock set by largest one-lot $,186.95
+5-stock dispersion: XSP straddles needed,5.51
+5-stock dispersion: short index notional $,408685.0
+5-stock dispersion: option contracts opened a month,36.0
+"commission at $0.65 a contract, opened and held to expiry $",23.4
+5-stock dispersion: gross profit a month $ (mean points x vega),437.46
+5-stock dispersion: worst month $,-26696.55
+50 one-lot stock straddles: total vega $,2998.13
+50-stock dispersion: short index notional needed $ (one lot each),1310817.0
+50-stock dispersion: contracts a month,104.0
+Front VX (6+ days left) 2018-02-02,15.62
+same contract 2018-02-05,33.23
+loss per short VX that day $,17600.0
+Front VX 2026-12-28,17.86
+loss per short VX 2024-08-05 $,10245.9
+S&P 500 Sharpe 2007-04 to 2011-12,0.02
+S&P 500 Sharpe 2012-01 to 2017-12,1.57
+S&P 500 Sharpe 2018-01 to 2026-12,0.72
+S&P 500 Sharpe 2012-01 to 2026-12,0.94

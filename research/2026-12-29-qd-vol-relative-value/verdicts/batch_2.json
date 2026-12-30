@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C6",
+  "verdict": "supported",
+  "reason": "Independent recomputation from RXM, S&P 500 TR and T-bill data (204 months, data to 2026-12-28) gives 8.45% a year, 8.88% for the equal-volatility mix, alpha 0.43% and t 0.35. Cboe's methodology confirms the 25-delta short put / long call; no trading costs were deducted.",
+  "found": "\"RXM risk reversal (sell 25-delta put, buy 25-delta call)\",2010-01,2026-12,204,0.0845,0.0888,0.0842,0.8326,0.879,0.5231,0.0043,0.3459",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C7",
+  "verdict": "partial",
+  "reason": "The 0.216% is the return after hedging both variance risk and market risk, not variance risk alone as the claim says. The sample, the insignificance and the survival after bid-ask costs are supported; the data are monthly.",
+  "found": "Once that is hedged by buying variance swaps, and market risk is also hedged, most of the premium is lost, and the buyer of the skew swap earns a return of 0.216% that is both economically small and statistically insignificant.",
+  "source": "https://openaccess.city.ac.uk/id/eprint/15209/1/RFS%20Skew%20Risk%20Premium%20with%20Kozhan%20and%20Schneider.pdf",
+  "suggested_fix": "Kozhan, Neuberger and Schneider (S&P 500 options, January 1996 to January 2012) find that the skew premium survives bid-ask costs on its own, but that once variance risk and market risk are both hedged the skew swap earns only 0.216% in monthly data, which is statistically insignificant."
+ },
+ {
+  "cid": "C8",
+  "verdict": "supported",
+  "reason": "The Alpha Architect summary states the 19.6% and 5.5% monthly returns, the January 1996 to June 2007 sample and the loss of significance at 1.25 times the quoted spread; the claim attributes them to a secondary summary. The figures were not checked against the paper, later published in JFQA (2017).",
+  "found": "After transaction costs (bid-ask spread), straddle L/S strategy yields significant 5.5% monthly return (naked call L/S earns insignificant 4.8% monthly return). This return becomes insignificant if bid-ask spread is higher than what is quoted (1.25 times quoted spread).",
+  "source": "https://alphaarchitect.com/2014/01/equity-term-structure-and-option-returns/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C9",
+  "verdict": "partial",
+  "reason": "The numbers reproduce independently (4.42% vs 11.09%), but only with each leg sized at 25% of capital and T-bill interest added (W = .25 in rv_calc.py), which the claim omits. The return depends on that sizing: recomputed at 100% of capital per leg it is 0.7% a year against 35.6% for the mix.",
+  "found": "\"Calendar: short 1st, long 4th, equal notional\": ([(1, -1), (4, 1)], W, False) [W = .25]; row: \"Calendar: short 1st, long 4th, equal notional\",0.03 pt a side,2010-01,2026-12,204,0.0442,0.1109",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": "Shorting the first VIX future and buying the fourth, each leg sized at 25% of capital with the capital earning T-bill interest, returned 4.4% a year from January 2010 to December 2026 at 0.03 points of cost per contract a side, against 11.1% for an equal-volatility S&P 500 and T-bill mix."
+ },
+ {
+  "cid": "C10",
+  "verdict": "supported",
+  "reason": "The README states every figure, and the project's docs/findings.md gives the same ones. That document's 95% intervals include zero for the sell-every-straddle result (-4.7% to +0.5%) and for the signal both at mid (-1.8% to +7.4%) and after costs (-5.4% to +3.7%); the claim does not assert significance.",
+  "found": "Buying every straddle loses 5.3% of premium per trade after the bid-ask spread; selling every straddle loses 2.0%; a cheap/rich signal fitted on 2010-2017 makes +2.8% at mid in 2018-2025 but −0.8% after costs.",
+  "source": "https://raw.githubusercontent.com/ridders77/earnings-move-checker/main/README.md",
+  "suggested_fix": ""
+ }
+]

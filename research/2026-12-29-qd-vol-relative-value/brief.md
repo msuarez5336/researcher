@@ -80,9 +80,10 @@ SQ4), known cheap-volatility result, user's named papers and a clearer cross-ass
 Two agents, the most allowed: [SQ5](briefs/SQ5.md), later tests of the VIX futures basis rule plus product and cost facts; [SQ6](briefs/SQ6.md), calendars after costs,
 earnings calendars, listed dispersion products, recent dispersion results.
 
-## Status: PAUSED by the user, 2026-12-29
+## Paused by the user 2026-12-29, restarted 2026-12-30. State at the pause:
 - Done: first wave (SQ1 to SQ4: evidence and notes) and the lead's calculations (`calc/rv_calc.py` and its CSV files).
 - Stopped part-way: second wave (SQ5, SQ6). Any SQ5 or SQ6 files are incomplete. Restart these two agents; don't add a third.
+- Completed after the restart: both second-wave agents, `calc/basis_rule.py`, five verification batches, report, sources and handoff.
 - Not started: exact test of Simon and Campasano's rule (10 or more business days to settlement, 5-day hold, 2007-2011 against 2012-2026), claim
   verification, `report.md`, `sources.md`, `handoff.md`.
 - `pages/` and the downloaded price data are not in git. Rebuild them with `fetch_page.py` and `calc/fetch_data.py`.

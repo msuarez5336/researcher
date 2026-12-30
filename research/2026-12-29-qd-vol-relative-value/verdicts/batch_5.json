@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C21",
+    "verdict": "partial",
+    "reason": "The cited December 2019 conference draft does report 0.73 for 2004-2018, net of the VIX futures bid-ask spread with a stock market hedge. But the author's later version (NY Fed Staff Report 953, December 2020) replaces it with 0.62 under revised costs (one minimum tick per trade on VIX and E-mini futures) and an E-mini hedge, so presenting 0.73 as the result is out of date. Neither version mentions commissions; that they are excluded is an inference from the cost definition.",
+    "found": "The third column (3) adds transaction costs of $50 and $12.50 per trade for VIX futures and E-mini futures which further decreases the annualized SR to .62.",
+    "source": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr953.pdf",
+    "suggested_fix": "Van Tassel's VIX futures relative-value strategy (one-week holding period), hedged with the stock market and net of bid-ask costs, had an annualised Sharpe ratio of 0.62 in March 2004-December 2018 in the December 2020 version of the paper (0.73 in the December 2019 draft, which used closing bid-ask quotes and costed only the VIX futures); neither version mentions brokerage commissions."
+  },
+  {
+    "cid": "C22",
+    "verdict": "partial",
+    "reason": "Independent recomputation reproduces both figures ($408,685 and $1,310,817). But they hold only if the short index vega is set equal to the total stock vega, using at-the-money 30-day Black-Scholes vega, and the claim states 'needs' without that condition. The $409,000 also assumes 5.51 XSP straddles, which cannot be traded: 5 is about $371,000 and 6 about $445,000. The 50-stock figure is one straddle each, not equal vega. Stock prices come from Yahoo Finance, not the cited Cboe URL.",
+    "found": "5-stock dispersion: XSP straddles needed,5.51",
+    "source": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/sizing.csv",
+    "suggested_fix": "At 2026-12-28 prices, if the short index vega is set equal to the total stock vega (30-day at-the-money straddles), a five-stock dispersion trade in AAPL, AMZN, GOOGL, GS and IBM with equal vega per stock and at least one straddle in each needs about $409,000 of short S&P 500 straddle notional (5.5 XSP straddles, so 5 or 6 in practice, about $371,000 or $445,000); one straddle in each of 50 large stocks (not equal vega) needs about $1.3 million."
+  },
+  {
+    "cid": "C23",
+    "verdict": "partial",
+    "reason": "Independent recomputation reproduces all three gaps (10.92, 3.14, -1.08). But saying only 'the last' is not significant implies the 2012-2019 gap is, and its t-statistic is 1.82, below the usual 5% threshold (only 2006-2011 is significant, t = 4.27). The last period also ends with the October 2026 month-end observation, and the 59 stocks are a fixed hand-picked list of current large companies, not index members at the time.",
+    "found": "COR1M,2012-2019,96,59.0,37.482,34.347,3.135,1.816",
+    "source": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/correlation.csv",
+    "suggested_fix": "In this run's calculation, the Cboe one-month implied correlation index exceeded the average pairwise correlation realised over the next month (21 trading days) by 59 of today's large US stocks by 10.9 points in 2006-2011 (t = 4.3), by 3.1 points in 2012-2019 (t = 1.8, not significant at 5%) and by -1.1 points in January 2020-October 2026 (t = -0.9, not significant)."
+  },
+  {
+    "cid": "C24",
+    "verdict": "partial",
+    "reason": "The target change and its date are supported, and ProShares' page lists 0.95%. But the same page says that figure excludes brokerage commissions and related fees paid by the fund, and the audited 2025 annual report gives SVXY's expense ratio as 1.18% with them included (0.95% only if they are excluded). The unqualified 0.95% understates the fund's cost.",
+    "found": "Expense ratio^^ 1.18% [Short VIX Short-Term Futures ETF, year ended December 31, 2025] ... ^^ The expense ratio would be 0.95%, 0.95%, 0.95%, 0.95%, 0.95% and 0.95%, respectively, if brokerage commissions and futures account fees were excluded.",
+    "source": "https://www.proshares.com/globalassets/proshares/documents/10k/pstii_10k_123125.pdf",
+    "suggested_fix": "SVXY's daily target changed from -1x to -0.5x at the close on 27 February 2018; its listed expense ratio is 0.95% excluding the fund's brokerage commissions and futures account fees, and was 1.18% including them in 2025."
+  },
+  {
+    "cid": "C25",
+    "verdict": "supported",
+    "reason": "The schedule is headed 'Effective 4-15-2026', and the Customer Maintenance column shows $8,880 for May 2026 VX and $888 for May 2026 VXM. The $9,768 and $977 figures are the separate heightened-risk column. These are exchange minimums; the document says brokers may require more. No conflicting source was found.",
+    "found": "May.2026                                    $9,768             $8,880 ... May.2026                                   $977                 $888",
+    "source": "https://cdn.cboe.com/resources/margin_updates/2026/CFEMargins20260415.pdf",
+    "suggested_fix": ""
+  }
+]

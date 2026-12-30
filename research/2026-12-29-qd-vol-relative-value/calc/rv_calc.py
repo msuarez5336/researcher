@@ -170,5 +170,7 @@ for a, b in [("2008-06", "2026-12"), ("2011-04", "2026-12"), ("2011-04", "2019-1
     rows += [vtest(hi - lo, trade="Short 2 richest, long 2 cheapest of 8 (implied/realised)", window=a), vtest(hi, trade="Short 2 richest only", window=a), vtest(G.mean(axis=1), trade="Short all, equal vega", window=a)]
     for u, v in [("SPX", "GLD"), ("SPX", "TLT"), ("USO", "SPX"), ("SPX", "EEM")]: rows.append(vtest((G[u] - G[v]).dropna(), trade=f"Short {u}, long {v}", window=a))
 G = A[["NDX", "RUT", "SPX"]].dropna()
+for a, b in [("2009-09", "2026-12"), ("2010-01", "2026-12"), ("2010-01", "2014-12"), ("2015-01", "2019-12"), ("2020-01", "2026-12")]:    # checked by period because it was picked from many pairs
+    x = (G.SPX - G.NDX)[a:b]; rows.append(vtest(x, trade="Short SPX, long NDX", window=a)); w = x.drop(x.nlargest(3).index); rows.append(vtest(w, trade="Short SPX, long NDX, without its 3 best months", window=a))
 for a in ["2004-02", "2010-01"]: rows += [vtest((G.NDX - G.SPX)[a:], trade="Short NDX, long SPX", window=a), vtest((G.RUT - G.SPX)[a:], trade="Short RUT, long SPX", window=a)]
 pd.DataFrame(rows).round(3).to_csv(f"{O}/cross_asset.csv", index=False)

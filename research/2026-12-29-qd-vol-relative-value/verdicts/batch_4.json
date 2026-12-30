@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C16",
+    "verdict": "partial",
+    "reason": "Sample, 'not profitable at the full quoted spread' and the 50%-55% margin effect are supported. But the sentence reads as if the cost-reducing versions are profitable even at the full quoted spread. The source says only 'under a number of reasonable assumptions about transactions costs', and in Table 13 the low-cost decile versions at the full quoted spread are insignificant (reversal 0.0199, t 1.64; momentum 0.0112, t 0.75) and about zero or negative once stock-liquidation costs are added (0.0006 and -0.0061). The margin cut is also measured before trading costs.",
+    "found": "However, portfolios that are formed to account for transactions costs are quite profitable for both strategies under a number of reasonable assumptions about transactions costs paid.",
+    "source": "https://www.acem.sjtu.edu.cn/sffs/2021w/pdfs/3.pdf",
+    "suggested_fix": "Heston, Jones, Khorram, Li and Mo (September 2021 draft) find that their main option momentum and reversal strategies (US stock straddles, 1996 to June 2019) are not profitable if the full quoted spread is paid; versions built to reduce trading costs are profitable when only part of the quoted spread is paid, but not significantly so at the full quoted spread. Before trading costs, margin cuts returns by 50% to 55%."
+  },
+  {
+    "cid": "C17",
+    "verdict": "partial",
+    "reason": "All the numbers are supported by the text and Table 5 (-0.10%, t -1.78, 4 of 18 significant). But the paper is by Pedro A. Garcia-Ares and Dmitriy Muravyev, not Garcia-Ares alone, and the returns are for daily delta-hedged call options, which the claim does not say.",
+    "found": "The cross-anomaly average return for long-short portfolios over the full month is -0.10% (t-stat = -1.78), while the rollover return alone is -0.14% (t-stat = -11.20). While only 4 anomalies are significant for the full month, 16 out of 18 exhibit significant predictability during the expiration window.",
+    "source": "https://fmai.memberclicks.net/assets/docs/Derivatives2025/GarciaAres.pdf",
+    "suggested_fix": "In Garcia-Ares and Muravyev's 2025 conference paper, among delta-hedged call options on S&P 500 stocks (1996 to August 2023) the average long-short return across 18 option anomalies is -0.10% a month (t -1.78), and only 4 of the 18 are significant over the full month."
+  },
+  {
+    "cid": "C18",
+    "verdict": "supported",
+    "reason": "CSV rows match, and an independent recomputation from the downloaded data gives the same figures: 202 entry months 2010-01 to 2026-10, mean 0.701, Newey-West t 3.58, Sharpe 0.959 against 0.919; 2015-2019 mean 0.365, t 1.39. Months are entry months (positions held 30 days). The search found no published backtest of this pair either way.",
+    "found": "\"Short SPX, long NDX\",2010-01,2010-01,2026-10,202,0.701,3.58,0.516,0.959,0.919,-0.047,0.754,2.899,-14.715,2020-02,0.029",
+    "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C19",
+    "verdict": "partial",
+    "reason": "The numbers reproduce independently (187 entry months, mean 1.181, t 1.61, Sharpe 0.396 against 0.854), but the claim says the pick was made from eight markets each month. The downloaded silver index (VXSLV) has no data from 2022-02-11 to 2025-05-15 and the gold-miner index (VXGDX) none from 2022-02-11 to 2025-09-16, so only 145 of the 187 months had all eight; 38 had six and 4 had seven. The code accepts any month with at least six. For February 2022, silver and gold miners enter at 11 February values, not month end, and that is also the trade's worst month (-24.4 points).",
+    "found": "ok = G.notna().sum(axis=1) >= 6 (rv_calc.py). Recomputed count of markets available per month: 8 markets in 145 months, 7 in 4, 6 in 38.",
+    "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "suggested_fix": "Each month from April 2011 to October 2026, selling 30-day variance on the two richest of up to eight markets (S&P 500, gold, oil, Treasuries, silver, gold miners, emerging markets, Brazil) by implied over trailing realised volatility and buying the two cheapest earned 1.18 volatility points before costs (t 1.6), with a Sharpe ratio of 0.40 against 0.85 for the S&P 500; silver data are missing from March 2022 to April 2025 and gold-miner data from March 2022 to August 2025, so 42 of the 187 months used six or seven markets."
+  },
+  {
+    "cid": "C20",
+    "verdict": "supported",
+    "reason": "The text and Table I (SLIM trades, less than a week to expiry: quoted 12.6, effective 6.6) state both figures. Optional context: retail trades are identified by the paper's SLIM proxy, and the sample is November 2019 to June 2021, so the figures should not be presented as current. An earlier conference draft gave 12.3%; the published version gives 12.6%.",
+    "found": "The average bid-ask spread in options with less than a week to expiration is a whopping 12.6%. The effective spread is lower, 6.6%, indicating that these orders did in- deed receive price improvement.",
+    "source": "https://lbsresearch.london.edu/id/eprint/2827/1/The%20Journal%20of%20Finance%20-%202023%20-%20BRYZGALOVA%20-%20Retail%20Trading%20in%20Options%20and%20the%20Rise%20of%20the%20Big%20Three%20Wholesalers.pdf",
+    "suggested_fix": ""
+  }
+]

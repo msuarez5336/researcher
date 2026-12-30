@@ -1,0 +1,76 @@
+[
+ {
+  "cid": "C16",
+  "claim": "Heston, Jones, Khorram, Li and Mo find that their main option momentum and reversal strategies (US stock straddles, 1996 to June 2019) are not profitable if the full quoted spread is paid, that versions built to reduce trading costs are, and that margin cuts returns by 50% to 55%.",
+  "evidence": [
+   {
+    "id": "SQ4-8",
+    "quote": "the main momentum and reversal strategies are not profitable if one assumes that the entire quoted spread must be paid. However, portfolios that are formed to account for transactions costs are quite profitable",
+    "url": "https://www.acem.sjtu.edu.cn/sffs/2021w/pdfs/3.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.acem.sjtu.edu.cn-2fb3e6d476.txt"
+   },
+   {
+    "id": "SQ4-10",
+    "quote": "After accounting for margins, the returns shrink by 50%-55% for momentum, reversal, and composite strategies, suggesting",
+    "url": "https://www.acem.sjtu.edu.cn/sffs/2021w/pdfs/3.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/www.acem.sjtu.edu.cn-2fb3e6d476.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C17",
+  "claim": "In Garcia-Ares's 2025 conference paper, among options on S&P 500 stocks the average long-short return across 18 option anomalies is -0.10% a month (t -1.78), and only 4 of the 18 are significant over the full month.",
+  "evidence": [
+   {
+    "id": "SQ4-2",
+    "quote": "cross-anomaly average return for long-short portfolios over the full month is -0.10% (t-stat =",
+    "url": "https://fmai.memberclicks.net/assets/docs/Derivatives2025/GarciaAres.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/fmai.memberclicks.net-ebf6fb79e0.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C18",
+  "claim": "Selling S&P 500 30-day variance and buying equal vega of Nasdaq-100 variance at Cboe volatility-index levels earned 0.70 volatility points a month before costs from January 2010 to October 2026 (t 3.6), with a Sharpe ratio of 0.96 against 0.92 for the S&P 500; in 2015-2019 the gain averaged 0.37 points and was not significant.",
+  "evidence": [
+   {
+    "id": "LEAD-43",
+    "quote": "\"Short SPX, long NDX\",2010-01,2010-01,2026-10,202,0.701,3.58,0.516,0.959,0.919,-0.047,0.754,2.899,-14.715,2020-02,0.029",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/cross_asset.csv"
+   },
+   {
+    "id": "LEAD-52",
+    "quote": "\"Short SPX, long NDX\",2015-01,2015-01,2019-12,60,0.365,1.386,0.13,0.547,1.103,-0.258,0.655,2.129,-6.648,2018-01,-0.372",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/cross_asset.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C19",
+  "claim": "Each month from April 2011 to October 2026, selling 30-day variance on the two richest of eight markets (S&P 500, gold, oil, Treasuries, silver, gold miners, emerging markets, Brazil) by implied over trailing realised volatility and buying the two cheapest earned 1.18 volatility points before costs (t 1.6), with a Sharpe ratio of 0.40 against 0.85 for the S&P 500.",
+  "evidence": [
+   {
+    "id": "LEAD-37",
+    "quote": "\"Short 2 richest, long 2 cheapest of 8 (implied/realised)\",2011-04,2011-04,2026-10,187,1.181,1.61,0.992,0.396,0.854,-0.421,1.624,1.479,-24.423,2022-02,-1.368",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/cross_asset.csv"
+   }
+  ],
+  "note": "Evidence rows with a calc/ page are rows of this run's own calculation output. Check them against the CSV header, the method in /home/user/researcher/research/2026-12-29-qd-vol-relative-value/calc/rv_calc.py and the downloaded data in /tmp/claude-0/s/063471788355/scratchpad/data. For this claim you may use Bash with python3 (numpy, pandas) to recompute the number independently in under a minute; write scratch files only to /tmp/claude-0/s/063471788355/scratchpad and do not modify any file in calc/."
+ },
+ {
+  "cid": "C20",
+  "claim": "Bryzgalova, Pavlova and Sikorskaya find that for retail trades in stock options with less than a week to expiry the quoted spread averages 12.6% and the effective spread 6.6%.",
+  "evidence": [
+   {
+    "id": "SQ4-11",
+    "quote": "12.6%. The effective spread is lower, 6.6%, indicating that these orders did in- deed receive price improvement.",
+    "url": "https://lbsresearch.london.edu/id/eprint/2827/1/The%20Journal%20of%20Finance%20-%202023%20-%20BRYZGALOVA%20-%20Retail%20Trading%20in%20Options%20and%20the%20Rise%20of%20the%20Big%20Three%20Wholesalers.pdf",
+    "page": "/home/user/researcher/research/2026-12-29-qd-vol-relative-value/pages/lbsresearch.london.edu-5a5d7c44c0.txt"
+   }
+  ]
+ }
+]
