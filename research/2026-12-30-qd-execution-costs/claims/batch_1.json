@@ -1,0 +1,60 @@
+[
+ {
+  "cid": "C1",
+  "claim": "In end-of-day quotes sampled in quarterly windows from August 2023 to August 2026, SPY options near the money (delta 0.4 to 0.6) with 25 to 40 days left had a median quoted spread of about 5 cents, or 0.06 volatility points. It was about 0.47 points from 2 to 11 April 2025 and about 15 cents, or 0.19 points, on the sampled days from 16 November to 28 December 2026. For Apple options the August 2023 to August 2026 median was about 0.66 points.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/dolt_*.json (DoltHub post-no-preference/options rows; date, act_symbol, expiration, strike, call_put, bid, ask, vol, delta, vega; files overlap, so drop duplicates)"
+  ],
+  "source": "DoltHub options database, end-of-day quotes",
+  "method": "Keep bid > 0, ask > bid, absolute delta 0.4 to 0.6, 25 to 40 calendar days to expiry. Spread in volatility points = (ask - bid) / vega. Median over all quotes. Leave out dates before 2023-08-01 and US market holidays (stale quotes). Three periods: stress = 2 to 11 April 2025; recent = dates from 2026-11-01; normal = every other date from August 2023 to August 2026 in the files (quarterly windows of up to eight weekdays, not a continuous sample)."
+ },
+ {
+  "cid": "C2",
+  "claim": "If QQQ options are assumed to be as wide as SPY options in volatility points, one monthly round trip in a short SPY, long QQQ at-the-money 30-day straddle pair costs about 0.16 volatility points per unit of vega (about USD 27 per SPY straddle) at the normal-period median spread when half the spread is paid on each trade, about 0.11 (USD 18) when 28% is paid, and about 0.41 (USD 69) at the November to December 2026 spread paying half.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/dolt_*.json (DoltHub post-no-preference/options rows; date, act_symbol, expiration, strike, call_put, bid, ask, vol, delta, vega; files overlap, so drop duplicates)"
+  ],
+  "source": "DoltHub options database, end-of-day quotes",
+  "method": "Keep bid > 0, ask > bid, absolute delta 0.4 to 0.6, 25 to 40 calendar days to expiry. Spread in volatility points = (ask - bid) / vega. Median over all quotes. Leave out dates before 2023-08-01 and US market holidays (stale quotes). Three periods: stress = 2 to 11 April 2025; recent = dates from 2026-11-01; normal = every other date from August 2023 to August 2026 in the files (quarterly windows of up to eight weekdays, not a continuous sample). Vega of one at-the-money option contract in dollars per volatility point = 0.3989 x price x sqrt(30/365), prices SPY 736.27 and QQQ 674.72 (closes 2026-12-29). A straddle is two contracts. Cost per unit of vega = (share of spread paid) x (SPY spread + QQQ spread in points) x sides + fees / vega, fees USD 0.70 a contract each side (assumption). The QQQ spread is an ASSUMPTION: equal to SPY in points. Earlier results used as given: 0.701 points a month before costs, Sharpe 0.959 (so monthly standard deviation = 0.701 x sqrt(12) / 0.959), stock and T-bill mix Sharpe 0.919, alpha 0.75 points a month with t 2.9."
+ },
+ {
+  "cid": "C3",
+  "claim": "For the same pair, a cost of about 0.03 volatility points a month is enough to bring its Sharpe ratio down to that of the stock and T-bill mix, and commissions and fees of USD 0.70 a contract alone cost about 0.035 points a month for a round trip.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/dolt_*.json (DoltHub post-no-preference/options rows; date, act_symbol, expiration, strike, call_put, bid, ask, vol, delta, vega; files overlap, so drop duplicates)"
+  ],
+  "source": "DoltHub options database, end-of-day quotes",
+  "method": "Keep bid > 0, ask > bid, absolute delta 0.4 to 0.6, 25 to 40 calendar days to expiry. Spread in volatility points = (ask - bid) / vega. Median over all quotes. Leave out dates before 2023-08-01 and US market holidays (stale quotes). Three periods: stress = 2 to 11 April 2025; recent = dates from 2026-11-01; normal = every other date from August 2023 to August 2026 in the files (quarterly windows of up to eight weekdays, not a continuous sample). Vega of one at-the-money option contract in dollars per volatility point = 0.3989 x price x sqrt(30/365), prices SPY 736.27 and QQQ 674.72 (closes 2026-12-29). A straddle is two contracts. Cost per unit of vega = (share of spread paid) x (SPY spread + QQQ spread in points) x sides + fees / vega, fees USD 0.70 a contract each side (assumption). The QQQ spread is an ASSUMPTION: equal to SPY in points. Earlier results used as given: 0.701 points a month before costs, Sharpe 0.959 (so monthly standard deviation = 0.701 x sqrt(12) / 0.959), stock and T-bill mix Sharpe 0.919, alpha 0.75 points a month with t 2.9."
+ },
+ {
+  "cid": "C4",
+  "claim": "For the same pair, monthly costs above about 0.23 volatility points bring the t-value of its alpha below 2. With SPY at its normal-period spread and half the spread paid on each trade, that point is reached when the QQQ spread is about 10 cents.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/dolt_*.json (DoltHub post-no-preference/options rows; date, act_symbol, expiration, strike, call_put, bid, ask, vol, delta, vega; files overlap, so drop duplicates)"
+  ],
+  "source": "DoltHub options database, end-of-day quotes",
+  "method": "Keep bid > 0, ask > bid, absolute delta 0.4 to 0.6, 25 to 40 calendar days to expiry. Spread in volatility points = (ask - bid) / vega. Median over all quotes. Leave out dates before 2023-08-01 and US market holidays (stale quotes). Three periods: stress = 2 to 11 April 2025; recent = dates from 2026-11-01; normal = every other date from August 2023 to August 2026 in the files (quarterly windows of up to eight weekdays, not a continuous sample). Vega of one at-the-money option contract in dollars per volatility point = 0.3989 x price x sqrt(30/365), prices SPY 736.27 and QQQ 674.72 (closes 2026-12-29). A straddle is two contracts. Cost per unit of vega = (share of spread paid) x (SPY spread + QQQ spread in points) x sides + fees / vega, fees USD 0.70 a contract each side (assumption). The QQQ spread is an ASSUMPTION: equal to SPY in points. Earlier results used as given: 0.701 points a month before costs, Sharpe 0.959 (so monthly standard deviation = 0.701 x sqrt(12) / 0.959), stock and T-bill mix Sharpe 0.919, alpha 0.75 points a month with t 2.9."
+ },
+ {
+  "cid": "C5",
+  "claim": "A quoted spread of 0.29 volatility points on one-month at-the-money S&P 500 options (the 1996-2025 average in arXiv 2509.08096), with half of it paid once a month, costs about 0.2% of notional a year; paying it on both entry and exit costs about 0.4%.",
+  "type": "calculation",
+  "data": [
+   "/home/user/researcher/research/2026-12-30-qd-execution-costs/pages/raw/dolt_*.json (DoltHub post-no-preference/options rows; date, act_symbol, expiration, strike, call_put, bid, ask, vol, delta, vega; files overlap, so drop duplicates)"
+  ],
+  "source": "DoltHub options database, end-of-day quotes",
+  "method": "Keep bid > 0, ask > bid, absolute delta 0.4 to 0.6, 25 to 40 calendar days to expiry. Spread in volatility points = (ask - bid) / vega. Median over all quotes. Leave out dates before 2023-08-01 and US market holidays (stale quotes). Three periods: stress = 2 to 11 April 2025; recent = dates from 2026-11-01; normal = every other date from August 2023 to August 2026 in the files (quarterly windows of up to eight weekdays, not a continuous sample). Vega of one at-the-money option contract in dollars per volatility point = 0.3989 x price x sqrt(30/365), prices SPY 736.27 and QQQ 674.72 (closes 2026-12-29). A straddle is two contracts. Cost per unit of vega = (share of spread paid) x (SPY spread + QQQ spread in points) x sides + fees / vega, fees USD 0.70 a contract each side (assumption). The QQQ spread is an ASSUMPTION: equal to SPY in points. Earlier results used as given: 0.701 points a month before costs, Sharpe 0.959 (so monthly standard deviation = 0.701 x sqrt(12) / 0.959), stock and T-bill mix Sharpe 0.919, alpha 0.75 points a month with t 2.9.",
+  "evidence": [
+   {
+    "id": "SQ1-2",
+    "quote": "ATM               760.2          15.7           0.30       837.4       19.3          0.28",
+    "url": "https://arxiv.org/pdf/2509.08096",
+    "page": "research/2026-12-30-qd-execution-costs/pages/arxiv.org-0e29e2d8f5.txt"
+   }
+  ]
+ }
+]

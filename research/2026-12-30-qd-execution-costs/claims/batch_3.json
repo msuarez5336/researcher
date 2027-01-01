@@ -1,0 +1,98 @@
+[
+ {
+  "cid": "C11",
+  "claim": "In an SEC staff study of customer orders in same-day SPXW calls priced under USD 3 and quoted USD 0.10 wide, a midpoint limit order replaced by a marketable order after one second cost 21% to 28% of the quoted spread on average, against 50% for trading at once, and filled 50% to 62% of the time.",
+  "evidence": [
+   {
+    "id": "SQ2-1",
+    "quote": "We find in this case that 50% of customer MTOs fill in the early period, rising to 62% in the later period.",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-f9190922c6.txt"
+   },
+   {
+    "id": "SQ2-2",
+    "quote": "the cost of a marketable order replacing an unfilled MTO after a second is $0.056 during the earlier period and then $0.057 during the latter, i.e., the original $0.05 half-spread plus a $0.006 to $0.007 adverse selection cost",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-f9190922c6.txt"
+   },
+   {
+    "id": "SQ2-3",
+    "quote": "These numbers imply all-in expected costs of $0.028 early and $0.021 late, compared to the $0.05 cost of trading with a marketable order in the first place.",
+    "url": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-f9190922c6.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C12",
+  "claim": "In a sample from August to December 2020, US option trades executed in price-improvement auctions paid an effective spread of 0.38 of the quoted spread, against 0.74 in continuous trading; and in about 7,000 orders sent to six retail brokers in 2024, execution differed across brokers by 89% of the quoted spread.",
+  "evidence": [
+   {
+    "id": "SQ2-6",
+    "quote": "The EQ ratio is also roughly half in auctions, at 0.38, than in continuous trading, at 0.74.",
+    "url": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/faculty.haas.berkeley.edu-c291a8ae38.txt"
+   },
+   {
+    "id": "SQ2-8",
+    "quote": "In summary, trade execution varied across our six brokers by almost the entire quoted spread (89%).",
+    "url": "https://www.sec.gov/comments/4-887/4887-753447-2321514.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-d29e454d32.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C13",
+  "claim": "Koijen, Moskowitz, Pedersen and Vrugt (2018) report that commodity carry with a one-month signal had a turnover of 3.6 a year and a Sharpe ratio of 0.60 before costs, falling to 0.58 after one half-spread of trading costs, 0.57 after two and 0.53 after five.",
+  "evidence": [
+   {
+    "id": "LEAD-20",
+    "quote": "Commodities                                              3.6         0.60 0.58 0.57 0.53",
+    "url": "https://research-api.cbs.dk/ws/files/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf",
+    "page": "research/2026-12-29-qd-futures-systematic/pages/research-api.cbs.dk-4265a2fed1.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C14",
+  "claim": "A complex option order at Cboe covers series of one underlying; a separate multi-class spread order can pair related index options, but a 2021 filing says it could be executed only on the trading floor.",
+  "evidence": [
+   {
+    "id": "SQ2-14",
+    "quote": "any order involving the execution of two or more different options series in the same underlying security occurring at or near the same time",
+    "url": "https://www.sec.gov/files/rules/sro/cboe/2019/34-87015-ex5.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-83db9f8fc2.txt"
+   },
+   {
+    "id": "SQ2-15",
+    "quote": "Therefore, a spread order with a 10:1 ratio in IWM and RUT options creates an equivalent number",
+    "url": "https://www.sec.gov/rules/sro/cboe/2021/34-91431-ex5.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-7715312ab8.txt"
+   },
+   {
+    "id": "SQ2-16",
+    "quote": "Multi-Class Spread Orders may only execute on the Exchange\u2019s trading floor and are therefore routed to PAR for manual handling (and open outcry trading).",
+    "url": "https://www.sec.gov/rules/sro/cboe/2021/34-91431-ex5.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/www.sec.gov-7715312ab8.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C15",
+  "claim": "QQQ, SPY and IWM options quote in one-cent steps at any price, and a data vendor's study of 2018-2026 found the median contract it sold on them at 09:35 (delta 0.10 to 0.30, same day to one month) quoted one to four cents wide.",
+  "evidence": [
+   {
+    "id": "SQ1-7",
+    "quote": "minimum quoting increment for all series in the QQQ, SPY, and IWM would continue to be $0.01, regardless of price;",
+    "url": "https://sec.gov/files/rules/sro/nms/2020/34-88532.pdf",
+    "page": "research/2026-12-30-qd-execution-costs/pages/sec.gov-d7b28baf98.txt"
+   },
+   {
+    "id": "SQ1-8",
+    "quote": "On the index ETFs the median contract we sold was quoted one to four cents wide. As a share of the option's price that is about 1% for a 1-month 0.30-delta option and about 7% for a 0DTE 0.10-delta option.",
+    "url": "https://flashalpha.com/articles/what-fills-do-to-an-options-backtest-mid-halfway-bid-ask-study",
+    "page": "research/2026-12-30-qd-execution-costs/pages/flashalpha.com-59d42bed69.txt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+case,legs,sides,share_of_spread_paid,spread_a_pts,spread_b_pts,spread_cost_pts,fee_pts,total_pts_per_month,usd_per_month_per_short_straddle,gross_usd,net_alpha_pts,net_alpha_t,net_sharpe,basis
+"round trip, trade at once",SPY/QQQ,2,0.500,0.064,0.064,0.128,0.035,0.163,27.411,118.049,0.587,2.271,0.736,SPY measured (end of day); QQQ ASSUMED equal in points
+"round trip, patient limit",SPY/QQQ,2,0.280,0.064,0.064,0.072,0.035,0.106,17.926,118.049,0.644,2.488,0.813,SPY measured (end of day); QQQ ASSUMED equal in points
+"entry only, held to expiry, trade at once",SPY/QQQ,1,0.500,0.064,0.064,0.064,0.017,0.081,13.705,118.049,0.669,2.585,0.848,SPY measured (end of day); QQQ ASSUMED equal in points
+"entry only, held to expiry, patient limit",SPY/QQQ,1,0.280,0.064,0.064,0.036,0.017,0.053,8.963,118.049,0.697,2.694,0.886,SPY measured (end of day); QQQ ASSUMED equal in points
+"round trip, trade at once, QQQ twice as wide",SPY/QQQ,2,0.500,0.064,0.128,0.192,0.035,0.227,38.188,118.049,0.523,2.023,0.649,SPY measured; QQQ ASSUMED twice SPY
+"round trip, trade at once, Nov-Dec 2026 spreads",SPY/QQQ,2,0.500,0.186,0.186,0.372,0.035,0.407,68.501,118.049,0.343,1.327,0.403,SPY measured (end of day); QQQ ASSUMED equal in points
+"round trip, patient limit, Nov-Dec 2026 spreads",SPY/QQQ,2,0.280,0.186,0.186,0.208,0.035,0.243,40.937,118.049,0.507,1.960,0.626,SPY measured (end of day); QQQ ASSUMED equal in points
+"round trip, trade at once, April 2025 stress",SPY/QQQ,2,0.500,0.471,0.471,0.942,0.035,0.977,164.489,118.049,-0.227,-0.877,-0.377,SPY measured (end of day); QQQ ASSUMED equal in points
+"entry only, trade at once",XSP/XND,1,0.500,0.148,0.148,0.148,0.030,0.178,30.129,118.542,0.572,2.211,0.715,"XSP 0.125 USD, one undated broker snapshot, UNVERIFIED; XND ASSUMED equal in points"
+"round trip, trade at once",XSP/XND,2,0.500,0.148,0.148,0.296,0.061,0.356,60.258,118.542,0.394,1.522,0.472,same
+"round trip, mid-session 2 cents",SPY/QQQ,2,0.500,0.024,0.026,0.050,0.035,0.084,14.220,118.049,0.666,2.573,0.843,"2 cents each: UNVERIFIED snapshot for SPY, ASSUMED for QQQ"

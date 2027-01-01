@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C11",
+    "verdict": "partial",
+    "reason": "The figures are for customers BUYING calls only, but the claim says orders in calls generally. Table 5 shows customer sells of calls (same setup) filled 43.6% early / 61.1% late with net cost $0.031 / $0.022, so across calls the ranges would be 44%-63% filled and 21%-31% of the quoted spread. The claim also omits that these are fills within one second and that the data are from July 2020 to September 2023 (two sub-period averages). It is a DERA working paper by two SEC staff and two academics, not an official SEC study. No opposing evidence found in the search.",
+    "found": "The case of a customer buying calls trading below $3 when the spread is two ticks (i.e., 2 × $0.05 = $0.10) wide is instructive. [Table 5, Panel A: C sell 0 43.6% 0.000 0.055 0.031 0.050; C buy 0 50.2% 0.000 0.056 0.028 0.050. Panel B: C sell 0 61.1% 0.000 0.056 0.022 0.050; C buy 0 62.8% 0.000 0.057 0.021 0.050]",
+    "source": "https://www.sec.gov/files/dera-hope-reasonable-prc-2503.pdf",
+    "suggested_fix": "In an SEC working paper (staff and academic authors) on July 2020 to September 2023 data, customers buying same-day SPXW calls priced under USD 3 and quoted USD 0.10 wide filled 50% (before April 2022) to 62% (after) of their midpoint limit orders within one second; replacing the unfilled ones with marketable orders after that second gave an average cost of 28% and 21% of the quoted spread respectively, against 50% for trading at once."
+  },
+  {
+    "cid": "C12",
+    "verdict": "partial",
+    "reason": "Scope overstated: the 0.38 / 0.74 ratios cover only single-leg options on S&P 500 stocks, not US option trades in general (no index or ETF options). The 89% is stated by the authors, but it is a gap in the effective/quoted ratio (0.89 E/Q). Their table shows price improvement ranging from 51.5% to 7.2% of the NBBO width, so the per-trade price gap between best and worst broker is about 44% of the bid-ask width; reading 89% as a one-way cost in the full spread would double it. The orders were market and marketable limit orders, March to June 2024. A separate comment letter by the authors of another options paper (4-887) cautions that the EQ ratio is a poor execution metric because auctions widen quoted spreads.",
+    "found": "We focus on single-leg equity options with S&P 500 stocks as the underlying. [And, second source: 'Yet we find that price execution across the six brokers in our sample almost varies by the entire spread (0.89 E/Q).'; table PI (%NBBO) Overall: Vanguard 51.5 ... Robinhood 7.2]",
+    "source": "https://faculty.haas.berkeley.edu/hender/Option_Auctions.pdf",
+    "suggested_fix": "In August to December 2020 trades in single-leg options on S&P 500 stocks, the ratio of effective to quoted spread averaged 0.38 in price-improvement auctions against 0.74 in continuous trading; and in about 7,000 market and marketable limit orders sent to six retail brokers in March to June 2024, that ratio differed by 0.89 between the best and worst broker (price improvement of 51.5% against 7.2% of the bid-ask width, a gap of about 44% of the width per trade)."
+  },
+  {
+    "cid": "C13",
+    "verdict": "supported",
+    "reason": "Table 9 Panel A (carry1m), Commodities row, gives turnover 3.6 and Sharpe ratios 0.60, 0.58, 0.57, 0.53 under the column heads 0, 1, 2 and 5 half-spreads; turnover is annualised (monthly average times 12). Read in the accepted manuscript, not the published JFE version. The search found no competing after-cost figure. For context, turnover is divided by four in the paper's definition (equation 25), so it is not directly comparable with other turnover measures.",
+    "found": "Transaction costs (half-spreads) ... Asset class Strategy Turnover 0 1 2 5 ... Commodities 3.6 0.60 0.58 0.57 0.53",
+    "source": "https://research-api.cbs.dk/ws/files/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C14",
+    "verdict": "supported",
+    "reason": "Both halves are supported. The quoted complex-order wording comes from old Rule 6.53C in a 2019 exhibit, but the current Cboe rulebook (updated as of December 16, 2026) says the same, and it still bars marking a Multi-Class Spread Order as Electronic Only and allows execution only under the open-outcry procedure of Rule 5.85(d), so the floor-only limit is current and the claim could cite the rulebook instead. The search found no filing that made these orders electronic.",
+    "found": "The term \"complex order\" means an order or quote involving the concurrent execution of two or more different series in the same underlying security or index ... A Multi-Class Spread Order may only execute subject to Rule 5.85(d). ... (4) A User may not designate a Multi-Class Spread Order as Electronic Only.",
+    "source": "https://cdn.cboe.com/resources/regulation/rule_book/C1_Exchange_Rule_Book.pdf",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C15",
+    "verdict": "supported",
+    "reason": "The 2020 plan notice states the one-cent increment regardless of price, and a 2026 ISE filing (34-106780) confirms it is still in force. The FlashAlpha article states the one-to-four-cent median, the 09:35 ET entry, 0.10 to 0.30 delta and same-day to one-month expiries. Context: that sample excludes contracts with open interest under 250 or a spread above 20% of price, and it covers out-of-the-money options, not at-the-money ones. The search found no competing measured median.",
+    "found": "On the index ETFs the median contract we sold was quoted one to four cents wide.",
+    "source": "https://flashalpha.com/articles/what-fills-do-to-an-options-backtest-mid-halfway-bid-ask-study",
+    "suggested_fix": ""
+  }
+]
