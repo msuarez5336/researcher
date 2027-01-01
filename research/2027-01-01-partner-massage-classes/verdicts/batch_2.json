@@ -1,0 +1,42 @@
+[
+ {
+  "cid": "C6",
+  "verdict": "partial",
+  "reason": "Hours, lifetime access, the free shoulders/back/neck workshop and the contraindications list are on the page, but the cited page names the provider only as 'With Ease' (contact hello@with-ease.nl); 'Living Lightly' survives in the URL and on an old Teachable page, and a search summary (not confirmed on a page I read) says it rebranded in 2023. €89 is the struck-against regular price: on the fetch date the page sold the course for €79 with a code, with the offer end given as both 1.1.27 and 2.1.27. The 7-day refund is also conditional on having gone through the full course.",
+  "found": "Buy today for only €89 ! €79 / Use code at check-out: ‘MORE-LOVE’ / Offer ends 2.1.27 [...] If you don’t feel more relaxed and connected after going through the full course on a date-night, just send us an email within 7 days of purchase , and I’ll refund you. [...] Holistic therapy at With Ease is a transformative approach",
+  "source": "https://iamlivinglightly.squarespace.com/the-couple-massage-course-lp",
+  "suggested_fix": "With Ease (Amsterdam; its site still uses the iamlivinglightly address) sells The Couple Massage Course, with 3 hours of video and lifetime access, for €89 (€79 with a holiday code when checked on 1 January 2027). It offers a refund within 7 days of purchase if you have gone through the full course and don't feel more relaxed and connected, gives away a free shoulders, back and neck workshop, and points buyers to a list of contraindications."
+ },
+ {
+  "cid": "C7",
+  "verdict": "supported",
+  "reason": "The page states every element: $59 one-time, about 60 minutes of lessons, lifetime access, instructor described as a licensed massage therapist, and no refunds. One search found no opposing evidence. (The six listed module times add up to 49 minutes, with the introduction's length not given; the 60 minutes is the seller's own figure.)",
+  "found": "Because Duets is a digital course with instant, lifetime access, all purchases are final and we don't offer refunds.",
+  "source": "https://www.duetscouplesmassage.com/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C8",
+  "verdict": "supported",
+  "reason": "The FAQ gives a 30-day guarantee minus processing fees, while the Inside Melt MasterClass page shows a 60-day guarantee on the 3-month, yearly and lifetime packages. The FAQ also says subscriptions renew until cancelled.",
+  "found": "Subscriptions continue to renew until you cancel your account. [...] Melt comes with a 30-day money back guarantee (minus processing fees) from your initial purchase.",
+  "source": "https://couplesmassagecourses.com/faq/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C9",
+  "verdict": "supported",
+  "reason": "All four pages describe private instruction for one couple: $150 for about 2 hours (Grand Junction, CO), $199 for 2 hours (Colorado Springs, CO), $350 per couple for 2.5 hours (Kneaded Therapies) and $380 per couple for 2.5 hours (Rice, TX). The Kneaded Therapies page gives no location; a separate directory listing puts it in Columbus, GA. The range describes these four only: a search summary showed another US practice's two-hour class at $120 per couple, so it is not a market range.",
+  "found": "Duration: 2.5 Hours [...] Investment: $380 per couple",
+  "source": "https://www.interwoventherapeutic.com/classes",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C10",
+  "verdict": "supported",
+  "reason": "The page lists two-hour sessions in Minneapolis at $150.00 with one ticket per couple, and says the instructor is not a licensed massage therapist. A search summary showed $161.90 on an Eventbrite listing whose event has ended; the organiser's own current page says $150.",
+  "found": "Saturday, Jan. 2nd, 2027 | 12pm-2pm / $150.00 [...] (One ticket per couple) [...] Though not a licensed massage therapist, she’s an experienced massage enthusiast and educator",
+  "source": "https://www.eventmixy.com/couples-massage-workshop",
+  "suggested_fix": ""
+ }
+]

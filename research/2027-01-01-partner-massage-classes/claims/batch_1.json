@@ -1,0 +1,140 @@
+[
+ {
+  "cid": "C1",
+  "claim": "In a small preliminary study, couples took three weekly one-hour massage classes and practised at home; self-reported wellbeing, stress and coping improved, but relationship satisfaction did not change significantly.",
+  "evidence": [
+   {
+    "id": "SQ1-7",
+    "quote": "we propose a short (3 weeks, 1 h class per week) educational massage programme for couples",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8114367",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/pmc.ncbi.nlm.nih.gov-d2f66d9e10.txt"
+   },
+   {
+    "id": "SQ1-9",
+    "quote": "hour class each week and practice massage at home between classes.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8114367",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/pmc.ncbi.nlm.nih.gov-d2f66d9e10.txt"
+   },
+   {
+    "id": "LEAD-1",
+    "quote": "It is notable that such a short educational massage programme (1 h X 3 weeks)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8114367",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/pmc.ncbi.nlm.nih.gov-d2f66d9e10.txt"
+   },
+   {
+    "id": "LEAD-2",
+    "quote": "Relationship satisfaction did not show significant changes from the initial assessment.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8114367",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/pmc.ncbi.nlm.nih.gov-d2f66d9e10.txt"
+   },
+   {
+    "id": "LEAD-3",
+    "quote": "only 34 participants’ data were used for the analysis 1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8114367",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/pmc.ncbi.nlm.nih.gov-d2f66d9e10.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C2",
+  "claim": "In a randomised trial of 97 cancer patient/caregiver pairs, caregivers taught at home by DVD and manual produced larger self-reported pain reductions with massage (34%) than with reading aloud (18%).",
+  "evidence": [
+   {
+    "id": "LEAD-4",
+    "quote": "97 adult patient/caregiver dyads was randomized to experimental (massage) or attention control (reading) groups for 4 weeks.",
+    "url": "https://link.springer.com/article/10.1007/s00520-012-1682-6",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/link.springer.com-b65a5c0225.txt"
+   },
+   {
+    "id": "SQ1-16",
+    "quote": "was significantly greater for patients in the massage condition for three of the symptoms",
+    "url": "https://link.springer.com/article/10.1007/s00520-012-1682-6",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/link.springer.com-b65a5c0225.txt"
+   },
+   {
+    "id": "SQ1-17",
+    "quote": "The DVD and manual are bound together and titled Touch, Caring and Cancer: Simple Instruction for Family and Friends",
+    "url": "https://link.springer.com/article/10.1007/s00520-012-1682-6",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/link.springer.com-b65a5c0225.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C3",
+  "claim": "NCCIH says Swedish massage is the core of most massage training programmes, that the risk of harm from massage appears low, and that some of the rare serious injuries involved vigorous types such as deep tissue.",
+  "evidence": [
+   {
+    "id": "SQ1-1",
+    "quote": "The most common form of massage therapy in Western countries is called Swedish or classical massage; it is the core of most massage training programs.",
+    "url": "https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/www.nccih.nih.gov-30ac20ff0e.txt"
+   },
+   {
+    "id": "SQ1-2",
+    "quote": "The risk of harmful effects from massage therapy appears to be low. However, there have been rare reports of serious side effects, such as a blood clot, nerve injury, or bone fracture.",
+    "url": "https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/www.nccih.nih.gov-30ac20ff0e.txt"
+   },
+   {
+    "id": "SQ1-3",
+    "quote": "Some of the reported cases have involved vigorous types of massage, such as deep tissue massage, or patients who might be at increased risk of injury, such as elderly people.",
+    "url": "https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/www.nccih.nih.gov-30ac20ff0e.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C4",
+  "claim": "Oregon School of Massage lists a 7.5-hour Massage Basics class over three weekly sessions in February 2027, in Portland and in Salem, for $75, with no prerequisites.",
+  "evidence": [
+   {
+    "id": "SQ3-4",
+    "quote": "OSM’s Community Education classes offer introductory education to the community and have no prerequisites to attend.",
+    "url": "https://www.oregonschoolofmassage.com/class-schedule/",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/www.oregonschoolofmassage.com-69a98025f1.txt"
+   },
+   {
+    "id": "SQ3-5",
+    "quote": "Massage Basics\n7.5\nSmith\nPortland\n02/10/2027-02/24/2027\nWE 9:00a - 11:30a\n$75\nNone",
+    "url": "https://www.oregonschoolofmassage.com/class-schedule/",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/www.oregonschoolofmassage.com-69a98025f1.txt"
+   },
+   {
+    "id": "LEAD-10",
+    "quote": "K'Treva\nSalem\n02/13/2027-02/27/2027\nSA 9:30a-12:00p\n$75",
+    "url": "https://www.oregonschoolofmassage.com/class-schedule/",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/www.oregonschoolofmassage.com-69a98025f1.txt"
+   }
+  ]
+ },
+ {
+  "cid": "C5",
+  "claim": "St. Cloud (MN) Community Education lists a 90-minute hands-on shoulder and foot massage class for partners or close friends on 16 February 2027 at $15.",
+  "evidence": [
+   {
+    "id": "SQ3-1",
+    "quote": "participants must sign up with a close friend or partner. Both participants must be registered.",
+    "url": "https://isd742.arux.app/course/8221/winter-2027/introduction-to-shoulder-foot-massage",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/isd742.arux.app-ffa4f214c6.txt"
+   },
+   {
+    "id": "SQ3-2",
+    "quote": "Starts Tue, Feb 16th 2027",
+    "url": "https://isd742.arux.app/course/8221/winter-2027/introduction-to-shoulder-foot-massage",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/isd742.arux.app-ffa4f214c6.txt"
+   },
+   {
+    "id": "SQ3-3",
+    "quote": "Price: $15.00",
+    "url": "https://isd742.arux.app/course/8221/winter-2027/introduction-to-shoulder-foot-massage",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/isd742.arux.app-ffa4f214c6.txt"
+   },
+   {
+    "id": "LEAD-11",
+    "quote": "Tue, Feb 16th 2027\n6:30 - 8:00 PM\nQuarryview Education Center",
+    "url": "https://isd742.arux.app/course/8221/winter-2027/introduction-to-shoulder-foot-massage",
+    "page": "/home/user/researcher/research/2027-01-01-partner-massage-classes/pages/isd742.arux.app-ffa4f214c6.txt"
+   }
+  ]
+ }
+]

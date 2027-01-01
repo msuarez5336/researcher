@@ -1,0 +1,42 @@
+[
+  {
+    "cid": "C1",
+    "verdict": "supported",
+    "reason": "The paper calls itself a preliminary study (38 completers, 34 analysed), describes three weekly one-hour classes plus home practice, and reports these outcomes from self-report questionnaires. Note: the relationship-satisfaction group-by-time interaction was near-significant (p = .06), which the claim's wording 'did not change significantly' still fits.",
+    "found": "Mental wellbeing, and perceived stress and coping significantly improved from before to after the Positive Massage programme. There was no significant decline after the cessation of the massage programme. Relationship satisfaction did not show significant changes from the initial assessment.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8114367",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C2",
+    "verdict": "partial",
+    "reason": "The trial size, the DVD and manual, and the 34% vs 18% pain figures are right. But the wording implies the same DVD-taught caregivers did both activities, when reading was done by a separate control group that did not get the programme until after the 4 weeks. It also omits that the figures are immediate before-to-after-session changes, and 'taught at home' skips the group orientation meeting where the DVD was first viewed.",
+    "found": "The average proportion of decreased symptomatology reported from pre- to postsessions over the 4 weeks was significantly greater for patients in the massage condition for three of the symptoms: pain (34 vs. 18 %, p  = 0.04)",
+    "source": "https://link.springer.com/article/10.1007/s00520-012-1682-6",
+    "suggested_fix": "In a randomised trial of 97 cancer patient/caregiver pairs, patients massaged by caregivers who learned from a DVD and manual reported larger pain reductions from before to after a session (34%) than patients in a separate control group whose caregivers read to them (18%)."
+  },
+  {
+    "cid": "C3",
+    "verdict": "supported",
+    "reason": "All three statements appear on the NCCIH page (last updated May 2019). NCCIH also says some cases involved patients at higher risk of injury, such as elderly people, which the claim leaves out but does not contradict.",
+    "found": "The risk of harmful effects from massage therapy appears to be low. However, there have been rare reports of serious side effects, such as a blood clot, nerve injury, or bone fracture. Some of the reported cases have involved vigorous types of massage, such as deep tissue massage, or patients who might be at increased risk of injury, such as elderly people.",
+    "source": "https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C4",
+    "verdict": "supported",
+    "reason": "The cached schedule lists both Massage Basics classes at 7.5 hours, $75 and prerequisites 'None'. Three weekly sessions is inferred from the dates: three 2.5-hour Wednesdays (Portland, 10-24 Feb) or Saturdays (Salem, 13-27 Feb) make 7.5 hours.",
+    "found": "Massage Basics\n7.5\nK'Treva\nSalem\n02/13/2027-02/27/2027\nSA 9:30a-12:00p\n$75\nNone",
+    "source": "https://www.oregonschoolofmassage.com/class-schedule/",
+    "suggested_fix": ""
+  },
+  {
+    "cid": "C5",
+    "verdict": "supported",
+    "reason": "The listing gives the audience, hands-on format, date, 6:30-8:00 PM time and $15.00 price as claimed. Both participants must be registered and the page does not say whether $15 covers one person or the pair, so the report should not describe it as a per-couple price.",
+    "found": "This hands-on class provides the opportunity for partners or close friends to learn basic techniques and experience some of the benefits of massage .",
+    "source": "https://isd742.arux.app/course/8221/winter-2027/introduction-to-shoulder-foot-massage",
+    "suggested_fix": ""
+  }
+]
