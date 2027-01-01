@@ -1,0 +1,34 @@
+[
+ {
+  "cid": "C1",
+  "verdict": "supported",
+  "reason": "live_funds.py reruns to an identical CSV. An independent rebuild gives the same alphas (1.99% and 7.14%) and gains (0.024 and 0.099), with bootstrap shares of 34% and 11% under another seed. The 35% and 10% are shares of block-bootstrap resamples with a gain of zero or less, and returns exclude any sales loads on the class A shares (PQTAX, MFTFX).",
+  "found": "Seven-fund mix,2015-01,2026-12,144,0.161,0.760,-0.062,-0.040,1.995,0.676,105.125,0.784,0.024,-0.065,0.101,0.348",
+  "source": "https://query1.finance.yahoo.com/v8/finance/chart/DBMF",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C2",
+  "verdict": "partial",
+  "reason": "All alphas, t-values, start months and the equal-volatility comparison reproduce. But 'the asset they hold' is wrong for four of the five: GLDI, SLVO and USOI are UBS notes (unsecured debt linked to an index), and IGLD holds FLEX options that reference GLD plus Treasury securities; only the wording about holding needs to change.",
+  "found": "The ETRACS Gold Shares Covered Call ETNs (such exchange traded notes, the \"ETNs\") are senior, unsecured debt securities issued by UBS AG, acting through its London Branch, that are linked to the return of the NASDAQ Gold FLOWS™ 103 Index",
+  "source": "https://etracs.ubs.com/product/detail/index/ussymbol/GLDI",
+  "suggested_fix": "Four of five listed products that sell calls on gold, silver, oil or long Treasuries had negative alpha to the fund their calls are written on (GLD, SLV, USO or TLT), after fees, from their first full month to December 2026: GLDI -1.3% a year (t -1.5), IGLD -2.5% (t -3.1), SLVO -1.9% (t -0.8), USOI -3.8% (t -0.8). TLTW had +1.3% (t 0.5). The same four returned less than an equal-volatility mix of that fund and T-bills."
+ },
+ {
+  "cid": "C3",
+  "verdict": "supported",
+  "reason": "pair_luck.py reruns to an identical CSV, and an independent rebuild from the Cboe and price files gives the same Sharpe ratios (0.796, 0.707, 0.646) and alphas. The 0.92 is the S&P 500 index's own Sharpe ratio over the same months, not that of selling S&P 500 variance (0.95); the claim holds against either. 'October 2026' is the last entry month.",
+  "found": "\"Short GLD 30-day variance, before costs\",2010-01,2026-10,202,1.527,0.796,0.919,1.141,2.299,-58.188,2013-03",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""
+ },
+ {
+  "cid": "C4",
+  "verdict": "partial",
+  "reason": "Every number reproduces, and the draft's 5.98% (t 2.86) is in its text and Table 6 Panel C. But 2005-2025 is not 'made up of' 2005-2009 and 2010 to February 2026, because the second part runs two months past the total; the matching 2010-2025 figure, recomputed from the same file, is 4.5% (t 1.1, 192 months).",
+  "found": "AQR factor,2010-01,2026-02,194,before costs,0.00,4.57,1.08,17.08,0.27",
+  "source": "https://www.aqr.com/Insights/Datasets/Century-of-Factor-Premia-Monthly",
+  "suggested_fix": "AQR's commodity carry factor, before costs, returned 7.0% a year in 2005-2025 (t 2.0): 14.8% a year in 2005-2009 (t 2.6) and 4.5% a year in 2010-2025 (t 1.1). A December 2026 draft reports 5.98% a year (t 2.86) for its own long-short carry sort in 2005-2025."
+ }
+]

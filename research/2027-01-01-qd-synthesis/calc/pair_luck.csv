@@ -1,0 +1,13 @@
+trades_counted,cost_case,cost_pts_month,start,end,months,sharpe,chance_of_luck_sharpe,t_alpha,chance_of_luck_alpha
+all 13 trades,none,0.000,2011-04,2026-10,187,0.980,0.041,3.925,0.181
+all 13 trades,"patient orders, normal spreads",0.106,2011-04,2026-10,187,0.838,0.079,3.384,0.239
+all 13 trades,"trading at once, normal spreads",0.163,2011-04,2026-10,187,0.762,0.108,3.093,0.272
+all 13 trades,"trading at once, Nov-Dec 2026 spreads",0.407,2011-04,2026-10,187,0.437,0.394,1.847,0.529
+9 hedged trades,none,0.000,2011-04,2026-10,187,0.980,0.011,3.925,0.065
+9 hedged trades,"patient orders, normal spreads",0.106,2011-04,2026-10,187,0.838,0.031,3.384,0.121
+9 hedged trades,"trading at once, normal spreads",0.163,2011-04,2026-10,187,0.762,0.053,3.093,0.161
+9 hedged trades,"trading at once, Nov-Dec 2026 spreads",0.407,2011-04,2026-10,187,0.437,0.328,1.847,0.474
+this trade alone,none,0.000,2011-04,2026-10,187,0.980,0.000,3.925,0.003
+this trade alone,"patient orders, normal spreads",0.106,2011-04,2026-10,187,0.838,0.003,3.384,0.011
+this trade alone,"trading at once, normal spreads",0.163,2011-04,2026-10,187,0.762,0.006,3.093,0.018
+this trade alone,"trading at once, Nov-Dec 2026 spreads",0.407,2011-04,2026-10,187,0.437,0.067,1.847,0.113

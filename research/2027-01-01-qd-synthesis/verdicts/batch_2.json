@@ -1,0 +1,12 @@
+[
+ {"cid": "C5", "verdict": "supported",
+  "reason": "The script reruns to an identical CSV, and an independent recompute from the AQR workbook gives 4.57% before costs (194 months) and 1.53/2.01/3.34% with t 0.36/0.47/0.79; the draft's 5.98% (t=2.86) is in Table 6 Panel C and gives 2.945/3.424/4.749% with t 1.41/1.64/2.27. Subtracting a constant correctly lowers the mean and leaves the standard error unchanged. Not errors in the claim, but worth knowing: LEAD-20 to 22 cite the AQR URL although the draft is at aeaweb.org; 'the draft' needs naming (Qiao-Rouwenhorst) if the text has not introduced it; costs are the base case for the 1-month signal and exclude the USD 270 a year data fee (1.08% at USD 25,000) that carry_cost.csv lists separately.",
+  "found": "Avg Return      5.13%             4.96%            5.98% / (4.06)            (3.14)           (2.86)",
+  "source": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+  "suggested_fix": ""},
+ {"cid": "C6", "verdict": "supported",
+  "reason": "The script reruns to an identical CSV and every figure rounds as stated. The 9 hedged trades are the 13 less the four outright positions. Other seeds and block lengths of 1, 6 and 12 months (2,500 draws each) move the chances by about 3 points at most: Sharpe 4%/7-8%/10-12% with 13 trades and 1-2%/2-3%/4-6% with 9; alpha after costs 23-30% and 10-18%. The costs are estimates charged only to this pair, and the alpha t-values use plain standard errors in both the data and the draws.",
+  "found": "all 13 trades,\"trading at once, normal spreads\",0.163,2011-04,2026-10,187,0.762,0.108,3.093,0.272",
+  "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+  "suggested_fix": ""}
+]

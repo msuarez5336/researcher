@@ -1,0 +1,88 @@
+[
+ {
+  "cid": "C5",
+  "claim": "After subtracting estimated costs of 3.0%, 2.6% and 1.2% of capital a year at USD 25,000, 100,000 and 500,000, commodity carry keeps 1.5%, 2.0% and 3.3% a year on AQR's 2010 to February 2026 record (t-values 0.4, 0.5 and 0.8), and 2.9%, 3.4% and 4.7% on the draft's 2005-2025 record (t-values 1.4, 1.6 and 2.3).",
+  "note": "Own calculation. Script in calc/ next to the CSV; it can be rerun or rebuilt with python3. DATA_DIR = /tmp/claude-0/s/063471788355/scratchpad/data. Script: carry_after_cost.py. Costs come from research/2026-12-30-qd-execution-costs/calc/carry_cost.csv (1-month signal, base). Check the arithmetic and whether subtracting a constant cost is done correctly; the cost inputs themselves are estimates.",
+  "evidence": [
+   {
+    "id": "LEAD-17",
+    "quote": "AQR factor,2010-01,2026-02,194,\"USD 25,000\",3.04,1.53,0.36,17.08,0.09",
+    "url": "https://www.aqr.com/Insights/Datasets/Century-of-Factor-Premia-Monthly",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/carry_after_cost.csv"
+   },
+   {
+    "id": "LEAD-18",
+    "quote": "AQR factor,2010-01,2026-02,194,\"USD 100,000\",2.56,2.01,0.47,17.08,0.12",
+    "url": "https://www.aqr.com/Insights/Datasets/Century-of-Factor-Premia-Monthly",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/carry_after_cost.csv"
+   },
+   {
+    "id": "LEAD-19",
+    "quote": "AQR factor,2010-01,2026-02,194,\"USD 500,000\",1.23,3.34,0.79,17.08,0.20",
+    "url": "https://www.aqr.com/Insights/Datasets/Century-of-Factor-Premia-Monthly",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/carry_after_cost.csv"
+   },
+   {
+    "id": "LEAD-20",
+    "quote": "Qiao-Rouwenhorst draft,2005-01,2025-12,252,\"USD 25,000\",3.04,2.95,1.41,9.58,0.31",
+    "url": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/carry_after_cost.csv"
+   },
+   {
+    "id": "LEAD-21",
+    "quote": "Qiao-Rouwenhorst draft,2005-01,2025-12,252,\"USD 100,000\",2.56,3.42,1.64,9.58,0.36",
+    "url": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/carry_after_cost.csv"
+   },
+   {
+    "id": "LEAD-22",
+    "quote": "Qiao-Rouwenhorst draft,2005-01,2025-12,252,\"USD 500,000\",1.23,4.75,2.27,9.58,0.50",
+    "url": "https://www.aeaweb.org/conference/2027/preliminary/paper/id5kdeZK",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/carry_after_cost.csv"
+   }
+  ]
+ },
+ {
+  "cid": "C6",
+  "claim": "For short S&P 500 against long Nasdaq-100 30-day variance, April 2011 to October 2026, the bootstrap chance that luck alone gives the best of the 13 trades tried as high a Sharpe ratio is 4% before costs, 8% at 0.106 and 11% at 0.163 volatility points of cost a month. Counting only the 9 hedged trades gives 1%, 3% and 5%. Judged on the t-value of alpha instead, the chances after those costs are 24% to 27% with 13 trades and 12% to 16% with 9.",
+  "note": "Own calculation. Script in calc/ next to the CSV; it can be rerun or rebuilt with python3. DATA_DIR = /tmp/claude-0/s/063471788355/scratchpad/data. Script: pair_luck.py (about 40 seconds). It reuses research/2026-12-30-qd-backtesting/calc/apply_standard.py for the 13 trades.",
+  "evidence": [
+   {
+    "id": "LEAD-23",
+    "quote": "all 13 trades,none,0.000,2011-04,2026-10,187,0.980,0.041,3.925,0.181",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/pair_luck.csv"
+   },
+   {
+    "id": "LEAD-24",
+    "quote": "all 13 trades,\"patient orders, normal spreads\",0.106,2011-04,2026-10,187,0.838,0.079,3.384,0.239",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/pair_luck.csv"
+   },
+   {
+    "id": "LEAD-25",
+    "quote": "all 13 trades,\"trading at once, normal spreads\",0.163,2011-04,2026-10,187,0.762,0.108,3.093,0.272",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/pair_luck.csv"
+   },
+   {
+    "id": "LEAD-26",
+    "quote": "9 hedged trades,none,0.000,2011-04,2026-10,187,0.980,0.011,3.925,0.065",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/pair_luck.csv"
+   },
+   {
+    "id": "LEAD-27",
+    "quote": "9 hedged trades,\"patient orders, normal spreads\",0.106,2011-04,2026-10,187,0.838,0.031,3.384,0.121",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/pair_luck.csv"
+   },
+   {
+    "id": "LEAD-28",
+    "quote": "9 hedged trades,\"trading at once, normal spreads\",0.163,2011-04,2026-10,187,0.762,0.053,3.093,0.161",
+    "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/",
+    "page": "/home/user/researcher/research/2027-01-01-qd-synthesis/calc/pair_luck.csv"
+   }
+  ]
+ }
+]

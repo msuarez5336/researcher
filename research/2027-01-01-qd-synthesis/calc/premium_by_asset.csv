@@ -1,0 +1,9 @@
+trade,start,end,n,mean_pts,sharpe,spx_sharpe,alpha_pts,t_alpha,worst,worst_month
+"Short SPX 30-day variance, before costs",2010-01,2026-10,202,2.518,0.954,0.919,1.133,1.371,-91.238,2020-02
+"Short SPX 30-day variance, before costs",2018-01,2026-10,106,1.939,0.591,0.646,0.766,0.610,-91.238,2020-02
+"Short GLD 30-day variance, before costs",2010-01,2026-10,202,1.527,0.796,0.919,1.141,2.299,-58.188,2013-03
+"Short GLD 30-day variance, before costs",2018-01,2026-10,106,1.055,0.617,0.646,0.811,1.480,-32.840,2025-12
+"Short USO 30-day variance, before costs",2010-01,2026-10,202,3.848,0.707,0.919,2.117,1.079,-225.225,2020-02
+"Short USO 30-day variance, before costs",2018-01,2026-10,106,3.792,0.522,0.646,2.150,0.723,-225.225,2020-02
+"Short TLT 30-day variance, before costs",2010-01,2026-10,202,1.091,0.646,0.919,0.412,0.672,-65.599,2020-02
+"Short TLT 30-day variance, before costs",2018-01,2026-10,106,1.362,0.650,0.646,0.773,0.851,-65.599,2020-02
