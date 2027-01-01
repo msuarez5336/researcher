@@ -126,7 +126,7 @@ Figures are verified in the run named, unless marked ~.
 - Portfolio margin starts at USD 110,000 to 125,000.
 
 **R03** (`research/2026-12-29-qd-data/`)
-- ORATS option history costs USD 599 once; Norgate futures about USD 270 a year. Neither is needed now, except Norgate for a carry test.
+- ORATS option history costs USD 599 once; Norgate futures about USD 270 a year. Neither is needed: the carry test uses free public data.
 - An unadjusted VIX futures splice gains 33.5% in total over 2007-2026, where the contract actually held loses 54.4% a year ~.
 
 **R08** (`research/2026-12-29-qd-vol-risk-premium/`)
@@ -161,7 +161,7 @@ Figures are verified in the run named, unless marked ~.
 - Commodity carry after costs since 2010: 1.5%, 2.0% and 3.3% a year at USD 25,000, 100,000 and 500,000 (t 0.4 to 0.8).
 
 ### Open questions passed forward
-- Does commodity carry clear R15 on real contracts since 2010, near USD 500,000? One test, with Norgate data.
+- Does commodity carry clear R15 on real contracts since 2010, near USD 500,000? One simulation with free public data: `plans/2027-01-01-carry-simulation-brief.md`.
 - Could a volatility forecast (R06) make option selling pay some of the time? Untested.
 - What do retail multi-leg and 30-day option orders really pay?
 - Sizing, leverage, tax (R18) and software (R17) are unanswered. Run them only if a strategy passes.
@@ -170,3 +170,4 @@ Figures are verified in the run named, unless marked ~.
 - 2026-12-26: created.
 - 2026-12-26: switched to parallel mode; prompts added in `plans/2026-12-26-qd-briefs/`.
 - 2027-01-01: R19 finished. Statuses, glossary, findings and open questions filled in. R04 to R07, R11 to R14, R17 and R18 were not run.
+- 2027-01-01: the carry test moved from paid to free public data, at the owner's request.
